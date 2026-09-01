@@ -1,0 +1,28 @@
+# Depoda satır sonları LF olarak saklanır; çalışma kopyası platforma göre
+# dönüştürülür. .cmd dosyaları cmd.exe için CRLF kalır.
+* text=auto eol=lf
+
+*.cmd text eol=crlf
+
+# İkili varlıklar dönüştürülmez.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.avif binary
+*.gif binary
+*.ico binary
+*.wav binary
+*.mp3 binary
+*.m4a binary
+*.aac binary
+*.flac binary
+*.mp4 binary
+*.webm binary
+*.mov binary
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.zip binary

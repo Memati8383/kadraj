@@ -1,0 +1,60 @@
+node_modules
+dist
+.DS_Store
+.env
+# Özel anahtar ve sertifika dosyaları depoya girmez (C/04).
+*.pem
+*.pfx
+*.key
+*.p12
+
+# Ignore the output video from Git but not videos you import into src/.
+out
+
+# Local archive of old renders / agent session dumps.
+_archive
+.agents
+.tmp
+.cache
+
+# tasteskill denetim çıktıları (yerel)
+.taste-skill/
+
+# Tauri / Studio app
+studio/dist
+src-tauri/target
+src-tauri/gen
+src-tauri/runtime
+src-tauri/runtime.previous
+src-tauri/.runtime-build-*
+studio-projects
+
+# SBOM üretiminin ara dosyası (kalıcı çıktı docs/kanit/C04/sbom altında)
+src-tauri/kadraj-rust.json
+docs/kanit/C04/sbom/.rust-tmp
+
+# Hazır medya izlenir; kullanıcı dosyaları ve kurulumda açılan dosyalar yereldir.
+/public/studio/
+/public/fonts/
+
+# Site derleme çıktıları (site:build üretir)
+site/demo/
+site/templates.json
+__pycache__/
+
+# Tek seferlik ses/ikon deneme betikleri (yerel, mutlak yol içerir)
+tools/tts-*.py
+tools/tts_*.py
+tools/vox_*.py
+tools/ema-*.py
+tools/argus*.py
+tools/nirengi-*.py
+tools/nirengi_*.py
+tools/make_argus_gif.ps1
+logs/
+
+# Özel proje medyaları: depoya ve GitHub'a girmez (yerelde render için kalır).
+/public/projects/argus/
+/public/projects/erlik/
+/public/projects/niko/
+/public/projects/nirengi/

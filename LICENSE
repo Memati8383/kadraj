@@ -1,0 +1,12 @@
+Kadraj, MIT ve Apache License 2.0 lisanslarının ikisinden biri seçilerek
+kullanılabilir (SPDX: MIT OR Apache-2.0).
+
+Kadraj is dual-licensed under the MIT License or the Apache License 2.0, at
+your option (SPDX: MIT OR Apache-2.0).
+
+- MIT: LICENSES/MIT.txt
+- Apache-2.0: LICENSES/Apache-2.0.txt
+
+Üçüncü taraf bileşenler ve medya kendi lisanslarıyla gelir; ayrıntılar için
+CREDITS.md ve REUSE.toml dosyalarına bakın. Remotion kullanımı Remotion
+License'a tabidir.
