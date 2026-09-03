@@ -1,0 +1,14 @@
+# cargo-audit yapılandırması (C/04 tedarik zinciri kapısı).
+#
+# Gerekçeli istisnalar. Yeni bir istisna eklemek için önce sürüm yükseltmesi
+# deneyin; mümkün değilse buraya RUSTSEC kimliği + kısa gerekçe yazın.
+# Kapı: `npm run check:audit` (uyarılar da hata sayılır: --deny warnings).
+
+[advisories]
+ignore = [
+  # chrono "unmaintained" (RUSTSEC-2026-0543, 14 Eyl 2026). Düzeltilmiş sürüm
+  # yok. chrono, Cargo.lock'a `serde_with`'in isteğe bağlı `chrono` özelliği
+  # üzerinden giriyor; bu özellik etkin olmadığı için derlemeye girmiyor
+  # (`cargo tree -i chrono` -> "nothing to print"). Uygulamada chrono kodu yok.
+  "RUSTSEC-2026-0543",
+]
