@@ -1,0 +1,5 @@
+{
+  "scratch": [".pcm.tmp.wav", ".mux.tmp.mp4", ".audio.tmp.mp4", ".swap.bak"],
+  "retry": [".audio.m4a", ".audio.m4a.key"],
+  "ttlDays": 7
+}
