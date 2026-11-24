@@ -1,0 +1,148 @@
+# Etiketle çalışır: paketi üretir, SHA-256 özetlerini doğrular ve **taslak**
+# GitHub Releases kaydına yükler. Yayını bir insan yayınlar (draft → publish).
+# Paketler kod imzasız üretilir: sertifika, signCommand ve zaman damgası yok
+# (docs/adr/003-dagitim-ve-guncelleme.md). Sürüm notları CHANGELOG.md'den alınır.
+name: Windows paketi ve taslak sürüm
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: read
+jobs:
+  verify:
+    uses: ./.github/workflows/verify.yml
+  bundle:
+    needs: verify
+    runs-on: windows-latest
+    timeout-minutes: 60
+    # Yalnız bu iş yazma yetkisi ister: taslak sürüm ve asset yüklemesi.
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: '22'
+      - run: npm ci
+      - run: npm run app:build
+
+      - name: SBOM üret (CycloneDX)
+        run: |
+          cargo install cargo-cyclonedx --locked --version 0.5.10
+          npm run sbom
+      - name: SBOM dosyalarını doğrula
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $files = Get-ChildItem docs/kanit/C04/sbom -Filter *.cdx.json -File
+          if ($files.Count -ne 2) { throw "Iki SBOM dosyasi bekleniyordu, $($files.Count) bulundu." }
+          foreach ($file in $files) {
+            $bom = Get-Content $file.FullName -Raw -Encoding UTF8 | ConvertFrom-Json
+            if (-not $bom.components -or $bom.components.Count -lt 10) {
+              throw "SBOM bilesen listesi bos: $($file.Name)"
+            }
+            "OK $($file.Name) ($($bom.components.Count) bilesen, CycloneDX $($bom.specVersion))"
+          }
+
+      - name: SHA-256 özetlerini yaz
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $files = Get-ChildItem src-tauri/target/release/bundle -Recurse -File |
+            Where-Object Extension -In '.exe', '.msi' | Sort-Object Name
+          if (-not $files) { throw 'Paket bulunamadi: bundle ciktisi bos.' }
+          $lines = foreach ($file in $files) {
+            $hash = (Get-FileHash -Algorithm SHA256 -Path $file.FullName).Hash.ToLowerInvariant()
+            "$hash  $($file.Name)"
+          }
+          $lines | Set-Content -Path checksums.txt -Encoding ascii
+          Get-Content checksums.txt
+
+      - name: Özetleri, dosya sayısını ve sürümü doğrula
+        shell: pwsh
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = $env:TAG -replace '^v', ''
+          $expected = @{}
+          foreach ($line in Get-Content checksums.txt) {
+            if ($line -notmatch '^([0-9a-f]{64})\s{2}(.+)$') { throw "Bozuk ozet satiri: $line" }
+            $expected[$Matches[2]] = $Matches[1]
+          }
+          if ($expected.Count -lt 2) { throw "En az iki paket bekleniyordu, $($expected.Count) bulundu." }
+          foreach ($name in $expected.Keys) {
+            if ($name -notmatch "^Kadraj_$([regex]::Escape($version))_") {
+              throw "Paket adi etiket surumuyle uyusmuyor: $name (etiket $version). Surum kaynaklarini ve paketi tazeleyin."
+            }
+            $file = Get-ChildItem src-tauri/target/release/bundle -Recurse -File -Filter $name | Select-Object -First 1
+            if (-not $file) { throw "Paket dosyasi bulunamadi: $name" }
+            $actual = (Get-FileHash -Algorithm SHA256 -Path $file.FullName).Hash.ToLowerInvariant()
+            if ($actual -ne $expected[$name]) { throw "Ozet uyusmuyor: $name" }
+            "OK $name ($([math]::Round($file.Length / 1MB, 1)) MB)"
+          }
+
+      - name: Sürüm notlarını CHANGELOG'dan al
+        shell: pwsh
+        env:
+          TAG: ${{ github.ref_name }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = $env:TAG -replace '^v', ''
+          $lines = Get-Content CHANGELOG.md -Encoding UTF8
+          $start = -1
+          for ($i = 0; $i -lt $lines.Count; $i++) {
+            if ($lines[$i] -match "^##\s+$([regex]::Escape($version))(\s|$)") { $start = $i; break }
+          }
+          if ($start -lt 0) {
+            throw "CHANGELOG.md icinde '$version' bolumu yok. Etiketle ayni surum basligini ekleyin."
+          }
+          $end = $lines.Count
+          for ($i = $start + 1; $i -lt $lines.Count; $i++) {
+            if ($lines[$i] -match '^##\s') { $end = $i; break }
+          }
+          $body = ($lines[($start + 1)..($end - 1)] -join "`n").Trim()
+          if (-not $body) { throw "CHANGELOG.md '$version' bolumu bos." }
+          $body | Set-Content -Path release-notes.md -Encoding UTF8
+          "Surum notu: $version, $($body.Length) karakter"
+
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: kadraj-windows-${{ github.ref_name }}
+          path: |
+            src-tauri/target/release/bundle/nsis/*.exe
+            src-tauri/target/release/bundle/msi/*.msi
+            checksums.txt
+            release-notes.md
+            docs/kanit/C04/sbom/*.cdx.json
+
+      - name: Taslak sürümü oluştur
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $assets = @()
+          $assets += Get-ChildItem src-tauri/target/release/bundle/nsis -Filter *.exe -File | ForEach-Object { $_.FullName }
+          $assets += Get-ChildItem src-tauri/target/release/bundle/msi -Filter *.msi -File | ForEach-Object { $_.FullName }
+          $assets += (Resolve-Path checksums.txt).Path
+          # SBOM: paketin içindeki bileşen listesi sürümle birlikte yayımlanır (C/04).
+          $assets += Get-ChildItem docs/kanit/C04/sbom -Filter *.cdx.json -File | ForEach-Object { $_.FullName }
+          if ($assets.Count -lt 5) { throw "Yuklenecek asset eksik: $($assets.Count)" }
+
+          $null = gh release view $env:TAG --json isDraft 2>$null
+          if ($LASTEXITCODE -eq 0) {
+            "Taslak zaten var; assetler guncelleniyor."
+            gh release upload $env:TAG @assets --clobber
+            if ($LASTEXITCODE -ne 0) { throw 'Asset yuklemesi basarisiz.' }
+            gh release edit $env:TAG --notes-file release-notes.md --draft
+            if ($LASTEXITCODE -ne 0) { throw 'Taslak guncellenemedi.' }
+          }
+          else {
+            gh release create $env:TAG --draft --verify-tag --title "Kadraj $env:TAG" --notes-file release-notes.md @assets
+            if ($LASTEXITCODE -ne 0) { throw 'Taslak surum olusturulamadi.' }
+          }
+          gh release view $env:TAG --json url,isDraft,assets --jq '"Taslak: \(.url) (draft=\(.isDraft), asset=\(.assets|length))"'

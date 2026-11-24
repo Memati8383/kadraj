@@ -1,0 +1,109 @@
+name: Yerel doğrulama
+
+on:
+  workflow_call:
+  push:
+  pull_request:
+permissions:
+  contents: read
+
+concurrency:
+  group: verify-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    name: web (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['22', '24']
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+      - run: npm ci
+      - run: npm run verify
+      # Sürüm tekilliği: package.json, Cargo, tauri.conf ve site aynı sürümü söyler.
+      - run: npm run check:version
+      # İş akışı hijyeni: SHA sabitli action, permissions, timeout, injection.
+      - run: npm run check:workflows
+      # Güvenlik: CSP, yetki allowlist'i, sır taraması, kilit dosyaları (C/04).
+      - run: npm run check:security
+      # Bağımlılık güvenlik açıkları; ağ gerektirdiği için yalnız CI'da.
+      - run: npm audit --omit=dev --audit-level=high
+      # Tanılama: tek yazma kaynağı, kapsam sözleşmesi, maskeleme (C/05).
+      - run: npm run check:diagnostics
+      # Gizlilik: telemetri yok, ağ uçları allowlist'te, politika belgesi (D/02).
+      - run: npm run check:privacy
+      # Kapsam kapısı: dosya eşikleri ve geri düşüş kilidi (C/01).
+      - run: npm run check:coverage
+      # Kod sağlığı: dosya bütçesi, gerekçeli bastırma, hata ayıklama çıktısı yok (C/03).
+      - run: npm run check:health
+      - run: npm run check:ipc
+      # Varlık envanteri: medya hash'leri ve staticFile referansları.
+      - run: npm run check:assets
+      # Hata metni kapısı: tek kaynak, sessiz catch ve nedensiz metin yok.
+      - run: npm run check:errors
+      # Marka kapısı: token, ikon, hareket ve marka dosyaları.
+      - run: npm run check:brand
+      # Arayüz üretim derlemesi: bozuk CSS/font import'u burada kırmızı verir.
+      - run: npm run app:web:build
+      # Performans bütçesi: ölçülebilir kalemler %10 aşarsa build kırılır.
+      - run: npm run bench
+      - run: npm run bench:gate
+      - run: npm run site:build
+      - run: npm run check:site
+      # REUSE 3.3: her dosyanın telif ve lisans bilgisi doğrulanır.
+      - name: REUSE lisans uyumu
+        run: pipx run reuse lint
+  rust:
+    name: rust (Windows)
+    runs-on: windows-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: '22'
+      - run: npm ci
+      # `tauri.conf.json` paket kaynağı olarak `runtime/` klasörünü bildirir; klasör
+      # `tools/prepare-runtime.mjs` (npm ci + dosya kopyası) tarafından üretilir ve
+      # depoda izlenmez. Yalnızca derleme kontrolü yapıldığı için boş yer tutucu yeter.
+      - name: Çalışma zamanı klasörünü hazırla
+        run: |
+          New-Item -ItemType Directory -Force -Path src-tauri/runtime | Out-Null
+          Set-Content -Path src-tauri/runtime/.keep -Value ""
+      - name: Cargo önbelleği
+        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+            src-tauri/target
+          key: ${{ runner.os }}-cargo-${{ hashFiles('src-tauri/Cargo.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-cargo-
+      - run: cargo check --manifest-path src-tauri/Cargo.toml
+      # Biçim: `cargo fmt --check` kod değişmeden biçim bozulmasını yakalar (C/03).
+      # Kendi makinesinde biçimleyen geliştirici burada kırmızı görmez; fark varsa
+      # `cargo fmt` ile uyum sağlanır.
+      - name: rustfmt bileşeni
+        run: rustup component add rustfmt
+      - run: cargo fmt --manifest-path src-tauri/Cargo.toml --all -- --check
+      # Clippy: uyarı değil kapı; gerçek lint bulguları birleşmeyi durdurur (C/03).
+      - run: cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets -- -D warnings
+      - run: cargo test --manifest-path src-tauri/Cargo.toml
+      # Tedarik zinciri: RustSec danışma veritabanı (C/04). Uyarılar da hatadır;
+      # gerekçeli istisnalar `.cargo/audit.toml` içinde. Ağ gerektirir.
+      - name: cargo-audit kur
+        run: cargo install cargo-audit --locked --version 0.23.0
+      - run: npm run check:audit

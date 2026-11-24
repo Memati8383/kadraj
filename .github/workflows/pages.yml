@@ -1,0 +1,79 @@
+name: Tanıtım sitesini yayınla
+
+# `site/` klasörünü GitHub Pages'e yükler.
+# Statik sayfa derleme gerektirmez; yalnızca şablon oynatıcısı (`site-demo/`)
+# Vite ile derlenir ve `site/demo/` altına yazılır.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - "site-demo/**"
+      - "src/videos/studio/**"
+      - "tools/site-data.mjs"
+      - "public/fonts/**"
+      - "package.json"
+      - "package-lock.json"
+      - "tsconfig.json"
+      - "src/videos/**"
+      - ".github/workflows/pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  # Yayın kapısı: doğrulama ve üretim derlemesi geçmeden site yayınlanmaz.
+  verify:
+    uses: ./.github/workflows/verify.yml
+
+  deploy:
+    needs: verify
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Depoyu al
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
+        with:
+          persist-credentials: false
+
+      - name: Node kur
+        uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Bağımlılıkları kur
+        run: npm ci
+
+      # Şablon verisi `stories.ts`'ten üretilir, oynatıcı ayrı bir Vite derlemesidir.
+      - name: Siteyi üret
+        run: npm run site:build
+
+      - name: Pages ayarlarını hazırla
+        uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
+
+      # Jekyll, alt çizgiyle başlayan dosyaları yayınlamaz; statik site için kapatılır.
+      - name: Jekyll'i kapat
+        run: touch site/.nojekyll
+
+      - name: Siteyi paketle
+        uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+        with:
+          path: site
+
+      - name: Yayınla
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
