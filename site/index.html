@@ -1,0 +1,883 @@
+<!doctype html>
+<html lang="tr" data-type="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kadraj — yerel video atölyesi</title>
+<meta name="description" content="Şablonu seç, sahneleri düzenle, Türkçe seslendir ve videoyu Remotion ile kendi bilgisayarında render et. Bulut yok, hesap yok.">
+<meta name="theme-color" content="#07080b">
+<meta name="page-type" content="software">
+<meta name="site-kind" content="software">
+<link rel="canonical" href="https://memati8383.github.io/kadraj/">
+<meta property="og:url" content="https://memati8383.github.io/kadraj/">
+<meta property="og:site_name" content="Kadraj">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kadraj — yerel video atölyesi">
+<meta property="og:description" content="Yedi hazır akış, dokuz sahne düzeni, üç yerel Türkçe seslendirme motoru. Kurgu masada kalır.">
+<meta property="og:locale" content="tr_TR">
+<meta property="og:image" content="https://memati8383.github.io/kadraj/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kadraj — şablonu seç, gerisini anlat. Koyu zemin, amber vurgu, editör kartları ve ses dalga formu.">
+<meta name="twitter:image" content="https://memati8383.github.io/kadraj/og.jpg">
+<meta name="twitter:image:alt" content="Kadraj — şablonu seç, gerisini anlat.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bricolage-grotesque-latin-ext-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="posters.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Kadraj",
+  "url": "https://memati8383.github.io/kadraj/",
+  "softwareVersion": "1.0.0",
+  "isAccessibleForFree": true,
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "downloadUrl": "https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe",
+  "description": "Tauri 2 tabanlı masaüstü video atölyesi: hazır akışlar, dokuz sahne düzeni, yerel Türkçe seslendirme ve Remotion render hattı.",
+  "inLanguage": "tr"
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-nav" id="top">
+  <a class="brand" href="#top">
+    <span class="brand-mark" aria-hidden="true"><span class="brand-mark-arm up"></span><span class="brand-mark-arm down"></span><span class="brand-mark-strip"></span></span>
+    <span class="brand-word">KADRAJ</span>
+    <span class="brand-rule" aria-hidden="true"></span>
+    <span class="brand-sub">yerel video atölyesi</span>
+  </a>
+
+  <nav class="nav-links" id="nav-links" aria-label="Bölümler">
+    <a href="#sablonlar">Şablonlar</a>
+    <a href="#sahneler">Sahneler</a>
+    <a href="#ses">Seslendirme</a>
+    <a href="#render">Render</a>
+    <a href="#kurulum">Kurulum</a>
+    <a href="#sss">SSS</a>
+  </nav>
+
+  <div class="nav-actions">
+    <a class="btn btn--ghost btn--sm" href="https://github.com/Memati8383/kadraj" target="_blank" rel="noreferrer noopener">
+      <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      Depo
+    </a>
+    <a class="btn btn--solid btn--sm" href="#kurulum">İndir</a>
+  </div>
+
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menüyü aç">
+    <span></span><span></span>
+  </button>
+</header>
+
+<main id="main">
+
+  <!-- ============================================================ HERO -->
+  <section class="hero wrap" aria-labelledby="hero-title" data-enter>
+    <div class="hero-copy">
+      <div class="hero-meta">
+        <span class="eyebrow">Yerel video atölyesi</span>
+        <span class="hero-meta-rule" aria-hidden="true"></span>
+        <span class="mono hero-meta-no">07 AKIŞ · 09 DÜZEN</span>
+      </div>
+
+      <h1 id="hero-title">
+        <span class="h1-brand">Kadraj</span>
+        Şablonu seç,
+        <br>
+        gerisini <em>anlat.</em>
+      </h1>
+
+      <p class="hero-lead">
+        Metni yaz, gerisini Kadraj yerel olarak üretsin — dosyaların bilgisayarından
+        çıkmaz. Ürün lansmanından dikey reele, müşteri yorumundan kampanyaya yedi hazır
+        akışı tek masaüstü penceresinde toplar; video bu bilgisayarda render edilir.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn btn--solid" href="#kurulum">
+          Windows paketini indir
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0 3.2-3.2M8 10 4.8 6.8M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#ornek">Örnek çıktıyı izle</a>
+      </div>
+      <p class="hero-expect mono">Paket 61,4 MB · kod imzasız · SHA-256 ile doğrulanır</p>
+
+      <ul class="hero-facts mono" aria-label="Kadraj kısaca">
+        <li><span class="dot on"></span> yerel</li>
+        <li>7 akış</li>
+        <li>9 sahne düzeni</li>
+        <li>3 ses motoru</li>
+        <li>MP4 · H.264</li>
+      </ul>
+    </div>
+
+    <figure class="app-shot" aria-label="Kadraj editörünün gerçek ekran görüntüsü">
+      <div class="shot-frame">
+        <img
+          src="shots/studio-editor.jpg"
+          srcset="shots/studio-editor-768.jpg 768w, shots/studio-editor.jpg 1280w"
+          sizes="(max-width: 900px) calc(100vw - 44px), 640px"
+          width="1280"
+          height="800"
+          alt="Kadraj düzenleyicisi: solda dört sahnelik liste, ortada canlı önizleme, sağda başlık, vurgu rengi ve seslendirme ayarları."
+          loading="lazy"
+          fetchpriority="low"
+          decoding="async"
+        >
+      </div>
+
+      <figcaption class="app-note mono">GERÇEK UYGULAMA GÖRÜNTÜSÜ · 1280 × 800</figcaption>
+    </figure>
+  </section>
+
+  <!-- ============================================================ AKIŞ -->
+  <section class="flow wrap" id="nasil" aria-labelledby="flow-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Akış</span>
+        <h2 id="flow-title">Üç adımda ilk video.</h2>
+      </div>
+      <p class="section-lead">Şablon bir başlangıç noktası; her başlık, süre ve görsel sonradan düzenlenebilir.</p>
+    </div>
+
+    <ol class="flow-grid">
+      <li class="flow-card">
+        <span class="flow-no mono">01</span>
+        <div class="flow-art flow-art--template" aria-hidden="true">
+          <span class="fa-card on"></span><span class="fa-card"></span><span class="fa-card"></span>
+          <span class="fa-cursor"></span>
+        </div>
+        <h3>Şablonu seç</h3>
+        <p>Yedi akıştan birini aç; sahne planı, süreler ve görünüm hazır gelir.</p>
+      </li>
+      <li class="flow-card">
+        <span class="flow-no mono">02</span>
+        <div class="flow-art flow-art--edit" aria-hidden="true">
+          <span class="fa-field w1"></span><span class="fa-field w2"></span><span class="fa-field w3"></span>
+          <span class="fa-play"></span>
+        </div>
+        <h3>Sahneyi düzenle</h3>
+        <p>Başlığı, alt metni ve maddeleri yaz. Görseli, vurguyu ve zemini değiştir.</p>
+      </li>
+      <li class="flow-card">
+        <span class="flow-no mono">03</span>
+        <div class="flow-art flow-art--render" aria-hidden="true">
+          <span class="fa-progress"><i></i></span>
+          <span class="fa-file mono">MP4</span>
+        </div>
+        <h3>Render al</h3>
+        <p>Taslakta ritmi kontrol et, dengeli veya yüksek kalitede MP4 çıkar.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============================================================ ŞABLONLAR -->
+  <section class="templates wrap" id="sablonlar" aria-labelledby="templates-title">
+    <div class="section-head section-head--split">
+      <div>
+        <span class="eyebrow">Kütüphane</span>
+        <h2 id="templates-title">Yedi hazır akış.</h2>
+      </div>
+      <div class="filter-bar" role="group" aria-label="Şablonları biçime göre filtrele">
+        <button class="filter-chip is-active" type="button" data-filter="all" aria-pressed="true">Tümü <span class="mono">7</span></button>
+        <button class="filter-chip" type="button" data-filter="landscape" aria-pressed="false">Yatay <span class="mono">5</span></button>
+        <button class="filter-chip" type="button" data-filter="portrait" aria-pressed="false">Dikey <span class="mono">1</span></button>
+        <button class="filter-chip" type="button" data-filter="square" aria-pressed="false">Kare <span class="mono">1</span></button>
+      </div>
+    </div>
+
+    <div class="template-grid" id="template-grid">
+      <article class="template-card" data-format="landscape">
+        <div class="poster-slot">
+          <div class="poster poster-product" aria-hidden="true">
+            <span class="pp-glow"></span>
+            <div class="pp-top"><span class="pp-chip mono">YENİ SÜRÜM</span><span class="pp-ver mono">v2.4</span></div>
+            <span class="pp-word">AKIŞ</span>
+            <div class="pp-card">
+              <div class="pp-card-top"><span class="pp-dot"></span><span class="pp-shot"></span><span class="pp-dot dim"></span></div>
+              <div class="pp-card-title">Kurulumdan sonuca</div>
+              <div class="pp-bars"><i style="--h:38%"></i><i style="--h:62%"></i><i style="--h:48%"></i><i style="--h:84%"></i><i style="--h:70%"></i></div>
+              <div class="pp-card-foot mono"><span>2 dk video</span><span>tek akış</span></div>
+            </div>
+            <span class="pp-corner mono">ÜRÜN · 16:9</span>
+          </div>
+        </div>
+        <div class="template-meta">
+          <div class="template-head">
+            <h3>Ürün tanıtımı</h3>
+          </div>
+          <p>Kanca, öne çıkan özellik, rakamla kanıt ve kapanış çağrısı. Yeni bir ürünü 30 saniyede anlatır.</p>
+          <div class="template-tags mono"><span>16:9</span><span>·</span><span>30 sn</span><span>·</span><span>4 sahne</span><span>·</span><span>Tech</span></div>
+          <button class="template-open" type="button" data-open-story="product" aria-label="Şablonu incele: Ürün tanıtımı">Şablonu incele <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="template-card" data-format="portrait">
+        <div class="poster-slot">
+          <div class="poster poster-social" aria-hidden="true">
+            <span class="ps-ring ps-ring-a"></span><span class="ps-ring ps-ring-b"></span>
+            <div class="ps-phone">
+              <span class="ps-notch"></span>
+              <div class="ps-line mono"><span>9:41</span><span>●●●</span></div>
+              <span class="ps-kicker mono">SESLİ · 15 SN</span>
+              <div class="ps-title">DUR.<br><em>Bunu</em><br>görmelisin.</div>
+              <div class="ps-list mono"><span>01 · tek fikir</span><span>02 · hızlı tempo</span></div>
+              <div class="ps-progress"><i></i></div>
+            </div>
+            <div class="ps-side mono"><span>9:16</span><span>REEL</span><span>ALTYAZILI</span></div>
+          </div>
+        </div>
+        <div class="template-meta">
+          <div class="template-head">
+            <h3>Dikey sosyal video</h3>
+          </div>
+          <p>Kanca, üç madde ve net kapanış. Altyazıyı kendi transkriptinden ekle; tempo hızlı.</p>
+          <div class="template-tags mono"><span>9:16</span><span>·</span><span>15 sn</span><span>·</span><span>3 sahne</span><span>·</span><span>Minimal</span></div>
+          <button class="template-open" type="button" data-open-story="social" aria-label="Şablonu incele: Dikey sosyal video">Şablonu incele <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="template-card" data-format="landscape">
+        <div class="poster-slot">
+          <div class="poster poster-howto" aria-hidden="true">
+            <div class="ph-head mono"><span>EĞİTİM</span><span>03 ADIM</span></div>
+            <div class="ph-steps">
+              <div class="ph-step"><span class="ph-no mono">01</span><div><b>Hazırla</b><i>Neye ihtiyacın var?</i></div></div>
+              <div class="ph-step"><span class="ph-no mono">02</span><div><b>Uygula</b><i>Tek seferde, sırayla.</i></div></div>
+              <div class="ph-step"><span class="ph-no mono">03</span><div><b>Doğrula</b><i>Sonucu birlikte kontrol et.</i></div></div>
+            </div>
+            <div class="ph-title">Üç adımda<br><em>halledin.</em></div>
+          </div>
+        </div>
+        <div class="template-meta">
+          <div class="template-head">
+            <h3>Eğitim — 3 adım</h3>
+          </div>
+          <p>Adım adım anlatım: açılış, numaralı adımlar, detay ve kapanış. Bir konuyu 40 saniyede öğretir.</p>
+          <div class="template-tags mono"><span>16:9</span><span>·</span><span>40 sn</span><span>·</span><span>4 sahne</span><span>·</span><span>Editoryal</span></div>
+          <button class="template-open" type="button" data-open-story="howto" aria-label="Şablonu incele: Nasıl yapılır">Şablonu incele <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="template-card" data-format="landscape">
+        <div class="poster-slot">
+          <div class="poster poster-event" aria-hidden="true">
+            <div class="pe-ticket">
+              <div class="pe-stub"><span class="mono">WEBINAR</span><b>12</b><span class="mono">ARALIK</span><span class="pe-time mono">20:00</span></div>
+              <div class="pe-body">
+                <span class="pe-live mono"><i></i> CANLI</span>
+                <div class="pe-title">Ürün turu<br>ve soru-cevap</div>
+                <div class="pe-rows mono"><span>45 dk</span><span>ücretsiz</span><span>kayıt açık</span></div>
+                <div class="pe-barcode"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="template-meta">
+          <div class="template-head">
+            <h3>Etkinlik duyurusu</h3>
+          </div>
+          <p>Tarih, konu ve kayıt çağrısı. Webinar, lansman veya buluşmayı 20 saniyede duyurur.</p>
+          <div class="template-tags mono"><span>16:9</span><span>·</span><span>20 sn</span><span>·</span><span>4 sahne</span><span>·</span><span>Minimal</span></div>
+          <button class="template-open" type="button" data-open-story="event" aria-label="Şablonu incele: Etkinlik duyurusu">Şablonu incele <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="template-card" data-format="landscape">
+        <div class="poster-slot">
+          <div class="poster poster-quote" aria-hidden="true">
+            <span class="pq-mark">“</span>
+            <span class="pq-stars mono">★★★★★</span>
+            <blockquote>İş akışımızı<br><em>tek akşamda</em><br>değiştirdi.</blockquote>
+            <div class="pq-person">
+              <span class="pq-avatar">AY</span>
+              <span class="pq-name">Ada Yılmaz<small>Nova Studio · Kurucu</small></span>
+            </div>
+            <span class="pq-side mono">MÜŞTERİ YORUMU</span>
+          </div>
+        </div>
+        <div class="template-meta">
+          <div class="template-head">
+            <h3>Müşteri yorumu</h3>
+          </div>
+          <p>Tek bir müşteri sözü, öncesi–sonrası ve rakamla kanıt. Örnek metinleri gerçek yorumla değiştir.</p>
+          <div class="template-tags mono"><span>16:9</span><span>·</span><span>30 sn</span><span>·</span><span>5 sahne</span><span>·</span><span>Editoryal</span></div>
+          <button class="template-open" type="button" data-open-story="testimonial" aria-label="Şablonu incele: Müşteri yorumu">Şablonu incele <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="template-card" data-format="square">
+        <div class="poster-slot">
+          <div class="poster poster-sale" aria-hidden="true">
+            <div class="psale-top mono"><span>YIL SONU</span><span>72 SAAT</span></div>
+            <div class="psale-big"><span class="psale-minus">-</span>40<span class="psale-pct">%</span></div>
+            <div class="psale-sub">TÜM YILLIK PLANLARDA</div>
+            <div class="psale-row"><span class="psale-code mono">KOD: KADRAJ40</span><span class="psale-arrow">→</span></div>
+            <span class="psale-stripes"></span>
+          </div>
+        </div>
+        <div class="template-meta">
+          <div class="template-head">
+            <h3>Kampanya · indirim</h3>
+          </div>
+          <p>Kare format, büyük rakam ve net son tarih. İndirim, lansman veya erken kayıt duyurusu için.</p>
+          <div class="template-tags mono"><span>1:1</span><span>·</span><span>19 sn</span><span>·</span><span>4 sahne</span><span>·</span><span>Minimal</span></div>
+          <button class="template-open" type="button" data-open-story="campaign" aria-label="Şablonu incele: Kampanya duyurusu">Şablonu incele <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+
+      <article class="template-card" data-format="landscape">
+        <div class="poster-slot">
+          <div class="poster poster-company" aria-hidden="true">
+            <div class="pc-head mono"><span>HAKKIMIZDA</span><span>2015 — 2025</span></div>
+            <div class="pc-frames">
+              <figure><span class="pc-year mono">2015</span><div class="pc-shot pc-shot-a"><span></span></div><figcaption>Tek masa</figcaption></figure>
+              <figure><span class="pc-year mono">2020</span><div class="pc-shot pc-shot-b"><span></span></div><figcaption>İlk ekip</figcaption></figure>
+              <figure><span class="pc-year mono">2025</span><div class="pc-shot pc-shot-c"><span></span></div><figcaption>18 ülke</figcaption></figure>
+            </div>
+            <div class="pc-title">On yıldır<br>işi büyütüyoruz.</div>
+            <span class="pc-foot mono">120+ EKİP · 18 ÜLKE · %99 ERİŞİM</span>
+          </div>
+        </div>
+        <div class="template-meta">
+          <div class="template-head">
+            <h3>Şirket özeti</h3>
+          </div>
+          <p>Konumlandırma, rakamlar, önce–sonra ve vizyon. Yatırımcıya 40 saniyede özet.</p>
+          <div class="template-tags mono"><span>16:9</span><span>·</span><span>40 sn</span><span>·</span><span>5 sahne</span><span>·</span><span>Editoryal</span></div>
+          <button class="template-open" type="button" data-open-story="company" aria-label="Şablonu incele: Şirket tanıtımı">Şablonu incele <span aria-hidden="true">→</span></button>
+        </div>
+      </article>
+    </div>
+
+    <p class="grid-note mono" id="filter-note" aria-live="polite">7 akış gösteriliyor · süreler geçişler düşülerek hesaplanır</p>
+  </section>
+
+  <!-- ============================================================ SAHNELER -->
+  <section class="scenes wrap" id="sahneler" aria-labelledby="scenes-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Sahne düzenleri</span>
+        <h2 id="scenes-title">Dokuz düzen, tek ızgara.</h2>
+      </div>
+      <p class="section-lead">Her sahne başlık, alt metin, maddeler ve isteğe bağlı görsel alır. Süre 2–15 saniye arasında ayarlanır.</p>
+    </div>
+
+    <div class="scene-grid">
+      <article class="scene-card">
+        <div class="scene-art scene-art--intro" aria-hidden="true"><span class="sa-k mono"></span><span class="sa-h"></span><span class="sa-h short"></span><span class="sa-line"></span></div>
+        <div class="scene-body"><h3>Açılış</h3><p>Kanca ve tek cümlelik vaat. Videonun ilk üç saniyesi.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--feature" aria-hidden="true"><span class="sa-h"></span><span class="sa-text"></span><span class="sa-bullets"><i></i><i></i><i></i></span></div>
+        <div class="scene-body"><h3>Özellik</h3><p>Bir özelliği üç maddeyle aç; metin ve görsel yan yana.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--split" aria-hidden="true"><span class="sa-media"></span><span class="sa-col"><i></i><i></i><i class="short"></i></span></div>
+        <div class="scene-body"><h3>Bölünmüş</h3><p>Görsel solda, anlatım sağda. Önce–sonra karşıtlıkları için.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--stats" aria-hidden="true"><span class="sa-stat"><b>%40</b><i></i></span><span class="sa-stat"><b>72</b><i></i></span><span class="sa-stat"><b>3×</b><i></i></span></div>
+        <div class="scene-body"><h3>İstatistik</h3><p>Üç büyük rakam ve kısa etiket. Kanıtı tek bakışta göster.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--gallery" aria-hidden="true"><span class="sa-tile"></span><span class="sa-tile"></span><span class="sa-tile"></span><span class="sa-tile"></span></div>
+        <div class="scene-body"><h3>Galeri</h3><p>İki–dört görseli ızgarada göster; metin altta kalır.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--quote" aria-hidden="true"><span class="sa-quote">“</span><span class="sa-qline"></span><span class="sa-qline short"></span><span class="sa-by mono"></span></div>
+        <div class="scene-body"><h3>Alıntı</h3><p>Tek bir cümleyi büyüt; kaynağı ve unvanı altta tut.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--compare" aria-hidden="true"><span class="sa-before mono">ÖNCE</span><span class="sa-arrow">→</span><span class="sa-after mono">SONRA</span></div>
+        <div class="scene-body"><h3>Karşılaştırma</h3><p>İki durumu karşı karşıya koy; değişimi okla vurgula.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--list" aria-hidden="true"><span class="sa-row mono">01</span><span class="sa-row mono">02</span><span class="sa-row mono">03</span></div>
+        <div class="scene-body"><h3>Numaralı liste</h3><p>Adımları sırayla ver. Eğitim ve süreç anlatımı için.</p></div>
+      </article>
+      <article class="scene-card">
+        <div class="scene-art scene-art--outro" aria-hidden="true"><span class="sa-h"></span><span class="sa-cta mono">CTA</span><span class="sa-line"></span></div>
+        <div class="scene-body"><h3>Kapanış</h3><p>Tek bir çağrı bırak: kaydet, dene veya siteye git.</p></div>
+      </article>
+    </div>
+
+    <div class="scene-foot mono">
+      <span>Her sahne için ayrı vurgu rengi ve açık/koyu zemin</span>
+      <span>18 geçiş türü · efektler · el çizimi vurgular</span>
+    </div>
+  </section>
+
+  <!-- ============================================================ ÖRNEK ÇIKTI -->
+  <section class="sample wrap" id="ornek" aria-labelledby="sample-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Örnek çıktı</span>
+        <h2 id="sample-title">Şablonlardan biri,<br>gerçek render.</h2>
+      </div>
+      <p class="section-lead">Ürün tanıtımı şablonu bu depodaki render hattıyla 30 saniyelik sessiz örnek olarak üretildi. Şablon penceresindeki oynatıcı bir önizleme; bu dosya ise <code>out/</code> altına yazılan çıktının kendisi.</p>
+    </div>
+
+    <div class="sample-layout">
+      <figure class="sample-player">
+        <video
+          controls
+          preload="none"
+          data-poster="shots/ornek-poster.jpg"
+          width="960"
+          height="540"
+          playsinline
+          aria-label="Ürün tanıtımı şablonundan 30 saniyelik sessiz örnek video"
+        >
+          <source src="shots/ornek.mp4" type="video/mp4">
+          <p>Tarayıcın videoyu oynatamıyor. <a href="shots/ornek.mp4" download>Örnek MP4'ü indir</a>.</p>
+        </video>
+        <figcaption class="mono">ÜRÜN TANITIMI · 30 SN · 4 SAHNE · SESSİZ</figcaption>
+      </figure>
+
+      <div class="sample-side">
+        <dl class="sample-meta">
+          <div><dt>Şablon</dt><dd>Ürün tanıtımı · editorial</dd></div>
+          <div><dt>Çıktı</dt><dd>960 × 540 · 30 fps</dd></div>
+          <div><dt>Ses</dt><dd>Yok · sessiz örnek</dd></div>
+          <div><dt>Dosya</dt><dd>~250 KB · H.264 / MP4</dd></div>
+          <div><dt>Üreten</dt><dd><code>tools/render-spec.mjs</code></dd></div>
+        </dl>
+        <p class="sample-note">Web için küçültüldü ve sessiz tutuldu; uygulama aynı şablonu 1080p, sesli ve altyazılı olarak render eder. <a href="shots/ornek.mp4" download>MP4'ü indir</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ STATEMENT / MOMENT -->
+  <section class="statement" id="yerel" aria-labelledby="statement-title">
+    <div class="statement-inner wrap statement-grid">
+      <div class="statement-copy">
+        <span class="eyebrow">Bulutsuz</span>
+        <h2 class="statement-line" id="statement-title">
+          <span class="word">Bulut</span> <span class="word">yok.</span>
+          <span class="word">Hesap</span> <span class="word">yok.</span>
+          <span class="word">Yükleme</span> <span class="word">kuyruğu</span> <span class="word">yok.</span>
+        </h2>
+        <p class="statement-sub">
+          Proje dosyaları <code>studio-projects/</code>, medya <code>public/studio/</code>,
+          çıktılar <code>out/</code> altında. <em>Video bu bilgisayarda kalır.</em>
+        </p>
+        <div class="statement-rule" aria-hidden="true"><i></i></div>
+      </div>
+
+      <figure class="disk-card" aria-labelledby="disk-title">
+        <figcaption class="disk-head">
+          <span class="mono" id="disk-title">C:/Kadraj</span>
+          <span class="mono disk-badge"><span class="dot on"></span> yerel</span>
+        </figcaption>
+        <ul class="disk-list">
+          <li>
+            <code>studio-projects/</code>
+            <span>Proje tanımı, başlıklar, altyazılar · yedekle</span>
+          </li>
+          <li>
+            <code>public/studio/</code>
+            <span>Projeye kopyalanan görsel, video, ses · yedekle</span>
+          </li>
+          <li>
+            <code>out/</code>
+            <span>Render çıktısı ve kapak karesi · teslim et</span>
+          </li>
+          <li class="is-dim">
+            <code>.cache/</code>
+            <span>Render paketi ve Whisper modelleri · yeniden üretilir</span>
+          </li>
+        </ul>
+        <p class="disk-note mono">YÜKLEME YOK · HESAP YOK · DOSYALAR SENDE</p>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ============================================================ SES -->
+  <section class="voice" id="ses" aria-labelledby="voice-title">
+    <div class="wrap">
+      <div class="section-head">
+        <div>
+          <span class="eyebrow">Seslendirme</span>
+          <h2 id="voice-title">Üç yerel motor.<br>Tek metin kutusu.</h2>
+        </div>
+        <p class="section-lead">Motor kurulu değilse yalnızca o seçenek devre dışı kalır; yazı, görsel, müzik ve render çalışmaya devam eder.</p>
+      </div>
+
+      <div class="voice-layout">
+        <div class="engine-list">
+          <article class="engine-card">
+            <div class="engine-head">
+              <h3>Antalia-2 Mini</h3>
+              <span class="engine-badge mono"><span class="dot on"></span> hafif</span>
+            </div>
+            <p>Hızlı ve hafif. Model paketle birlikte gelir; <code>antalia-mini</code> komutu PATH'te olmalı.</p>
+            <code class="cmd">pip install antalia-mini</code>
+          </article>
+
+          <article class="engine-card">
+            <div class="engine-head">
+              <h3>EMA Lightning</h3>
+              <span class="engine-badge mono">48 kHz</span>
+            </div>
+            <p>Doğal Türkçe. Model ilk kullanımda indirilir; sonraki üretimler çevrimdışı çalışabilir.</p>
+            <code class="cmd">pip install ema-lightning</code>
+          </article>
+
+          <article class="engine-card">
+            <div class="engine-head">
+              <h3>Piper DFKI</h3>
+              <span class="engine-badge mono">tr_TR-dfki</span>
+            </div>
+            <p>Model ilk kullanımda <code>%LOCALAPPDATA%\Kadraj\tts\piper</code> altına iner.</p>
+            <code class="cmd">pip install piper-tts</code>
+          </article>
+        </div>
+
+        <div class="voice-panel" role="region" aria-label="Seslendirme örneği">
+          <div class="voice-panel-head">
+            <span class="mono">SESLENDİRME</span>
+            <span class="voice-status mono"><span class="dot on"></span> 3 / 3 hazır</span>
+          </div>
+          <div class="voice-meter" aria-hidden="true">
+            <i style="--h:22%"></i><i style="--h:48%"></i><i style="--h:72%"></i><i style="--h:38%"></i><i style="--h:88%"></i><i style="--h:56%"></i><i style="--h:30%"></i><i style="--h:64%"></i><i style="--h:44%"></i><i style="--h:78%"></i><i style="--h:34%"></i><i style="--h:52%"></i><i style="--h:20%"></i><i style="--h:68%"></i><i style="--h:42%"></i><i style="--h:58%"></i><i style="--h:28%"></i><i style="--h:74%"></i><i style="--h:46%"></i><i style="--h:36%"></i>
+          </div>
+          <div class="voice-wave" aria-hidden="true">
+            <svg viewBox="0 0 320 56" preserveAspectRatio="none"><path d="M0 28h12l6-14 8 30 9-22 8 34 7-26 8 12 10-18 7 26 9-32 8 22 9-10 7 18 8-26 10 36 7-20 9 8 8-16 10 24 7-12 8 16 9-28 8 20 10-6 7 14 9-22 8 30 9-16 9 8 8-12 10 20 7-24 9 10 8-6 9 14 7-18 10 24 7-8" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <label class="voice-label mono" for="voice-sample">Metin</label>
+          <p class="voice-text" id="voice-sample">Kurulumdan sonuca, tek akış. Günlük işleri tek yerde topla.</p>
+          <div class="voice-actions">
+            <span class="voice-speed mono">1.0×</span>
+            <span class="voice-add">Seslendir ve ekle <span aria-hidden="true">→</span></span>
+          </div>
+          <p class="voice-note mono">Klip, üretildiği motoru saklar · Yeniden üret aynı motoru kullanır</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================ RENDER -->
+  <section class="render wrap" id="render" aria-labelledby="render-title">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Render</span>
+        <h2 id="render-title">Taslakta dene,<br>yüksekte teslim et.</h2>
+      </div>
+      <p class="section-lead">Render, arayüzden bağımsız bir süreçte çalışır. İlerleme satır satır JSON olarak akar; pencere iş bitmeden kapanmaz.</p>
+    </div>
+
+    <div class="render-layout">
+      <div class="preset-list">
+        <article class="preset">
+          <div class="preset-top"><h3>Taslak</h3><span class="mono">EN HIZLI</span></div>
+          <p>Yarı ölçek. Metin, ritim ve geçiş kontrolü için.</p>
+          <span class="preset-bar" aria-hidden="true"><i style="--w:32%"></i></span>
+        </article>
+        <article class="preset preset--on">
+          <div class="preset-top"><h3>Dengeli</h3><span class="mono">1080p</span></div>
+          <p>Tam ölçek, günlük kullanım. Yayın öncesi son kontrol.</p>
+          <span class="preset-bar" aria-hidden="true"><i style="--w:66%"></i></span>
+        </article>
+        <article class="preset">
+          <div class="preset-top"><h3>Yüksek</h3><span class="mono">ARŞİV</span></div>
+          <p>Tam ölçek, net görüntü. Arşiv ve yayın kalitesi.</p>
+          <span class="preset-bar" aria-hidden="true"><i style="--w:92%"></i></span>
+        </article>
+      </div>
+
+      <figure class="render-console">
+        <div class="console-bar">
+          <span class="mono">render-spec · kadraj</span>
+          <span class="mono console-state"><span class="dot on"></span> hazır</span>
+        </div>
+        <div class="console-body mono">
+          <p><span class="c-dim">$</span> npm run app</p>
+          <p class="c-dim">› paket hazır · .cache/remotion-bundle</p>
+          <p>› Remotion paketleniyor</p>
+          <p>› Kompozisyon hazırlanıyor</p>
+          <p>› Kareler render ediliyor <span class="c-pct">%100</span></p>
+          <p>› Ses ölçülüyor · <span class="c-amber">-16 LUFS</span> · <span class="c-amber">-1.5 dBTP</span></p>
+          <p class="c-ok">✓ out/urun-tanitimi.mp4 <span class="c-dim">· 30 sn</span></p>
+        </div>
+        <div class="console-foot">
+          <span class="mono">H.264 · MP4</span>
+          <span class="mono">EBU R128</span>
+          <span class="mono">LRA 11</span>
+        </div>
+        <figcaption class="mono console-note">RENDER HATTI · TEMSİLİ ÇIKTI</figcaption>
+      </figure>
+    </div>
+
+    <div class="render-notes">
+      <div><span class="mono">01</span><p>Ses varsa iki geçişli <code>loudnorm</code> uygulanır; ses yoksa normalizasyon atlanır.</p></div>
+      <div><span class="mono">02</span><p>Efektli sahnelerde render, WebGL2 arka ucunu kullanır. Taslak presetinde efekt maliyeti bilinçli kabul edilir.</p></div>
+      <div><span class="mono">03</span><p>Çıktılar <code>out/</code> altına yazılır. Render panelinden son kayıtlar açılabilir.</p></div>
+    </div>
+  </section>
+
+  <!-- ============================================================ KURULUM -->
+  <section class="install wrap" id="kurulum" aria-labelledby="install-title">
+    <div class="install-copy">
+      <span class="eyebrow">Kurulum</span>
+      <h2 id="install-title">Paketi indir,<br>atölyeyi aç.</h2>
+      <p class="install-lead">Windows 10/11 için hazır kurulum paketi GitHub Releases'te: <strong>NSIS <code>.exe</code></strong> (61,4 MB) veya <strong>MSI</strong> (108,4 MB). Paketler <strong>kod imzasız</strong> dağıtılır; SmartScreen “<strong>Windows kişisel bilgisayarınızı korudu</strong>” derse <em>Ek bilgi</em> → <em>Yine de çalıştır</em> ile devam edilir (klasik “Yayımcı doğrulanamadı” penceresinde <em>Çalıştır</em>). İndirdiğin dosyanın özetini <code>checksums.txt</code> ile karşılaştır. Render hattı için Node.js <code>22.18+</code> (22.x) veya <code>24+</code> gerekir; kurulum paketi Node içermez.</p>
+
+      <div class="install-actions">
+        <a class="btn btn--solid" href="https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe">
+          Windows kurulum paketini indir
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v8m0 0 3.2-3.2M8 10 4.8 6.8M3 13h10" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="https://github.com/Memati8383/kadraj/releases/tag/v1.0.0">Sürüm notları · MSI · özetler</a>
+      </div>
+      <p class="install-hash mono"><strong>SHA-256 (exe)</strong><br><code>7adc619cd75bbe3170242b5d110a67fba848aaec1894b18be1f606e7120f28a6</code><br>Windows PowerShell: <code>Get-FileHash .\Kadraj_1.0.0_x64-setup.exe -Algorithm SHA256</code></p>
+
+      <h3 class="install-subtitle">Kaynaktan kurmak istersen</h3>
+      <p class="install-lead install-lead--tight">Kaynak kurulumu <code>git</code>, Rust kararlı araç zinciri ve MSVC/C++ Build Tools ister; ilk derleme uzun sürebilir. ffmpeg'i ayrıca kurman gerekmez: Remotion'ın compositor paketiyle gelir, istenirse <code>KADRAJ_FFMPEG</code> ile harici bir sürüm gösterilebilir.</p>
+
+      <ol class="install-steps">
+        <li>
+          <span class="step-no mono">01</span>
+          <div>
+            <h3>Depoyu klonla <span class="opt mono">git gerekir</span></h3>
+            <code class="cmd">git clone https://github.com/Memati8383/kadraj.git
+cd kadraj</code>
+          </div>
+        </li>
+        <li>
+          <span class="step-no mono">02</span>
+          <div>
+            <h3>Bağımlılıkları kur</h3>
+            <code class="cmd">npm install</code>
+          </div>
+        </li>
+        <li>
+          <span class="step-no mono">03</span>
+          <div>
+            <h3>Masaüstü uygulamasını aç</h3>
+            <code class="cmd">npm run app</code>
+          </div>
+        </li>
+        <li>
+          <span class="step-no mono">04</span>
+          <div>
+            <h3>Seslendirmeyi ekle <span class="opt mono">isteğe bağlı</span></h3>
+            <code class="cmd">pip install antalia-mini
+pip install ema-lightning
+pip install piper-tts</code>
+          </div>
+        </li>
+      </ol>
+
+      <div class="install-actions">
+        <a class="btn btn--solid" href="https://github.com/Memati8383/kadraj" target="_blank" rel="noreferrer noopener">
+          GitHub deposunu aç
+          <svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <span class="mono install-note">PAKETLER KOD İMZASIZ · SHA-256 ÖZETİYLE DOĞRULA · İLK DERLEME RUST BAĞIMLILIKLARI İÇİN UZUN SÜREBİLİR</span>
+      </div>
+    </div>
+
+    <section class="req-card" aria-labelledby="req-title">
+      <div class="req-head">
+        <span class="mono" id="req-title">GEREKSİNİMLER</span>
+        <span class="mono">WIN 10 / 11</span>
+      </div>
+      <dl class="req-list">
+        <div><dt>İşletim sistemi</dt><dd>Windows 10 veya 11 · 64-bit · WebView2 Runtime</dd></div>
+        <div><dt>Node.js</dt><dd><code>22.18+</code> (22.x) · <code>24+</code></dd></div>
+        <div><dt>Rust</dt><dd>Kararlı araç zinciri · geliştirme ve derleme için</dd></div>
+        <div><dt>C++ Build Tools</dt><dd>MSVC ve Windows SDK · Tauri derlemesi için</dd></div>
+        <div><dt>Python</dt><dd><code>3.10–3.13</code> · yalnızca EMA ve Piper için isteğe bağlı</dd></div>
+        <div><dt>İnternet</dt><dd><code>npm install</code>, ilk model indirmeleri ve ilk derleme için</dd></div>
+      </dl>
+      <p class="req-foot mono">VERİLER: studio-projects/ · public/studio/ · out/</p>
+      <p>Paketlenmiş sürümde de render için Node.js gerekir; kullanıcı ayrıca kurar.</p>
+      <div class="setup-checklist">
+        <h3>Kuruluma hazırlık</h3>
+        <p>Bu liste senin işaretlediğin notları tutar; bilgisayarındaki yazılımları algılamaz.</p>
+        <label><input type="checkbox" data-setup-check="node"> Desteklenen Node.js sürümünü kurdum</label>
+        <label><input type="checkbox" data-setup-check="rust"> Rust kararlı araç zincirini kurdum</label>
+        <label><input type="checkbox" data-setup-check="msvc"> MSVC ve Windows SDK'yı kurdum</label>
+        <label><input type="checkbox" data-setup-check="webview"> WebView2 Runtime hazır</label>
+        <p class="setup-progress mono" role="status" id="setup-progress">0 / 4 adım işaretlendi</p>
+        <button type="button" class="command-copy" id="setup-reset">İşaretleri temizle</button>
+        <p id="setup-storage-note" class="section-lead" hidden>Tarayıcı depolaması kullanılamıyor; işaretler yalnızca bu sayfa açıkken korunur.</p>
+      </div>
+    </section>
+  </section>
+
+  <!-- ============================================================ SSS -->
+  <section class="faq wrap" id="sss" aria-labelledby="faq-title">
+    <div class="faq-head">
+      <span class="eyebrow">SSS</span>
+      <h2 id="faq-title">Kısa cevaplar.</h2>
+      <p class="section-lead">Kurulum ve render hakkında kısa cevaplar.</p>
+    </div>
+
+    <div class="faq-tools" hidden id="faq-tools">
+      <label class="template-search" for="faq-search"><span>Sorularda ara</span>
+        <input type="search" id="faq-search" placeholder="Node, altyazı, internet…" aria-controls="faq-list">
+      </label>
+      <button class="command-copy" type="button" id="faq-reset">Aramayı temizle</button>
+      <p class="grid-note mono" id="faq-count" role="status"></p>
+    </div>
+    <div class="faq-list" id="faq-list">
+      <details>
+        <summary>Hazır kurulum paketi var mı?<span aria-hidden="true">+</span></summary>
+        <p>Evet. <code>v1.0.0</code> sürümü <a href="https://github.com/Memati8383/kadraj/releases/tag/v1.0.0">GitHub Releases</a>'te yayımlandı: NSIS <code>.exe</code> ve MSI paketleri ile <code>checksums.txt</code>. Paketler <strong>kod imzasız</strong>; SmartScreen “Windows kişisel bilgisayarınızı korudu” derse <em>Ek bilgi</em> → <em>Yine de çalıştır</em> ile devam edilir ve SHA-256 özeti <a href="#kurulum">kurulum bölümündeki</a> değerle karşılaştırılır. Kaynak koddan kurulum da desteklenir; o yol Rust ve C++ araçlarını gerektirir.</p>
+      </details>
+      <details>
+        <summary>Node.js'i nereden kurayım?<span aria-hidden="true">+</span></summary>
+        <p><a href="https://nodejs.org/" target="_blank" rel="noreferrer noopener">Node.js resmî sitesinden</a> desteklenen LTS sürümünü kur ve Kadraj'ı yeniden aç. Paketlenmiş uygulamada da video üretimi için Node.js gerekir.</p>
+      </details>
+      <details>
+        <summary>Kaynak kodunu yeniden dağıtabilir miyim?<span aria-hidden="true">+</span></summary>
+        <p>Evet. Kadraj <strong>MIT veya Apache-2.0</strong> lisanslarından biriyle kullanılabilir (SPDX: <code>MIT OR Apache-2.0</code>); ticari kullanım ve yeniden dağıtım dahildir. Lisans metinleri depodaki <code>LICENSES/</code> klasöründedir. Üçüncü taraf bileşenler ve medya kendi lisanslarıyla gelir; ayrıntılar <code>CREDITS.md</code> ve <code>REUSE.toml</code> içinde. Remotion kullanımı Remotion License'a tabidir.</p>
+      </details>
+      <details>
+        <summary>İnternet bağlantısı gerekiyor mu?<span aria-hidden="true">+</span></summary>
+        <p>Yalnızca ilk <code>npm install</code>, ilk model indirmeleri ve ilk derleme için. Kurulumdan sonra proje düzenleme, seslendirme ve render çevrimdışı çalışabilir.</p>
+      </details>
+      <details>
+        <summary>Seslendirme motoru kurulu değilse ne olur?<span aria-hidden="true">+</span></summary>
+        <p>Yalnızca o motor devre dışı kalır. Uygulamanın geri kalanı çalışır; yazı, görsel, müzik ve render etkilenmez. Ana ekranın alt bilgisinde <strong>x/3 motor hazır</strong> özeti görünür.</p>
+      </details>
+      <details>
+        <summary>Videolar ve projeler nereye kaydediliyor?<span aria-hidden="true">+</span></summary>
+        <p>Proje tanımı <code>studio-projects/</code>, projeye kopyalanan medya <code>public/studio/</code>, render çıktısı <code>out/</code> altına yazılır. Yüklediğin orijinal dosya kendi klasöründe kalır; yalnızca kopya alınır.</p>
+      </details>
+      <details>
+        <summary>Render ne kadar sürer?<span aria-hidden="true">+</span></summary>
+        <p>Donanıma ve seçilen preset’e bağlıdır. Taslak yarı ölçekte en hızlı seçenektir; dengeli ve yüksek tam ölçekte render eder. İlerleme yüzdesi, aşama ve süre tahmini panelde görünür.</p>
+      </details>
+      <details>
+        <summary>Altyazıyı nasıl eklerim?<span aria-hidden="true">+</span></summary>
+        <p>Otomatik altyazı yerel Whisper ile üretilir; model <code>.cache/whisper/</code> altına iner. Çıktı kelime token’larıdır ve satırlara birleştirilir; yayına vermeden önce düzeltilmelidir.</p>
+      </details>
+      <details>
+        <summary>Hangi platformlarda çalışır?<span aria-hidden="true">+</span></summary>
+        <p>Bu depo Windows 10/11 için hazırlanmıştır. Tauri 2 ve Remotion tarafı taşınabilir olsa da README’deki kurulum ve paketleme Windows’a göre anlatılır.</p>
+      </details>
+    </div>
+
+    <div class="faq-cta">
+      <p>İlk derlemenin süresi bilgisayarına ve bağlantına bağlıdır. Başlamak için <a href="#kurulum">kurulum adımlarını incele</a>.</p>
+      <a class="btn btn--solid" href="https://github.com/Memati8383/kadraj" target="_blank" rel="noreferrer noopener">
+        Depoyu GitHub'da aç
+        <svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3h7v7M13 3 5 11" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-mark-arm up"></span><span class="brand-mark-arm down"></span><span class="brand-mark-strip"></span></span>
+        <span class="brand-word">KADRAJ</span>
+      </a>
+      <p>Yerel video atölyesi.<br>Kurgu masada kalır, video senin olur.</p>
+      <span class="mono footer-stack">TAURI 2 · REACT 19 · REMOTION 4</span>
+    </div>
+
+    <nav class="footer-links" aria-label="Alt bölümler">
+      <div>
+        <span class="mono">ATÖLYE</span>
+        <a href="#sablonlar">Şablonlar</a>
+        <a href="#sahneler">Sahne düzenleri</a>
+        <a href="#ornek">Örnek çıktı</a>
+        <a href="#ses">Seslendirme</a>
+        <a href="#render">Render</a>
+      </div>
+      <div>
+        <span class="mono">BAŞLA</span>
+        <a href="#kurulum">Kurulum</a>
+        <a href="#sss">SSS</a>
+        <a href="https://github.com/Memati8383/kadraj" target="_blank" rel="noreferrer noopener">GitHub deposu</a>
+        <a href="https://www.remotion.dev/docs/" target="_blank" rel="noreferrer noopener">Remotion dokümanları</a>
+      </div>
+      <div>
+        <span class="mono">BELGE</span>
+        <a href="lisans.html">Lisans</a>
+        <a href="gizlilik.html">Gizlilik</a>
+        <a href="https://github.com/Memati8383/kadraj/blob/main/CREDITS.md" target="_blank" rel="noreferrer noopener">Emeği geçenler</a>
+      </div>
+    </nav>
+
+    <div class="footer-note">
+      <span class="mono">BULUTSUZ</span>
+      <p>Hesap yok, bulut yok, yükleme kuyruğu yok. Proje ve çıktı dosyaları sende kalır.</p>
+      <span class="mono footer-year">© 2026 KADRAJ</span>
+    </div>
+  </div>
+</footer>
+
+<dialog class="tpl-dialog" id="template-dialog" tabindex="-1" aria-labelledby="tpl-dialog-title" aria-describedby="tpl-dialog-description">
+  <div class="tpl-shell">
+    <header class="tpl-bar">
+      <p class="tpl-bar-brand"><b>Kadraj</b><span class="tpl-bar-sep" aria-hidden="true">/</span>Şablonlar</p>
+      <div class="tpl-bar-side">
+        <span class="tpl-count" id="tpl-dialog-count" aria-live="polite"></span>
+        <button class="tpl-close" type="button" aria-label="Şablon penceresini kapat">
+          <span class="tpl-close-label">Kapat</span>
+          <kbd aria-hidden="true">Esc</kbd>
+          <span class="tpl-close-icon" aria-hidden="true">
+            <svg width="13" height="13" viewBox="0 0 16 16"><path d="M4 4l8 8M12 4l-8 8" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+          </span>
+        </button>
+      </div>
+    </header>
+
+    <div class="tpl-main">
+      <section class="tpl-stage" aria-label="Şablon önizlemesi">
+        <div class="tpl-player" id="tpl-player-slot">
+          <iframe id="tpl-player" title="Şablon videosu" loading="lazy" allow="autoplay"></iframe>
+        </div>
+        <button class="tpl-arrow tpl-arrow--prev" type="button" id="tpl-dialog-prev" aria-label="Önceki şablon">
+          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5L8 12l6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button class="tpl-arrow tpl-arrow--next" type="button" id="tpl-dialog-next" aria-label="Sonraki şablon">
+          <svg width="17" height="17" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5L16 12l-6.5 6.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </section>
+
+      <aside class="tpl-panel">
+        <div class="tpl-panel-scroll">
+          <div class="tpl-panel-copy" id="tpl-panel-copy">
+            <p class="tpl-kicker" id="tpl-dialog-kicker">Şablon</p>
+            <h2 id="tpl-dialog-title">Şablon</h2>
+            <p class="tpl-lead" id="tpl-dialog-description"></p>
+            <dl class="tpl-facts" id="tpl-dialog-facts"></dl>
+            <div class="tpl-scenes-wrap">
+              <h3 class="tpl-scenes-title">Sahneler</h3>
+              <div class="tpl-timeline" id="tpl-dialog-timeline" aria-hidden="true"></div>
+              <ol class="tpl-scenes" id="tpl-dialog-scenes"></ol>
+            </div>
+          </div>
+        </div>
+        <div class="tpl-panel-foot">
+          <a class="btn btn--solid" href="#kurulum" id="tpl-dialog-install">Kurulum adımlarına git</a>
+          <p class="tpl-foot-note">
+            Kayıt gerçek şablon kompozisyonuyla tarayıcıda oynar. Metin, görsel ve seslendirme
+            masaüstü uygulamasında düzenlenir.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+</dialog>
+
+<script src="main.js" defer></script>
+</body>
+</html>
