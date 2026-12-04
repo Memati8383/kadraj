@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://memati8383.github.io/kadraj/sitemap.xml

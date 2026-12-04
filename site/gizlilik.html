@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gizlilik — Kadraj</title>
+<meta name="description" content="Kadraj hesap açmaz, telemetri göndermez, projeleri buluta yüklemez. Hangi verinin nerede tutulduğu, ne zaman silindiği ve ağın ne zaman kullanıldığı.">
+<meta name="theme-color" content="#07080b">
+<link rel="canonical" href="https://memati8383.github.io/kadraj/gizlilik.html">
+<meta property="og:url" content="https://memati8383.github.io/kadraj/gizlilik.html">
+<meta property="og:site_name" content="Kadraj">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gizlilik — Kadraj">
+<meta property="og:description" content="Hesap yok, telemetri yok, bulut yok. Projeler ve çıktılar bu bilgisayarda kalır.">
+<meta property="og:locale" content="tr_TR">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-latin-ext-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip-link" href="#main">İçeriğe geç</a>
+
+<header class="site-nav">
+  <a class="brand" href="index.html">
+    <span class="brand-mark" aria-hidden="true"><span class="brand-mark-arm up"></span><span class="brand-mark-arm down"></span><span class="brand-mark-strip"></span></span>
+    <span class="brand-word">KADRAJ</span>
+  </a>
+  <nav class="doc-nav" aria-label="Belge sayfaları">
+    <a href="lisans.html">Lisans</a>
+    <a href="gizlilik.html" aria-current="page">Gizlilik</a>
+  </nav>
+</header>
+
+<main id="main" class="doc wrap">
+  <div class="doc-head">
+    <span class="eyebrow">Belge</span>
+    <h1>Gizlilik</h1>
+    <p class="doc-lead">Kadraj hesap açmaz, telemetri göndermez ve projelerini buluta yüklemez. Bu sayfa hangi verinin nerede tutulduğunu, ne zaman silindiğini ve ağın ne zaman kullanıldığını yazılı hale getirir.</p>
+    <p class="doc-meta mono">SÜRÜM 1.0.0 · YÜRÜRLÜK: 15 ARALIK 2026</p>
+  </div>
+
+  <article class="doc-body">
+    <section aria-labelledby="ozet">
+      <h2 id="ozet">Kısa özet</h2>
+      <div class="doc-table-wrap">
+        <table class="doc-table">
+          <thead>
+            <tr><th scope="col">Veri</th><th scope="col">Toplanır mı</th><th scope="col">Nerede</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Proje, medya ve render çıktısı</td><td>Hayır</td><td>Yalnız senin diskinde</td></tr>
+            <tr><td>Kullanım istatistiği, tıklama, oturum</td><td><strong>Yok</strong></td><td>—</td></tr>
+            <tr><td>Hesap, e-posta, kimlik</td><td><strong>Yok</strong></td><td>—</td></tr>
+            <tr><td>Çökme raporu</td><td>Otomatik gönderim yok</td><td>Yerel günlük</td></tr>
+            <tr><td>Tanılama günlüğü</td><td>Yalnız yerel, sen dışa aktarırsan</td><td><code>logs/kadraj.jsonl</code></td></tr>
+            <tr><td>Model indirme</td><td>Yalnız senin başlattığın indirme</td><td><code>.cache/whisper/</code></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Reklam kimliği, parmak izi (fingerprinting), üçüncü taraf betiği, uzak yazı tipi veya CDN yoktur. Arayüz varlıkları paketin içindedir.</p>
+    </section>
+
+    <section aria-labelledby="konum">
+      <h2 id="konum">Verinin tutulduğu yerler</h2>
+      <div class="doc-table-wrap">
+        <table class="doc-table">
+          <thead>
+            <tr><th scope="col">Klasör</th><th scope="col">İçerik</th><th scope="col">Kim siler</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><code>studio-projects/</code></td><td>Proje JSON'ları, altyazılar</td><td>Sen (uygulamada <strong>Sil</strong>)</td></tr>
+            <tr><td><code>public/studio/</code></td><td>Projeye aktardığın görsel, video, ses</td><td>Sen</td></tr>
+            <tr><td><code>out/</code></td><td>Render çıktısı, küçük resim, kapak karesi</td><td>Sen; araçlar geçici dosyaları temizler</td></tr>
+            <tr><td><code>logs/</code></td><td>Yerel tanılama günlüğü (512 KiB × 4)</td><td>Sen; döndürme eskiyi düşürür</td></tr>
+            <tr><td><code>.cache/whisper/</code></td><td>İndirdiğin Whisper modelleri</td><td>Sen (dosyayı silmek yeterli)</td></tr>
+            <tr><td><code>.cache/remotion-bundle/</code></td><td>Render paket önbelleği</td><td>Sen; yeniden üretilir</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Günlükte ev dizini <code>~</code>, e-posta <code>***@***</code> ve uzun anahtarlar <code>&lt;gizli&gt;</code> olarak maskelenir. Biçim ve döndürme kuralları depodaki <code>docs/tanilama.md</code> dosyasındadır.</p>
+    </section>
+
+    <section aria-labelledby="saklama">
+      <h2 id="saklama">Saklama süresi</h2>
+      <ul>
+        <li><strong>Otomatik silme yok:</strong> proje ve çıktı, sen silene kadar durur.</li>
+        <li><strong>Günlük:</strong> dosya 512 KiB'ı aşınca döndürülür; en fazla üç yedek tutulur, daha eskisi düşer.</li>
+        <li><strong>Geçici dosyalar:</strong> render sonunda <code>*.tmp.mp4</code>, <code>*.tmp.wav</code>, <code>*.tmp.m4a</code> ve <code>*.bak</code> temizlenir.</li>
+        <li><strong>Küçük resim önbelleği:</strong> <code>out/</code> altında üretilir; kullanılmayanlar temizlik aracıyla silinir.</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="silme">
+      <h2 id="silme">Verini nasıl silersin</h2>
+      <ol>
+        <li><strong>Tek proje:</strong> ana ekranda projenin <strong>Sil</strong> düğmesi; proje klasörü ve çıktıları kaldırılır.</li>
+        <li><strong>Her şey:</strong> uygulamayı kapat, proje kökünü sil. Kadraj başka bir yere kopya bırakmaz.</li>
+        <li><strong>Günlük:</strong> <code>logs/</code> klasörünü sil; uygulama yeniden oluşturur.</li>
+        <li><strong>Modeller:</strong> <code>.cache/whisper/</code> klasörünü sil; gerekirse yeniden indirilir.</li>
+        <li><strong>Tanılama dosyası:</strong> “Dosyaya kaydet” ile oluşturduğun JSON'u sildiğinde hiçbir kopya kalmaz — sunucuya hiç gitmedi.</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="ag">
+      <h2 id="ag">Ağ ne zaman kullanılır</h2>
+      <div class="doc-table-wrap">
+        <table class="doc-table">
+          <thead>
+            <tr><th scope="col">İşlem</th><th scope="col">Konak</th><th scope="col">Ne zaman</th><th scope="col">Doğrulama</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Whisper modeli indirme</td><td><code>huggingface.co</code></td><td>Yalnız senin başlattığın indirme</td><td>SHA-256 + boyut</td></tr>
+            <tr><td>Node.js indirme bağlantısı</td><td><code>nodejs.org</code></td><td>Düğmeye bastığında tarayıcıda</td><td>—</td></tr>
+            <tr><td>Güncelleme denetimi</td><td><code>github.com</code></td><td>Yalnız kullanıcı onayıyla (henüz yayında değil)</td><td>HTTPS + SHA-256</td></tr>
+            <tr><td>Render</td><td>Ağ yok</td><td>—</td><td>—</td></tr>
+            <tr><td>npm kurulumu</td><td><code>registry.npmjs.org</code></td><td>Yalnız geliştirme ve kurulum</td><td>Kilit dosyası</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Uygulama çalışırken kendiliğinden dış ağa çıkmaz; içerik güvenliği politikası yalnız kendi kaynaklarına ve yerel IPC'ye izin verir. Model indirme <strong>isteğe bağlıdır</strong>: model yoksa altyazı üretilmez, diğer işlevler çalışır.</p>
+    </section>
+
+    <section aria-labelledby="cokme">
+      <h2 id="cokme">Çökme raporu</h2>
+      <p>Çökme raporu <strong>yalnız yereldir</strong>. Arayüzde bir hata olduğunda hata sınırı hatayı yakalar ve tarayıcı konsoluna yazar; hiçbir yere göndermez. Rust tarafındaki hatalar <code>logs/</code> altına düşer. Destek için günlüğü <strong>sen</strong> dışa aktarıp paylaşmadıkça kimse görmez.</p>
+      <div class="doc-note">
+        <p>Otomatik çökme gönderimi yoktur. İleride eklenirse varsayılan <strong>kapalı</strong> ve açık onaylı olacaktır.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="ucuncu">
+      <h2 id="ucuncu">Üçüncü taraflar ve hassas veri</h2>
+      <p>Kadraj video üretim aracıdır; yaş doğrulaması, profilleme veya davranış analizi yapmaz. Yüklediğin medya senin sorumluluğundadır: üçüncü kişilerin görüntüsünü veya sesini işlerken izin almak sana aittir.</p>
+      <p>Kod lisansı <a href="lisans.html">Lisans</a> sayfasında; üçüncü taraf bileşenler ve medya atıfları <a href="https://github.com/Memati8383/kadraj/blob/main/CREDITS.md" target="_blank" rel="noopener noreferrer">CREDITS.md</a> dosyasındadır. Fontlar paket içindedir; çalışma anında Google Fonts'a istek atılmaz.</p>
+    </section>
+
+    <section aria-labelledby="degisiklik">
+      <h2 id="degisiklik">Değişiklikler</h2>
+      <p>Politika değişirse sürüm numarası ve tarih güncellenir. Kod ile bu sayfa arasındaki çelişki depodaki gizlilik denetimiyle yakalanır. Sorular için <a href="https://github.com/Memati8383/kadraj/issues" target="_blank" rel="noopener noreferrer">depoda issue aç</a>.</p>
+    </section>
+
+    <div class="doc-foot">
+      <a class="btn btn--ghost" href="index.html">Ana sayfaya dön</a>
+      <a class="btn btn--ghost" href="lisans.html">Lisans</a>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true"><span class="brand-mark-arm up"></span><span class="brand-mark-arm down"></span><span class="brand-mark-strip"></span></span>
+        <span class="brand-word">KADRAJ</span>
+      </a>
+      <p>Yerel video atölyesi.<br>Kurgu masada kalır, video senin olur.</p>
+      <span class="mono footer-stack">TAURI 2 · REACT 19 · REMOTION 4</span>
+    </div>
+
+    <nav class="footer-links" aria-label="Alt bölümler">
+      <div>
+        <span class="mono">ATÖLYE</span>
+        <a href="index.html#sablonlar">Şablonlar</a>
+        <a href="index.html#ornek">Örnek çıktı</a>
+        <a href="index.html#render">Render</a>
+      </div>
+      <div>
+        <span class="mono">BELGE</span>
+        <a href="lisans.html">Lisans</a>
+        <a href="gizlilik.html" aria-current="page">Gizlilik</a>
+        <a href="https://github.com/Memati8383/kadraj" target="_blank" rel="noopener noreferrer">GitHub deposu</a>
+      </div>
+    </nav>
+
+    <div class="footer-note">
+      <span class="mono">BULUTSUZ</span>
+      <p>Hesap yok, bulut yok, yükleme kuyruğu yok. Proje ve çıktı dosyaları sende kalır.</p>
+      <span class="mono footer-year">© 2026 KADRAJ</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
