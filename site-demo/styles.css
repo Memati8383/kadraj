@@ -1,0 +1,82 @@
+:root {
+  color-scheme: dark;
+  --bg: #07080b;
+  --ink: #f2ead9;
+  --muted: #98a0ad;
+  --accent: #f4a63f;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  overflow: hidden;
+}
+
+.stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 100%;
+  padding: 16px;
+}
+
+.frame {
+  width: 100%;
+  max-width: 100%;
+  max-height: calc(100% - 40px);
+  border: 1px solid rgba(242, 234, 217, 0.14);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+/* Dikey videolarda çerçeve ekran yüksekliğini aşmasın. */
+.frame[style*="9 / 16"],
+.frame[style*="1 / 1"] {
+  width: auto;
+  height: calc(100% - 40px);
+}
+
+.hint {
+  margin: 0;
+  color: var(--muted);
+  font-family: "IBM Plex Mono", ui-monospace, Consolas, monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .frame { box-shadow: none; }
+}
+
+/* Site içindeki şablon penceresinde gömülü oynatıcı: çerçeve ve boşluk yok. */
+html[data-embed="true"] body { overflow: hidden; }
+html[data-embed="true"] .stage { padding: 0; gap: 0; }
+html[data-embed="true"] .frame {
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+}
+html[data-embed="true"] .frame[style*="9 / 16"],
+html[data-embed="true"] .frame[style*="1 / 1"] {
+  width: 100%;
+  height: 100%;
+}
