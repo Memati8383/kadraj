@@ -1,7 +1,7 @@
 {
   "name": "my-video",
   "version": "1.0.0",
-  "description": "My Remotion video",
+  "description": "Kadraj — yerel video kurgu stüdyosu",
   "repository": {},
   "license": "UNLICENSED",
   "engines": {
@@ -9,24 +9,56 @@
   },
   "private": true,
   "dependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.2",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/space-grotesk": "^5.3.1",
+    "@remotion/bundler": "4.0.547",
     "@remotion/cli": "4.0.547",
+    "@remotion/player": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "@tauri-apps/api": "^2.13.0",
+    "@tauri-apps/plugin-dialog": "^2.9.0",
+    "lucide-react": "^1.88.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "remotion": "4.0.547"
+    "remotion": "4.0.547",
+    "@fontsource/bricolage-grotesque": "^5.3.1",
+    "@fontsource/newsreader": "^5.3.1",
+    "@remotion/google-fonts": "4.0.547"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.547",
+    "@tauri-apps/cli": "^2.13.0",
     "@types/react": "19.3.0",
+    "@types/react-dom": "^19.3.0",
     "@types/web": "0.0.166",
+    "@vitejs/plugin-react": "^5.2.0",
     "eslint": "10.15.0",
     "prettier": "3.8.1",
-    "typescript": "5.9.3"
+    "typescript": "5.9.3",
+    "vite": "^7.3.8"
   },
   "scripts": {
     "dev": "remotion studio",
+    "studio": "remotion studio",
+    "compositions": "remotion compositions",
+    "render": "remotion render",
+    "render:niko": "remotion render NikoShowcase out/niko-showcase.mp4",
+    "render:erlik": "remotion render ErlikFilm out/erlik-filmi.mp4",
+    "render:erlik-intro": "remotion render ErlikIntro out/erlik-intro.mp4",
+    "still": "remotion still",
+    "new:video": "node tools/new-video.mjs",
+    "app": "tauri dev",
+    "app:build": "tauri build",
+    "app:web": "vite --config studio/vite.config.ts",
+    "app:web:build": "vite build --config studio/vite.config.ts",
+    "app:typecheck": "tsc -p studio/tsconfig.json",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src studio/src && tsc && tsc -p studio/tsconfig.json",
+    "check:encoding": "node tools/check-encoding.mjs",
+    "test": "node --test src/videos/studio/types.test.mts",
+    "verify": "npm run check:encoding && npm run test && npm run lint"
   },
   "allowScripts": {
     "esbuild": false
