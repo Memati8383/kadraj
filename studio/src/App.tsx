@@ -1,5 +1,4 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { X } from "lucide-react";
 import type { StudioSpec, StudioTemplate } from "../../src/videos/studio";
 import { createStudioSpec, normalizeSpec } from "../../src/videos/studio";
 import {
@@ -12,7 +11,7 @@ import {
 import type { Environment, OrphanReport, ProjectSummary } from "./lib/api";
 import { Home } from "./screens/Home";
 import { Editor } from "./screens/Editor";
-import { Button, Modal } from "./components/ui";
+import { Button, Modal, Toast } from "./components/ui";
 
 const HISTORY_LIMIT = 50;
 const COALESCE_MS = 600;
@@ -539,27 +538,22 @@ export const App: React.FC = () => {
   if (route === "editor" && spec) {
     return (
       <>
-        <Editor
-          spec={spec}
-          env={env}
-          saveState={saveState}
-          onChange={changeSpec}
-          onBack={() => {
-            void goHome();
-          }}
-          onUndo={undo}
-          onRedo={redo}
-          canUndo={historyCounts.past > 0}
-          canRedo={historyCounts.future > 0}
-        />
-        {notice ? (
-          <div className="toast" role="status">
-            <span>{notice}</span>
-            <button type="button" onClick={() => setNotice(null)} aria-label="Kapat">
-              <X size={13} />
-            </button>
-          </div>
-        ) : null}
+        <div className="route-frame" key="editor">
+          <Editor
+            spec={spec}
+            env={env}
+            saveState={saveState}
+            onChange={changeSpec}
+            onBack={() => {
+              void goHome();
+            }}
+            onUndo={undo}
+            onRedo={redo}
+            canUndo={historyCounts.past > 0}
+            canRedo={historyCounts.future > 0}
+          />
+        </div>
+        {notice ? <Toast message={notice} onClose={() => setNotice(null)} /> : null}
         {closeModal}
         {closeSaveModal}
       </>
@@ -568,40 +562,35 @@ export const App: React.FC = () => {
 
   return (
     <>
-      <Home
-        projects={projects}
-        env={env}
-        loading={loading}
-        creating={creating}
-        onCreate={createProject}
-        onOpen={(id) => {
-          void openProject(id);
-        }}
-        onDelete={deleteProject}
-        onDuplicate={(id) => {
-          void duplicateProject(id);
-        }}
-        onRename={(id, name) => {
-          void renameProject(id, name);
-        }}
-        onDemo={openDemo}
-        onExport={(id) => {
-          void exportProject(id);
-        }}
-        onImport={() => {
-          void importProject();
-        }}
-        onScanOrphans={scanOrphans}
-        onCleanupOrphans={cleanupOrphans}
-      />
-      {notice ? (
-        <div className="toast" role="status">
-          <span>{notice}</span>
-          <button type="button" onClick={() => setNotice(null)} aria-label="Kapat">
-            <X size={13} />
-          </button>
-        </div>
-      ) : null}
+      <div className="route-frame" key="home">
+        <Home
+          projects={projects}
+          env={env}
+          loading={loading}
+          creating={creating}
+          onCreate={createProject}
+          onOpen={(id) => {
+            void openProject(id);
+          }}
+          onDelete={deleteProject}
+          onDuplicate={(id) => {
+            void duplicateProject(id);
+          }}
+          onRename={(id, name) => {
+            void renameProject(id, name);
+          }}
+          onDemo={openDemo}
+          onExport={(id) => {
+            void exportProject(id);
+          }}
+          onImport={() => {
+            void importProject();
+          }}
+          onScanOrphans={scanOrphans}
+          onCleanupOrphans={cleanupOrphans}
+        />
+      </div>
+      {notice ? <Toast message={notice} onClose={() => setNotice(null)} /> : null}
       {closeModal}
       {closeSaveModal}
     </>

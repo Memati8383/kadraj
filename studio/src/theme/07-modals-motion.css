@@ -1,0 +1,579 @@
+/* ============================================================
+   Katman 7: Modallar, bildirimler, hareket ve duyarlılık
+   ============================================================ */
+
+/* ---------- Modal ---------- */
+
+.modal-backdrop {
+  padding: 28px;
+  background: rgba(3, 4, 7, 0.72);
+  backdrop-filter: blur(12px) saturate(1.1);
+  animation: fade-in 180ms var(--ease) both;
+}
+
+.modal-backdrop.closing {
+  animation: fade-out 160ms var(--ease) both;
+}
+
+.modal {
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background:
+    linear-gradient(180deg, rgba(23, 27, 35, 0.92), rgba(11, 13, 18, 0.98));
+  box-shadow:
+    0 0 0 1px rgba(0, 0, 0, 0.4),
+    0 60px 160px rgba(0, 0, 0, 0.7),
+    0 0 90px rgba(244, 166, 63, 0.05);
+  animation: modal-in 260ms var(--ease-out) both;
+}
+
+.modal.closing {
+  animation: modal-out 160ms var(--ease) both;
+}
+
+.modal::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 18%;
+  right: 18%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--accent-line), transparent);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.modal-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 22px 15px;
+  border-bottom: 1px solid var(--line);
+}
+
+.modal-head h2 {
+  margin: 0;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.modal-head p {
+  margin: 5px 0 0;
+  color: var(--text-3);
+  font-size: 11.5px;
+  line-height: 1.55;
+}
+
+.modal-body {
+  flex: 1;
+  min-height: 0;
+  padding: 20px 22px;
+  overflow-y: auto;
+}
+
+.modal-foot {
+  padding: 14px 18px;
+  border-top: 1px solid var(--line);
+  background: rgba(5, 6, 9, 0.55);
+}
+
+.modal-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+/* ---------- Bildirim ---------- */
+
+.toast {
+  left: 24px;
+  bottom: 24px;
+  gap: 14px;
+  max-width: min(460px, calc(100vw - 48px));
+  padding: 12px 12px 12px 15px;
+  border: 1px solid var(--line-strong);
+  border-left: 2px solid var(--accent);
+  border-radius: var(--radius-sm);
+  background:
+    linear-gradient(90deg, rgba(244, 166, 63, 0.07), transparent 40%),
+    rgba(17, 20, 26, 0.94);
+  color: var(--text-2);
+  font-size: 11.5px;
+  line-height: 1.5;
+  box-shadow:
+    0 24px 60px rgba(0, 0, 0, 0.55),
+    inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(14px);
+  animation: toast-in 240ms var(--ease-out) both;
+}
+
+.toast.closing {
+  animation: toast-out 160ms var(--ease) both;
+}
+
+.toast[role="alert"] {
+  border-left-color: var(--danger);
+  background:
+    linear-gradient(90deg, rgba(242, 116, 95, 0.08), transparent 40%),
+    rgba(17, 20, 26, 0.94);
+}
+
+.toast span {
+  flex: 1;
+  min-width: 0;
+}
+
+.toast button {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  padding: 0;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-3);
+  font-size: 15px;
+  line-height: 1;
+  transition:
+    background var(--dur-2) var(--ease),
+    color var(--dur-2) var(--ease);
+}
+
+.toast button:hover {
+  background: var(--surface-3);
+  color: var(--text);
+}
+
+/* ---------- Sayfa geçişi ---------- */
+
+.route-frame {
+  height: 100%;
+  animation: route-in 420ms var(--ease-out) both;
+}
+
+/* Kademeli girişlerde dolgu "backwards": bitince hover dönüşümleri çalışır */
+
+.templates .template-card {
+  animation: home-rise 560ms var(--ease-out) backwards;
+  animation-delay: calc(var(--i, 0) * 60ms);
+}
+
+.recent-row {
+  animation: k-rise 420ms var(--ease-out) backwards;
+  animation-delay: calc(var(--i, 0) * 40ms);
+}
+
+.quickstart-step {
+  animation: k-rise 480ms var(--ease-out) backwards;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+/* ---------- Hareket ---------- */
+
+@keyframes route-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes k-rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes k-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes k-pop {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes k-sweep {
+  from {
+    transform: scaleX(0);
+    opacity: 0.2;
+  }
+  to {
+    transform: scaleX(1);
+    opacity: 1;
+  }
+}
+
+@keyframes k-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.75;
+  }
+  50% {
+    transform: translateY(3px);
+    opacity: 1;
+  }
+}
+
+@keyframes k-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes k-seg {
+  from {
+    transform: scale(0.94);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* Eski animasyonların yeni karşılıkları */
+
+@keyframes home-rise {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(7px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.975);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes modal-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(14px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes toast-out {
+  from {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: translateY(8px) scale(0.985);
+  }
+}
+
+/* Kademeli giriş — liste öğeleri */
+
+/* (kurallar yukarıda, route-frame bloğunun altında) */
+
+.segment.active {
+  animation: k-seg 200ms var(--ease-out);
+}
+
+/* Kademeli giriş — editör panelleri */
+
+@keyframes k-panel {
+  from {
+    opacity: 0;
+    transform: translateY(5px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.inspector-section {
+  animation: k-panel 340ms var(--ease-out) backwards;
+}
+
+.inspector-section:nth-child(2) {
+  animation-delay: 45ms;
+}
+
+.inspector-section:nth-child(3) {
+  animation-delay: 90ms;
+}
+
+.inspector-section:nth-child(n + 4) {
+  animation-delay: 110ms;
+}
+
+.scene-list .scene-card {
+  animation: k-rise 380ms var(--ease-out) backwards;
+}
+
+.scene-list .scene-card:nth-child(2) {
+  animation-delay: 40ms;
+}
+
+.scene-list .scene-card:nth-child(3) {
+  animation-delay: 80ms;
+}
+
+.scene-list .scene-card:nth-child(n + 4) {
+  animation-delay: 110ms;
+}
+
+.tl-scene,
+.audio-clip {
+  animation: k-panel 300ms var(--ease-out) backwards;
+}
+
+/* ---------- Kaydırma çubukları ---------- */
+
+* {
+  scrollbar-color: rgba(240, 234, 222, 0.17) transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(240, 234, 222, 0.17);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 166, 63, 0.42);
+}
+
+/* ---------- Duyarlılık ---------- */
+
+@media (max-width: 1360px) {
+  .workspace {
+    grid-template-columns: 236px minmax(0, 1fr) 366px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1.28fr) minmax(286px, 0.66fr);
+    gap: clamp(28px, 4vw, 56px);
+  }
+
+  .project-name {
+    max-width: 24vw;
+  }
+}
+
+@media (max-width: 1180px) {
+  .workspace {
+    grid-template-columns: 216px minmax(0, 1fr) 338px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(40px, 6vw, 66px);
+  }
+
+  .tl-gutter {
+    width: 76px;
+  }
+
+  .tl-gutter-cell {
+    padding-left: 8px;
+  }
+
+  .topbar-duration {
+    display: none;
+  }
+
+  .preview-meta {
+    padding: 0 16px;
+  }
+
+  .player-stage {
+    padding: 20px 24px;
+  }
+
+  .transport {
+    padding: 11px 16px 13px;
+  }
+
+  .inspector-head h2 {
+    font-size: 17px;
+  }
+
+  .inspector-tab {
+    font-size: 7px;
+    letter-spacing: 0.05em;
+    gap: 3px;
+  }
+}
+
+@media (max-width: 1020px) {
+  .hero {
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+  }
+
+  .hero-side {
+    max-width: 520px;
+  }
+
+  .templates {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  }
+
+  .home-spec {
+    display: none;
+  }
+
+  .quickstart-steps {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .quickstart-step {
+    padding: 0 0 0 16px;
+    border-left: 1px solid var(--line);
+  }
+
+  .quickstart-step:first-child {
+    padding-left: 16px;
+  }
+
+  .quickstart-step:last-child {
+    padding-right: 0;
+  }
+
+  .recent-date {
+    display: none;
+  }
+}
+
+@media (max-width: 860px) {
+  .brand-sub,
+  .brand-rule,
+  .home-top-right .local-pill {
+    display: none;
+  }
+
+  .home-actions .home-action:nth-child(n + 3) {
+    display: none;
+  }
+
+  .preview-badges .badge:not(.badge-live) {
+    display: none;
+  }
+
+  .transport-scene {
+    display: none;
+  }
+}
+
+@media (max-height: 760px) {
+  .home-main {
+    padding-top: 28px;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(38px, 5.2vw, 64px);
+  }
+
+  .rail-head {
+    padding-top: 14px;
+  }
+}
+
+/* ---------- Hareket azaltma ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-copy h1 em::after,
+  .hero-side-mark {
+    animation: none !important;
+  }
+
+  .template-card:hover:not(:disabled),
+  .asset-tile:hover,
+  .template-mini:hover,
+  .button:hover:not(:disabled) {
+    transform: none;
+  }
+}

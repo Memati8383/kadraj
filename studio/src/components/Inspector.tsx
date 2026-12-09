@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, memo } from "react";
 import {
   Clock3,
+  Film,
   History,
   Loader2,
   Mic,
@@ -9,6 +10,7 @@ import {
   Play,
   Plus,
   RefreshCw,
+  Settings2,
   Sparkles,
   Trash2,
   Volume2,
@@ -106,11 +108,11 @@ const InspectorBase: React.FC<Props> = ({
   return (
     <aside className="inspector">
       <div className="inspector-head">
-        <span className="eyebrow">Inspector</span>
+        <span className="eyebrow">Künye</span>
         <h2>{selectionTitle}</h2>
       </div>
 
-      <div className="inspector-tabs" role="tablist" aria-label="Inspector sekmeleri">
+      <div className="inspector-tabs" role="tablist" aria-label="Künye sekmeleri">
         <button
           type="button"
           role="tab"
@@ -118,7 +120,8 @@ const InspectorBase: React.FC<Props> = ({
           className={selection.kind === "scene" ? "inspector-tab active" : "inspector-tab"}
           onClick={() => onSelect({ kind: "scene", index: lastScene })}
         >
-          Sahne
+          <Film size={14} />
+          <span>Sahne</span>
         </button>
         <button
           type="button"
@@ -127,7 +130,8 @@ const InspectorBase: React.FC<Props> = ({
           className={selection.kind === "voiceover" ? "inspector-tab active" : "inspector-tab"}
           onClick={() => onSelect({ kind: "voiceover" })}
         >
-          Ses
+          <Mic size={14} />
+          <span>Ses</span>
         </button>
         <button
           type="button"
@@ -136,7 +140,8 @@ const InspectorBase: React.FC<Props> = ({
           className={selection.kind === "music" ? "inspector-tab active" : "inspector-tab"}
           onClick={() => onSelect({ kind: "music" })}
         >
-          Müzik
+          <Music2 size={14} />
+          <span>Müzik</span>
         </button>
         <button
           type="button"
@@ -145,7 +150,8 @@ const InspectorBase: React.FC<Props> = ({
           className={selection.kind === "sfx" ? "inspector-tab active" : "inspector-tab"}
           onClick={() => onSelect({ kind: "sfx" })}
         >
-          Efekt
+          <Sparkles size={14} />
+          <span>Efekt</span>
         </button>
         <button
           type="button"
@@ -154,7 +160,8 @@ const InspectorBase: React.FC<Props> = ({
           className={selection.kind === "project" ? "inspector-tab active" : "inspector-tab"}
           onClick={() => onSelect({ kind: "project" })}
         >
-          Proje
+          <Settings2 size={14} />
+          <span>Proje</span>
         </button>
       </div>
 

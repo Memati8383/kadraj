@@ -1,4 +1,5 @@
-import { useEffect, useRef, type ReactNode } from "react";
+import { useEffect, useRef, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { X } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -144,9 +145,31 @@ export const Modal: React.FC<{
   width?: number;
   footer?: ReactNode;
 }> = ({ title, subtitle, onClose, children, width = 560, footer }) => {
+  const [closing, setClosing] = useState(false);
   const dialogRef = useRef<HTMLDivElement>(null);
   const closeRef = useRef(onClose);
+  const closingRef = useRef(false);
+  const timerRef = useRef<number | null>(null);
   closeRef.current = onClose;
+
+  const requestClose = (): void => {
+    if (closingRef.current) {
+      return;
+    }
+    closingRef.current = true;
+    setClosing(true);
+    timerRef.current = window.setTimeout(() => closeRef.current(), 170);
+  };
+  const requestRef = useRef(requestClose);
+  requestRef.current = requestClose;
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) {
+        window.clearTimeout(timerRef.current);
+      }
+    };
+  }, []);
 
   useEffect(() => {
     const previous = document.activeElement as HTMLElement | null;
@@ -168,7 +191,7 @@ export const Modal: React.FC<{
     const onKey = (event: KeyboardEvent): void => {
       if (event.key === "Escape") {
         event.preventDefault();
-        closeRef.current();
+        requestRef.current();
         return;
       }
       if (event.key !== "Tab") {
@@ -201,11 +224,15 @@ export const Modal: React.FC<{
     };
   }, []);
 
-  return (
-    <div className="modal-backdrop" role="presentation" onMouseDown={onClose}>
+  return createPortal(
+    <div
+      className={closing ? "modal-backdrop closing" : "modal-backdrop"}
+      role="presentation"
+      onMouseDown={requestClose}
+    >
       <div
         ref={dialogRef}
-        className="modal"
+        className={closing ? "modal closing" : "modal"}
         style={{ width }}
         role="dialog"
         aria-modal="true"
@@ -218,14 +245,50 @@ export const Modal: React.FC<{
             <h2>{title}</h2>
             {subtitle ? <p>{subtitle}</p> : null}
           </div>
-          <button type="button" className="icon-button" onClick={onClose} aria-label="Kapat">
+          <button type="button" className="icon-button" onClick={requestClose} aria-label="Kapat">
             <X size={16} />
           </button>
         </header>
         <div className="modal-body">{children}</div>
         {footer ? <footer className="modal-foot">{footer}</footer> : null}
       </div>
-    </div>
+    </div>,
+    document.body,
+  );
+};
+
+export const Toast: React.FC<{
+  message: string;
+  onClose: () => void;
+  tone?: "status" | "alert";
+}> = ({ message, onClose, tone = "status" }) => {
+  const [closing, setClosing] = useState(false);
+  const timerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (timerRef.current !== null) {
+        window.clearTimeout(timerRef.current);
+      }
+    };
+  }, []);
+
+  const dismiss = (): void => {
+    if (closing) {
+      return;
+    }
+    setClosing(true);
+    timerRef.current = window.setTimeout(onClose, 160);
+  };
+
+  return createPortal(
+    <div className={closing ? "toast closing" : "toast"} role={tone}>
+      <span>{message}</span>
+      <button type="button" onClick={dismiss} aria-label="Kapat">
+        <X size={13} />
+      </button>
+    </div>,
+    document.body,
   );
 };
 

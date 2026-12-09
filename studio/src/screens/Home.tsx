@@ -1,4 +1,5 @@
 import { useState } from "react";
+import type { CSSProperties } from "react";
 import {
   ArrowRight,
   Check,
@@ -39,6 +40,9 @@ type Props = {
 };
 
 const TEMPLATE_ORDER: StudioTemplate[] = ["editorial", "tech", "minimal"];
+
+const stagger = (index: number): CSSProperties =>
+  ({ "--i": index } as CSSProperties);
 
 const formatSize = (bytes: number): string => {
   if (!bytes) {
@@ -291,6 +295,7 @@ export const Home: React.FC<Props> = ({
                 className="template-card"
                 onClick={() => create(template)}
                 disabled={creating}
+                style={stagger(index)}
               >
                 <div className="template-visual">
                   <TemplatePreview template={template} />
@@ -322,17 +327,17 @@ export const Home: React.FC<Props> = ({
           <section className="quickstart">
             <span className="eyebrow">İlk video · üç adım</span>
             <div className="quickstart-steps">
-              <div className="quickstart-step">
+              <div className="quickstart-step" style={stagger(0)}>
                 <span className="quickstart-no mono">01</span>
                 <strong>Şablon seç</strong>
                 <p>Yukarıdaki üç karttan birine tıkla. Proje hemen oluşur.</p>
               </div>
-              <div className="quickstart-step">
+              <div className="quickstart-step" style={stagger(1)}>
                 <span className="quickstart-no mono">02</span>
                 <strong>Metni ve görseli düzenle</strong>
                 <p>Soldan sahne seç, sağdaki Inspector'dan her şeyi değiştir.</p>
               </div>
-              <div className="quickstart-step">
+              <div className="quickstart-step" style={stagger(2)}>
                 <span className="quickstart-no mono">03</span>
                 <strong>Render al</strong>
                 <p>Sağ üstteki düğme videoyu MP4 olarak out/ klasörüne yazar.</p>
@@ -365,7 +370,7 @@ export const Home: React.FC<Props> = ({
           ) : (
             <div className="recent-list">
               {projects.map((project, index) => (
-                <div className="recent-row" key={project.id}>
+                <div className="recent-row" key={project.id} style={stagger(index)}>
                   <span className="recent-no mono">{String(index + 1).padStart(2, "0")}</span>
                   <button type="button" className="recent-main" onClick={() => onOpen(project.id)}>
                     <span className="recent-icon">

@@ -20,7 +20,7 @@ import { SceneRail, type Selection } from "../components/SceneRail";
 import { Timeline } from "../components/Timeline";
 import { Inspector } from "../components/Inspector";
 import { IDLE_RENDER, RenderPanel, type RenderUiState } from "../components/RenderPanel";
-import { Button, Modal } from "../components/ui";
+import { Button, Modal, Toast } from "../components/ui";
 
 type Props = {
   spec: StudioSpec;
@@ -612,22 +612,17 @@ export const Editor: React.FC<Props> = ({
       ) : null}
 
       {pathError ? (
-        <div className="toast" role="alert">
-          <span>{pathError}</span>
-          <button
-            type="button"
-            onClick={() => {
-              setPathError(null);
-              if (pathErrorTimer.current !== null) {
-                window.clearTimeout(pathErrorTimer.current);
-                pathErrorTimer.current = null;
-              }
-            }}
-            aria-label="Kapat"
-          >
-            ×
-          </button>
-        </div>
+        <Toast
+          message={pathError}
+          tone="alert"
+          onClose={() => {
+            setPathError(null);
+            if (pathErrorTimer.current !== null) {
+              window.clearTimeout(pathErrorTimer.current);
+              pathErrorTimer.current = null;
+            }
+          }}
+        />
       ) : null}
     </div>
   );
