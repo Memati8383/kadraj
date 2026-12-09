@@ -1,428 +1,513 @@
-# my-video
+# Kadraj
 
-Remotion ile üretilen tanıtım videolarının tek deposu. Şu anda iki gerçek proje var:
+**Yerel video atölyesi.** Şablonla başla, sahneleri düzenle, Türkçe seslendirmeyi üret ve videoyu Remotion ile bu bilgisayarda render et.
 
-| Kompozisyon | Proje | Süre | Çözünürlük | Kaynak |
-| --- | --- | --- | --- | --- |
-| `NikoShowcase` | Niko AI tanıtımı | 50.0 sn | 1920×1080 @ 30 fps | `src/videos/niko/` |
-| `ErlikFilm` | Erlik uzaktan yönetim filmi | 64.2 sn | 1920×1080 @ 30 fps | `src/videos/erlik/` |
-| `ErlikIntro` | Erlik kısa açılış | 12.0 sn | 1280×720 @ 30 fps | `src/videos/erlik/intro.tsx` |
-| `TemplateFilm` | Yeni proje şablonu | 6.0 sn | 1920×1080 @ 30 fps | `src/videos/_template/` |
-| `StudioFilm` | Kadraj şablon filmi | değişken | 1920×1080 @ 30 fps | `src/videos/studio/` |
+![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-0A0B0D?style=flat-square)
+![Node](https://img.shields.io/badge/node-20.19%2B%20%7C%2022.13%2B%20%7C%2024%2B-3C873A?style=flat-square)
+![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?style=flat-square)
+![Remotion](https://img.shields.io/badge/Remotion-4-FF5C35?style=flat-square)
 
-Her proje kendi klasöründe yaşar: sahne kodu, tema, görseller ve ses dosyaları birbirine karışmaz. Yeni bir video eklemek için tek komut yeterli.
-
-> **Yerel kullanım:** Bu klasör GitHub'a gönderilmez. Depoda tanımlı bir remote yoktur ve `.git/hooks/pre-push` yanlışlıkla push yapmayı engeller. Tüm kod, görsel ve sesler yalnızca bu bilgisayarda kalır.
+Kadraj; Tauri 2 tabanlı bir masaüstü arayüzünü, Remotion 4 render hattını ve üç yerel Türkçe seslendirme motorunu bir araya getirir. Bulut yok, hesap yok, yükleme kuyruğu yok: proje dosyaları, medya ve çıktılar diskinde kalır.
 
 ---
 
-## Yerel kullanım ve yedekleme
+## İçindekiler
 
-Proje bu bilgisayarda kullanılmak üzere kuruldu; herhangi bir sunucuya veya GitHub'a bağımlı değil.
+- [Neler yapabilirsin?](#neler-yapabilirsin)
+- [Özellikler](#özellikler)
+- [Gereksinimler](#gereksinimler)
+- [Kurulum](#kurulum)
+- [Çalıştırma](#çalıştırma)
+- [İlk video](#ilk-video)
+- [Seslendirme motorları](#seslendirme-motorları)
+- [Klavye kısayolları](#klavye-kısayolları)
+- [Render](#render)
+- [Proje yönetimi ve yedekleme](#proje-yönetimi-ve-yedekleme)
+- [Verilerin konumu](#verilerin-konumu)
+- [Proje yapısı](#proje-yapısı)
+- [Komutlar](#komutlar)
+- [Doğrulama](#doğrulama)
+- [Sorun giderme](#sorun-giderme)
+- [Yerel-first yaklaşım](#yerel-first-yaklaşım)
+- [Depodaki diğer kompozisyonlar](#depodaki-diğer-kompozisyonlar)
+- [Lisans](#lisans)
 
-```bash
-node -v        # 20.19+ / 22.13+ / 24+
-npm install    # bağımlılıklar zaten kuruluysa atlanabilir
-npm run dev    # Remotion Studio
-```
+---
 
-Windows'ta komut yazmadan açmak için klasördeki **`start-studio.cmd`** dosyasına çift tıkla. Masaüstü video atölyesi için **`start-app.cmd`** dosyasını kullan.
+## Neler yapabilirsin?
 
-Yedek almak için `node_modules`, `out` ve `_archive` hariç klasörü kopyalamak yeterli:
+- Üç hazır şablonla sıfırdan bir video projesi aç.
+- Dokuz farklı sahne düzeninde başlık, metin, madde ve görsel kurgula.
+- Zaman çizelgesinde klipleri sürükle, kırp, snap ile hizala ve dalga formunu gör.
+- Antalia-2 Mini, EMA Lightning veya Piper DFKI ile Türkçe seslendirme üret.
+- Müzik ve ses efektlerini ekle; seslendirme sırasında müziği otomatik kıs.
+- Taslak, dengeli veya yüksek kalite presetlerinden biriyle MP4 çıkar.
+- Projeyi yedekle, dışa aktar, içe aktar, çoğalt ve kullanılmayan dosyaları temizle.
+
+---
+
+## Özellikler
+
+### Kurgu
+
+- **Üç şablon:** Editoryal (açık zemin, serif), Tech (koyu zemin, neon) ve Minimal (yüksek kontrast, turuncu).
+- **Dokuz sahne düzeni:** Açılış, özellik, bölünmüş, istatistik, galeri, alıntı, karşılaştırma, numaralı liste ve kapanış.
+- **Sahne bazlı tasarım:** Her sahne için ayrı vurgu rengi ve açık/koyu zemin seçilebilir.
+- **Geçişler:** Yok, kararma, kaydırma ve perde; süre kare cinsinden ayarlanır.
+- **Esnek çıktı:** 1920×1080, 1080×1920 veya 1080×1080 çözünürlük; 24, 30 veya 60 fps.
+- **Fps dönüşümü:** Kare hızı değişince sahne, geçiş ve seslerin saniye cinsinden zamanlaması korunur.
+
+### Zaman çizelgesi
+
+- Yatay zoom, tıklanabilir playhead ve 7 piksel eşikle çalışan snap.
+- Sürükle-bırak sıralama; sahne ve klip taşıma.
+- Klip başı/sonu için trim tutamaçları; dalga formu üzerinden görsel geri bildirim.
+- Giriş/çıkış fade süreleri, klip ses seviyesi ve sessize alma.
+- Müzik ducking: seslendirme başlarken müzik yumuşak geçişle %50 seviyeye iner; oran ayarlanabilir.
+- Geri al / yinele ve sahne silme onayı.
+
+### Seslendirme
+
+- **Üç yerel motor:** Antalia-2 Mini, EMA Lightning ve Piper DFKI.
+- Proje varsayılanı ve klip bazlı motor seçimi.
+- Üretilen klip, metni ve konuşma hızını saklar; **Yeniden üret** aynı motoru kullanır.
+- Motor kurulu değilse yalnızca o seçenek devre dışı kalır; uygulamanın geri kalanı çalışmaya devam eder.
+- Metin dosya üzerinden, çıktı WAV olarak taşınır; Türkçe karakterlerde komut satırı kaçış sorunu yaşanmaz.
+
+### Render ve proje yönetimi
+
+- Üç kalite preset'i, ilerleme yüzdesi, aşama bilgisi, süre tahmini ve iptal.
+- Render sırasında ayarlar kilitlenir; pencere kapanışı engellenir.
+- Son render kayıtları ve teknik günlük.
+- Otomatik kayıt, önceki sürüm yedeği ve iki dakikada bir anlık görüntü.
+- Proje çoğaltma, dışa/içe aktarma ve kullanılmayan varlık temizliği.
+- Türkçe arayüz, klavye ile gezinme ve ekran okuyucu etiketleri.
+
+---
+
+## Gereksinimler
+
+| Bileşen | Sürüm / not |
+| --- | --- |
+| Windows | Windows 10 veya 11, 64-bit. WebView2 Runtime gerekir. |
+| Node.js | `20.19+`, `22.13+` veya `24+` |
+| Rust | Kararlı (stable) araç zinciri; yalnızca geliştirme ve derleme için. |
+| C++ Build Tools | MSVC ve Windows SDK; Tauri derlemesi için. |
+| Python | 3.10–3.13; yalnızca EMA Lightning ve Piper için isteğe bağlı. |
+| İnternet | `npm install`, ilk model indirmeleri ve ilk derleme için. |
+
+Paketlenmiş `kadraj.exe` çalışırken Node, Rust veya terminal gerekmez. Node yalnızca render sırasında arka planda kullanılır; bu yüzden uygulamayı geliştirme ortamının dışında çalıştırırken de Node kurulu olmalıdır.
+
+---
+
+## Kurulum
 
 ```powershell
-robocopy . "D:\yedek\my-video" /E /XD node_modules out _archive
-```
-
-Başka bir bilgisayara taşırsan `node_modules` klasörünü kopyalamana gerek yok; yeni makinede `npm install` çalıştırman yeterli.
-
----
-
-## Hızlı başlangıç
-
-```bash
+git clone https://github.com/Memati8383/kadraj.git
+cd kadraj
 npm install
-npm run dev            # Remotion Studio
-npm run app            # Kadraj masaüstü uygulaması (Tauri)
-npm run compositions   # mevcut kompozisyonları listeler
-npm run lint           # eslint + TypeScript
 ```
 
-Tek bir videoyu render etmek:
+`npm install`; Remotion, React, Vite ve Tauri CLI dahil tüm Node bağımlılıklarını kurar. Rust bağımlılıkları ilk derlemede indirilir.
 
-```bash
-npm run render:niko
-npm run render:erlik
-npm run render:erlik-intro
+### Seslendirme motorları (isteğe bağlı)
+
+```powershell
+pip install antalia-mini
+pip install ema-lightning
+pip install piper-tts
 ```
 
-Veya doğrudan:
-
-```bash
-npm run render -- NikoShowcase out/niko-showcase.mp4
-```
+Ayrıntılar ve doğru Python yorumlayıcısını seçme yöntemi için [Seslendirme motorları](#seslendirme-motorları) bölümüne bak.
 
 ---
 
-## Kadraj — masaüstü kurgu stüdyosu
+## Çalıştırma
 
-`npm run app` ile açılan bu uygulama, Remotion bilmeyen biri için tasarlandı. Şablonu seçer, metinleri yazar, görselleri bırakır, seslendirmeyi üretir ve videoyu tek tuşla MP4 olarak alırsın. Arka planda yine Remotion çalışır; yani çıktı, elle yazılmış bir Remotion projesiyle aynı kalitededir.
+### Masaüstü uygulaması
 
-Windows'ta komut yazmadan açmak için **`start-app.cmd`** dosyasına çift tıkla. Launcher önce derlenmiş release sürümünü (`src-tauri/target/release/kadraj.exe`) arar; yoksa geliştirme moduna düşer.
-
-Arayüz **Gece Stüdyosu** dilini kullanır: kömür siyahı zemin, kehribar vurgu, sekmeli Inspector ve tam genişlik zaman çizelgesi. Fontlar uygulamaya yerel olarak paketlenmiştir; internet bağlantısı gerekmez.
-
-### Neler yapılabilir?
-
-- **3 hazır şablon:** Editoryal, Tech, Minimal.
-- **9 sahne düzeni:** Açılış, özellik, bölünmüş, istatistik, galeri, alıntı, karşılaştırma, numaralı liste, kapanış.
-- Sahne ekleme, çoğaltma, silme; sürükle-bırak veya ok düğmeleriyle sıralama.
-- Geri al / yinele: araç çubuğu ya da **Ctrl+Z**, **Ctrl+Y** (50 adım).
-- Tüm metinler, maddeler, rakamlar ve ekran görüntüleri düzenlenebilir.
-- Müzik, ses efektleri ve **Antalia-2 Mini / EMA Lightning / Piper DFKI** ile Türkçe seslendirme.
-- Müzik için giriş/çıkış fade; ses klipleri için başlangıç, kırpma, süre ve etiket.
-- Zaman çizelgesinde seslendirme ve efekt kliplerini fareyle sürükleyerek taşıma.
-- 16:9 canlı önizleme (Remotion Player), zaman çizelgesi ve oynatma imleci.
-- Tek tuşla MP4 render; ilerleme, kalan süre, iptal ve kopyalanabilir teknik günlük.
-- Her değişiklikte otomatik kayıt; projeler uygulama kapanınca kaybolmaz.
-- Proje yeniden adlandırma, çoğaltma ve silme; kopyalanan proje kendi varlıklarıyla gelir.
-- Yatay, dikey ve kare çözünürlük; 24/30/60 fps.
-- Yalnızca masaüstü: tarayıcıda açılırsa uygulama çalışmaz, `start-app.cmd` kullanılır.
-
-### Komutlar
-
-```bash
-npm run app             # geliştirme modunda masaüstü uygulaması
-npm run app:build       # release exe + kurulum paketi (src-tauri/target/release)
-npm run app:web         # yalnızca arayüz, tarayıcıda (masaüstü uyarısı gösterir)
-npm run app:typecheck   # arayüzün TypeScript kontrolü
+```powershell
+npm run app
 ```
 
-`npm run app` ilk açılışta Rust tarafını derler; sonraki açılışlar hızlıdır.
+Bu komut Vite arayüzünü ve Tauri penceresini birlikte başlatır; arayüz değişiklikleri anında yansır.
 
-### Doğrulama
+Derlenmiş sürümü açmak için:
 
-Değişiklikten sonra kod tabanını tek komutla kontrol edebilirsin:
-
-```bash
-npm run verify          # kodlama + birim testleri + lint/typecheck
-npm run check:encoding  # mojibake / bozuk karakter taraması
-npm run test            # normalizeSpec, süre, geçiş ve fps testleri
-npm run lint            # eslint + kök ve studio TypeScript
-npm run app:typecheck   # yalnızca arayüz TypeScript
+```powershell
+start-app.cmd
 ```
 
-Rust tarafı için `cargo check` (kökte) ve son kontrol olarak `npx tauri build --no-bundle` çalıştırılır.
+`start-app.cmd`, `src-tauri\target\release\kadraj.exe` varsa doğrudan onu açar; yoksa geliştirme moduna düşer.
 
-### Masaüstü sürümü (release)
+### Remotion Studio
 
-`npm run app:build` komutu `src-tauri/target/release/kadraj.exe` dosyasını üretir. **`start-app.cmd`** bu dosya varsa doğrudan onu açar; yoksa `npm run app` ile geliştirme moduna düşer. Release sürümü de aynı bilgisayarda çalışır ve sistemdeki Node'u kullanır; başka bilgisayara taşımak bu kapsamda değildir.
+```powershell
+npm run dev
+```
 
-### Seslendirme motorları
+veya `start-studio.cmd`. Bu mod, depodaki Remotion kompozisyonlarını tarayıcıda önizlemek içindir; Kadraj arayüzü değildir.
 
-Editörde **Seslendirme** sekmesindeki **Seslendirme motoru** seçicisi üç yerel motoru listeler. Her klip, üretildiği motoru saklar; **Yeniden üret** aynı motoru kullanır. Motorlardan biri kurulu değilse yalnızca o seçenek devre dışı kalır.
+### Derleme
 
-| Motor | Kurulum | Not |
-|---|---|---|
-| Antalia-2 Mini | `pip install antalia-mini` | Hızlı, hafif yerel motor. `ANTALIA_MINI` ile exe yolu verilebilir. |
-| EMA Lightning | `pip install ema-lightning` | 48 kHz, doğal Türkçe. Model ilk kullanımda Hugging Face'ten indirilir; internet gerekir. |
-| Piper DFKI | `pip install piper-tts` | `tr_TR-dfki-medium` sesi. Model ilk kullanımda `%LOCALAPPDATA%\Kadraj\tts\piper` altına indirilir; internet gerekir. |
+```powershell
+npm run app:build
+```
 
-EMA ve Piper, `tools/tts/kadraj_tts.py` köprüsüyle çalışır. Uygulama Python 3'ü `KADRAJ_PYTHON`/`PYTHON` değişkeninden, `%LOCALAPPDATA%\Programs\Python` altından veya PATH'ten bulur. Otomatik indirme sonrası sonraki üretimler çevrimdışı çalışır.
+Kurulum paketleriyle birlikte tam derleme alır. Yalnızca taşınabilir çalıştırılabilir dosya istiyorsan:
 
+```powershell
+npx tauri build --no-bundle
+```
 
-### İlk video
+Çıktı: `src-tauri\target\release\kadraj.exe`.
 
-1. Uygulamayı aç, üstteki **YENİ PROJE** alanına videonun adını yaz.
-2. Üç şablondan birini seç. Proje oluşur ve editör açılır.
-3. Soldan bir sahne seç; sağdaki **Inspector** panelinde başlığı, alt metni ve görseli düzenle.
-4. **+ Sahne ekle** ile yeni sahneler ekle; süre kaydırıcısıyla ritmi ayarla. Sahneleri sol listede veya zaman çizelgesinde sürükleyerek sırala.
-5. **Seslendirme** katmanına geç, motoru seç, metni yaz ve **Seslendir ve ekle** düğmesine bas. Klibi zaman çizelgesinde sürükle; Inspector'dan başlangıç, kırpma ve süre ayarla.
-6. **Müzik** katmanından bir parça seç, seviyesini kıs, giriş/çıkış fade sürelerini ayarla.
-7. Sağ üstteki **Render al** düğmesiyle MP4'ü üret. Çıktı `out/` klasörüne yazılır; render sırasında iptal edebilirsin.
+> İlk derleme, Rust bağımlılıklarının derlenmesi nedeniyle uzun sürebilir. Sonraki derlemeler önbellek sayesinde belirgin biçimde hızlanır.
+
+---
+
+## İlk video
+
+1. **Projeyi aç.** Ana ekranda videoya bir ad ver, şablonlardan birini seç ve projeyi oluştur.
+2. **Sahneleri düzenle.** Soldaki sahnelerden birini seç; sağdaki Inspector panelinde başlık, alt metin, maddeler ve görselleri değiştir.
+3. **Sahne ekle.** İstediğin düzeni seçerek yeni sahne ekle; süreyi 2–15 saniye arasında ayarla.
+4. **Zaman çizelgesini kullan.** Klipleri sürükle, kenarlardan kırp, `Alt` basılı tutarak snap'i geçici olarak kapat.
+5. **Seslendir.** Seslendirme katmanına geç, motoru seç, metni yaz ve **Seslendir ve ekle** düğmesine bas. Klip playhead'in bulunduğu saniyeye yerleşir.
+6. **Müzik ve efekt ekle.** Müzik katmanından bir parça seç; ses seviyesi, fade ve ducking ayarlarını yap. Efektleri playhead konumuna ekle.
+7. **Render al.** Sağ üstteki **Render al** düğmesiyle kalite presetini seç ve MP4'ü `out/` klasörüne yaz.
 
 Hazır görseller ve müzikle denemek için ana ekrandaki **Örnek projeyle başla** bağlantısını kullan.
 
-### Veriler nerede?
+---
 
-| Veri | Konum |
+## Seslendirme motorları
+
+Editörde **Seslendirme** sekmesindeki **Seslendirme motoru** seçicisi üç yerel motoru listeler. Her klip, üretildiği motoru saklar; **Yeniden üret** aynı motoru kullanır.
+
+| Motor | Kurulum | Model | Not |
+| --- | --- | --- | --- |
+| **Antalia-2 Mini** | `pip install antalia-mini` | Paketle birlikte gelir | Hızlı ve hafif. `antalia-mini` komutu PATH'te olmalı. |
+| **EMA Lightning** | `pip install ema-lightning` | İlk kullanımda indirilir | 48 kHz, doğal Türkçe. Hugging Face erişimi gerekir. |
+| **Piper DFKI** | `pip install piper-tts` | `tr_TR-dfki-medium` | Model ilk kullanımda `%LOCALAPPDATA%\Kadraj\tts\piper` altına iner. |
+
+EMA ve Piper, `tools/tts/kadraj_tts.py` köprüsü üzerinden çalışır. Model indirme işlemi yalnızca ilk üretimde yapılır; sonraki üretimler çevrimdışı çalışabilir.
+
+### Python keşfi
+
+Uygulama, EMA ve Piper için Python yorumlayıcısını şu sırayla arar:
+
+1. `KADRAJ_PYTHON` ortam değişkeni
+2. `PYTHON` ortam değişkeni
+3. `%LOCALAPPDATA%\Programs\Python\Python313` → `Python310`
+4. `%USERPROFILE%\AppData\Local\Programs\Python`
+5. `PATH`
+
+Windows Mağaza'nın `WindowsApps` takma adı atlanır. Bulunan adaylar arasında gerekli modülleri içeren ilk yorumlayıcı seçilir. Yanlış Python seçiliyorsa açıkça yol ver:
+
+```powershell
+$env:KADRAJ_PYTHON = "C:\Users\<kullanıcı>\AppData\Local\Programs\Python\Python312\python.exe"
+```
+
+Kalıcı hâle getirmek için:
+
+```powershell
+setx KADRAJ_PYTHON "C:\Users\<kullanıcı>\AppData\Local\Programs\Python\Python312\python.exe"
+```
+
+Antalia farklı bir konumdaysa:
+
+```powershell
+setx ANTALIA_MINI "C:\Users\<kullanıcı>\AppData\Local\Programs\Python\Python312\Scripts\antalia-mini.exe"
+```
+
+`setx` yalnızca yeni açılan süreçleri etkiler; uygulamayı yeniden başlat.
+
+### Motor durumu
+
+Ana ekranın alt bilgisinde **x/3 motor hazır** özeti görünür. Hiçbir motor hazır değilse editör bir uyarı gösterir. Seçili motor hazır değilken **Seslendir ve ekle** düğmesi devre dışı kalır ve eksik kurulum panelde açıklanır.
+
+---
+
+## Klavye kısayolları
+
+| Kısayol | İşlev |
 | --- | --- |
-| Proje tanımı | `studio-projects/<proje-id>.json` |
-| Projeye kopyalanan görsel/ses | `public/studio/<proje-id>/` |
-| Render çıktısı | `out/<dosya>.mp4` |
-| Yüklenen orijinal dosyalar | Kendi klasöründe kalır; yalnızca kopya alınır |
+| `Space` | Oynat / durdur |
+| `←` / `→` | Bir kare geri / ileri |
+| `Shift` + `←` / `→` | Bir saniye geri / ileri |
+| `Home` / `End` | Videonun başına / sonuna git |
+| `M` | Sesi aç / kapat |
+| `Ctrl+Z` | Geri al |
+| `Ctrl+Shift+Z` veya `Ctrl+Y` | Yinele |
+| `Delete` | Seçili sahneyi sil (onay ister) |
+| `Alt` + sürükleme | Snap'i geçici olarak kapat |
+| Ok tuşları | Zaman çizelgesinde seçili klip veya trim tutamacını ince ayarla |
 
-`studio-projects/` ve `public/studio/` git dışında tutulur. Projeyi silmek, JSON dosyasını ve kopyalanan varlıkları birlikte siler.
-
-### Render nasıl çalışıyor?
-
-1. Arayüz, projeyi JSON olarak Rust tarafına gönderir.
-2. Rust, `tools/render-spec.mjs` betiğini Node ile başlatır.
-3. Betik `@remotion/bundler` ile projeyi paketler, `@remotion/renderer` ile `StudioFilm` kompozisyonunu render eder.
-4. Betik satır satır JSON ilerleme yazar; Rust bunu Tauri olaylarına çevirir, arayüz ilerleme çubuğunu günceller.
-
-Yani arayüz ayrı bir render motoru kullanmaz; doğrudan bu depodaki Remotion sürümünü kullanır.
-
-### Yeni şablon ekleme
-
-1. `src/videos/studio/types.ts` içindeki `StudioTemplate` birleşimine yeni anahtarı ekle.
-2. `TEMPLATE_PRESETS` içine etiket, açıklama, vurgu rengi, zemin ve yazı tipini yaz.
-3. Gerekiyorsa `src/videos/studio/scenes.tsx` içine yeni bir sahne düzeni ekle ve `SceneRenderer` switch'ine bağla.
-4. `studio/src/components/Inspector.tsx` içindeki şablon seçici kendiliğinden güncellenir.
-
-Mevcut üç şablon aynı veri modelini (`StudioSpec`) kullanır; yeni şablon için ayrı bir video projesi açmak gerekmez.
-
-### Sınırlar
-
-- Uygulama bu depoyu ve sistemde kurulu Node'u kullanır. Release `.exe` de aynı bilgisayarda çalışır; başka bilgisayara taşımak için Node/Remotion'ın uygulamayla birlikte paketlenmesi gerekir.
-- Antalia-2 Mini, EMA Lightning ve Piper DFKI kurulu değilse yalnızca seslendirme devre dışı kalır; metin, görsel, müzik ve render çalışmaya devam eder. EMA/Piper modelleri ilk kullanımda indirilir, sonrası çevrimdışıdır.
-- Tarayıcıda açılırsa uygulama kendini çalıştırmaz; masaüstü uyarısı gösterir. Projeler `localStorage`'a değil, yalnızca bu bilgisayardaki JSON dosyalarına yazılır.
-- Kadraj studio fontları (Newsreader, Space Grotesk, IBM Plex Mono, Bricolage Grotesque) uygulamaya `@fontsource` ile yerel olarak paketlenmiştir; render için internet gerekmez. Yalnızca eski `niko`/`erlik` temaları `@remotion/google-fonts` kullanır.
-
----
-
-## Klasör yapısı
-
-```text
-my-video/
-├─ src/
-│  ├─ index.ts                  # Remotion giriş noktası
-│  ├─ Root.tsx                  # registry'yi okur, Folder/Composition üretir
-│  └─ videos/
-│     ├─ types.ts               # VideoProject / VideoComposition tipleri
-│     ├─ registry.ts            # HANGİ VİDEOLAR VAR? (tek kayıt noktası)
-│     ├─ _template/             # yeni proje iskeleti
-│     │  ├─ index.tsx
-│     │  ├─ scenes.tsx
-│     │  └─ theme.ts
-│     ├─ studio/                # Kadraj'ın veri odaklı şablonu
-│     │  ├─ index.tsx           # StudioFilm
-│     │  ├─ types.ts            # StudioSpec + hazır şablonlar
-│     │  ├─ theme.ts
-│     │  ├─ ui.tsx
-│     │  └─ scenes.tsx          # 9 sahne düzeni
-│     ├─ niko/
-│     │  ├─ index.tsx           # zaman çizelgesi + ses yerleşimi
-│     │  ├─ scenes.tsx          # 7 sahne
-│     │  ├─ theme.ts            # "Mürekkep & Kâğıt" tokenları
-│     │  └─ ui.tsx              # BrowserFrame, PhoneFrame, Grain...
-│     └─ erlik/
-│        ├─ index.tsx
-│        ├─ intro.tsx
-│        ├─ scenes1.tsx
-│        ├─ scenes2.tsx
-│        ├─ theme.ts
-│        ├─ ui.tsx
-│        ├─ timeline.ts         # vo-timings.json'dan süre üretir
-│        └─ vo-timings.json
-├─ studio/                       # Tauri arayüzü (Vite + React)
-│  ├─ src/
-│  │  ├─ screens/                # Home + Editor
-│  │  ├─ components/             # Preview, SceneRail, Inspector, RenderPanel...
-│  │  └─ lib/                    # Tauri köprüsü ve biçimlendirme
-│  └─ vite.config.ts
-├─ src-tauri/                    # Rust tarafı (komutlar, pencere, ikonlar)
-│  └─ src/lib.rs                 # proje kökü, varlık, TTS, render köprüsü
-├─ studio-projects/              # GUI projeleri (JSON, git dışı)
-├─ public/
-│  ├─ studio/                    # GUI'nin kopyaladığı görsel/sesler (git dışı)
-│  ├─ niko/
-│  │  ├─ shots/                 # gerçek uygulama ekran görüntüleri
-│  │  └─ audio/
-│  │     ├─ score.wav
-│  │     └─ vo/                 # 7 Antalia-2 Mini WAV
-│  └─ erlik/
-│     ├─ shots/                 # 20 ekran görüntüsü
-│     ├─ audio/                 # müzik + SFX
-│     ├─ vo/                    # 8 seslendirme
-│     ├─ dashboard.jpg
-│     └─ erlik-mark.png
-├─ tools/
-│  ├─ new-video.mjs             # yeni proje oluşturucu
-│  ├─ render-spec.mjs           # GUI'nin Remotion render köprüsü
-│  └─ erlik/
-│     ├─ voiceover.py           # Antalia ile VO üretimi
-│     └─ generate_audio.py      # müzik ve SFX sentezi
-├─ out/                         # render çıktıları (git dışı)
-└─ _archive/                    # eski deneme render'ları (git dışı, silinebilir)
-```
-
-### Neden bu düzen?
-
-- **Tek kayıt noktası:** Hangi videonun Studio'da görüneceğini yalnızca `src/videos/registry.ts` belirler.
-- **İzolasyon:** Bir projenin teması, sahnesi veya sesi diğerini etkilemez.
-- **Öngörülebilir varlık yolu:** Her projenin dosyaları `public/<slug>/` altında toplanır; `staticFile("<slug>/...")` her yerde aynı şekilde çalışır.
-- **Şablon:** `_template/` her zaman çalışır durumda ve tip kontrolünden geçer. Kopyalayarak başlarsın.
-
----
-
-## Yeni video oluşturma
-
-### 1. Otomatik (önerilen)
-
-```bash
-npm run new:video -- acme-tanitim "Acme Tanıtım" 30
-```
-
-Sırasıyla:
-
-1. `src/videos/acme-tanitim/` klasörünü şablondan üretir.
-2. `AcmeTanitimFilm` adında bir kompozisyon oluşturur.
-3. `public/acme-tanitim/shots/` ve `public/acme-tanitim/audio/` klasörlerini açar.
-4. Projeyi `src/videos/registry.ts` dosyasına ekler.
-5. Studio'da açman için gereken komutu yazar.
-
-Argümanlar:
-
-| Argüman | Zorunlu | Açıklama |
-| --- | --- | --- |
-| `slug` | Evet | `a-z`, `0-9`, `-`. Örn. `acme-tanitim` |
-| `"Başlık"` | Hayır | Varsayılan: slug'ın PascalCase hâli |
-| `süre` | Hayır | Saniye. Varsayılan: `6` |
-
-### 2. Manuel
-
-1. `src/videos/_template/` klasörünü `src/videos/<slug>/` olarak kopyala.
-2. `TemplateFilm` → `<Pascal>Film`, `templateProject` → `<camel>Project` olarak yeniden adlandır.
-3. `src/videos/registry.ts` içine import ve dizi girdisini ekle.
-4. `public/<slug>/shots/` ve `public/<slug>/audio/` klasörlerini oluştur.
-5. `npm run dev` ile Studio'da aç.
-
-### 3. Kurallar
-
-- **Slug:** küçük harf, rakam ve tire. Klasör adı ile `public/` altındaki ad aynı olmalı.
-- **Kompozisyon id:** proje genelinde benzersiz olmalı; render komutu bu adı kullanır.
-- **Varlıklar:** `staticFile()` yolu `public/` köküne göredir. `public/acme/shots/01.png` → `staticFile("acme/shots/01.png")`.
-- **Bağımsızlık:** Projeler birbirinden import etmez. Ortak bir şey gerçekten gerekiyorsa `src/videos/` dışında ayrı bir `src/lib/` açılmalı.
-- **Süre:** `durationInFrames = saniye × fps`. 30 fps'te 30 sn = 900 kare.
-
-> **İpucu:** Uygulama tanıtımı çekeceksen `src/videos/niko/ui.tsx` içindeki `BrowserFrame`, `PhoneFrame`, `Paper`, `Grain` ve `SceneCurtain` bileşenleri hazır bir başlangıçtır. Kendi projene kopyalayıp renklerini `theme.ts` üzerinden değiştirebilirsin.
-
----
-
-## Görsel ve ses varlıkları
-
-### Ekran görüntüleri
-
-- `public/<slug>/shots/` altında tutulur.
-- 2× çözünürlükte (ör. 1440×900 tarayıcı görüntüsü) alınır; videoda küçültülür.
-- PNG veya WebP. Aynı ekranın açık/koyu tema varyantları ayrı dosya olarak durur.
-
-```tsx
-<Img src={staticFile("acme/shots/01-dashboard.png")} />
-```
-
-### Müzik ve SFX
-
-- `public/<slug>/audio/` altında tutulur.
-- 48 kHz, 16-bit WAV tercih edilir; Remotion doğrudan okur.
-- Müzik seviyesi genelde `0.15–0.25`, SFX `0.3–0.5` aralığında tutulur.
-
-### Seslendirme (Antalia-2 Mini)
-
-Niko videosu Türkçeye özel **Antalia-2 Mini** (`cloud0day3/antalia-mini`) ile seslendirildi.
-
-```bash
-pip install antalia-mini
-```
-
-```python
-from antalia_mini import Antalia
-
-tts = Antalia()
-tts.say("Niko AI. Mürekkep ve kâğıt.", path="public/acme/audio/vo/01.wav", seed=0, speed=0.92)
-```
-
-- Çıktı 48 kHz WAV'dır.
-- `speed` 0.90–0.95 arası doğal duruyor.
-- `seed=0` tekrarlanabilir üretim sağlar.
-- Erlik tarafında örnek betik: `tools/erlik/voiceover.py`.
-
-Ses seviyesini yayına hazırlamak için:
-
-```bash
-ffmpeg -i in.mp4 -c:v copy -af "loudnorm=I=-16:TP=-1.5:LRA=11" -c:a aac -b:a 192k out.mp4
-```
+Metin alanlarına yazarken kısayollar devre dışı kalır.
 
 ---
 
 ## Render
 
-### Video
+Render hattı, arayüzden bağımsız bir süreçte çalışır:
 
-```bash
-npm run render -- <CompositionId> out/<dosya>.mp4
-```
+1. Arayüz projeyi JSON olarak Rust tarafına gönderir.
+2. Rust, `tools/render-spec.mjs` betiğini Node ile başlatır.
+3. Betik projeyi `@remotion/bundler` ile paketler, `StudioFilm` kompozisyonunu seçer ve `@remotion/renderer` ile H.264 MP4 üretir.
+4. İlerleme satır satır JSON olarak yazılır; Rust bunu Tauri olaylarına çevirir ve arayüz ilerleme çubuğunu günceller.
 
-Örnek:
+### Kalite presetleri
 
-```bash
-npm run render -- NikoShowcase out/niko-showcase.mp4 --codec=h264 --crf=18
-```
+| Preset | Çözünürlük | Hız | Kullanım |
+| --- | --- | --- | --- |
+| **Taslak** | Yarı ölçek | En hızlı | Hızlı deneme, metin ve ritim kontrolü |
+| **Dengeli** | Tam ölçek | Orta | Günlük kullanım ve yayın öncesi kontrol |
+| **Yüksek** | Tam ölçek | Yavaş | Arşiv ve yayın kalitesi |
 
-### Tek kare (hızlı kontrol)
+Render sırasında dosya adı ve kalite kilitlenir. İptal edersen yarım kalan dosya silinir. Pencere, render bitmeden kapatılamaz; önce iptal etmen gerekir.
 
-```bash
-npm run still -- NikoShowcase out/kontrol.png --frame=200
-```
-
-Bir sahnenin görselini doğrulamak için tam render beklemeye gerek yok.
-
-### GIF önizleme
-
-```bash
-ffmpeg -i out/niko-showcase.mp4 -t 13 -vf "fps=10,scale=720:-1:flags=lanczos" -loop 0 out/onizleme.gif
-```
-
-### Çıktılar
-
-- `out/` git'e girmez.
-- Son sürümler: `out/niko-showcase.mp4`, `out/erlik-filmi.mp4`, `out/erlik-intro.mp4`.
-- Eski deneme render'ları ve kare dökümleri `_archive/out/` altında; silmek güvenli.
+Çıktılar `out/` klasörüne yazılır. Render panelindeki **Yenile** düğmesi son render kayıtlarını listeler; tamamlanan dosyayı oradan açabilirsin.
 
 ---
 
-## Proje notları
+## Proje yönetimi ve yedekleme
 
-### Niko AI — `NikoShowcase`
+### Otomatik kayıt
 
-- 50 sn, 7 sahne, 1500 kare.
-- Sahne sınırları: `0, 138, 414, 630, 876, 1158, 1332`.
-- Tasarım dili: **Mürekkep & Kâğıt** (kâğıt dokusu, Newsreader, IBM Plex Mono, kobalt vurgu).
-- Ses: 7 ayrı Antalia-2 Mini WAV + `score.wav`.
-- Görseller gerçek Niko AI arayüzünden alınmıştır; `public/niko/shots/` içinde 16 dosya.
-- Sahne kodları: giriş, sohbet, tema, kimlik doğrulama, yönetim, mobil, kapanış.
+Değişiklikler otomatik kaydedilir; üst çubuktaki **Kaydedildi** göstergesi durumu bildirir. Uygulama kapanırken bekleyen değişiklikler de yazılır.
 
-### Erlik — `ErlikFilm` / `ErlikIntro`
+### Yedekler
 
-- 64.2 sn, 8 sahne. Süreler `vo-timings.json` + sahne kuyruklarından hesaplanır.
-- `timeline.ts` içindeki `SCENES` ve `TOTAL_FRAMES` tek doğruluk kaynağıdır.
-- Müzik ve SFX `tools/erlik/generate_audio.py` ile sentezlenir (numpy).
-- Seslendirme `tools/erlik/voiceover.py` ile üretilir; çıktı `public/erlik/vo/`.
-- `ErlikIntro` ayrı, 12 sn'lik 720p bir açılış kompozisyonudur.
+- Her kayıtta önceki sürüm `<proje-id>.json.bak` olarak saklanır.
+- En çok iki dakikada bir anlık görüntü alınır; proje başına son 10 görüntü tutulur.
+- **Proje ayarları → Yedek → Son yedeğe dön** ile en güncel anlık görüntü geri yüklenir.
+
+### Dışa ve içe aktarma
+
+Dışa aktarma, seçtiğin klasöre şu yapıyı yazar:
+
+```text
+kadraj-<proje-id>/
+  project.json
+  assets/
+    adopted/   # proje dışından alınan görsel ve sesler
+```
+
+Projeye sonradan eklenen harici dosyalar `assets/adopted/` altına kopyalanır ve proje içindeki yollar buna göre yeniden yazılır. Böylece klasör başka bir bilgisayarda tek başına açılabilir.
+
+İçe aktarmak için `project.json` içeren klasörü seçmen yeterlidir. İçe aktarılan proje yeni bir kimlik alır; mevcut projelerin üzerine yazmaz.
+
+### Çoğaltma ve temizlik
+
+- **Çoğalt** proje dosyasını ve kopyalanan varlıkları yeni bir kimlikle çoğaltır.
+- **Depolama temizliği**, `public/studio` altında hiçbir projeye bağlı olmayan dosyaları tarar, boyutunu gösterir ve onay verirsen siler.
+- **Projeyi sil** işlemi JSON dosyasını ve projeye ait varlık klasörünü birlikte kaldırır; onay ister.
+
+---
+
+## Verilerin konumu
+
+| Veri | Konum |
+| --- | --- |
+| Proje tanımı | `studio-projects/<proje-id>.json` |
+| Önceki kayıt | `studio-projects/<proje-id>.json.bak` |
+| Anlık görüntüler | `studio-projects/backups/<proje-id>/snapshot-*.json` |
+| Projeye kopyalanan medya | `public/studio/<proje-id>/` |
+| Render çıktısı | `out/<dosya>.mp4` |
+| Piper modeli | `%LOCALAPPDATA%\Kadraj\tts\piper\` |
+| Yüklediğin orijinal dosyalar | Kendi klasöründe kalır; yalnızca kopya alınır |
+
+`studio-projects/`, `public/studio/`, `out/` ve `_archive/` git dışında tutulur. Bu klasörleri yedeklemek için `node_modules` ve `src-tauri/target` hariç tüm proje klasörünü kopyalaman yeterlidir:
+
+```powershell
+robocopy . "D:\yedek\kadraj" /E /XD node_modules out _archive src-tauri\target
+```
+
+---
+
+## Proje yapısı
+
+```text
+kadraj/
+  src/
+    videos/
+      studio/          # StudioFilm kompozisyonu, tipler, sahneler, tema
+      niko/            # NikoShowcase kompozisyonu
+      erlik/           # ErlikFilm ve ErlikIntro kompozisyonları
+      _template/       # Yeni video şablonu
+    Root.tsx           # Remotion kompozisyon kaydı
+  studio/
+    src/
+      screens/         # Home ve Editor ekranları
+      components/      # Inspector, Timeline, RenderPanel, Preview...
+      lib/             # API istemcisi, ses analizi, spec yardımcıları
+  src-tauri/
+    src/lib.rs         # Tauri komutları, render ve TTS süreç yönetimi
+    tauri.conf.json    # Pencere, CSP ve paketleme ayarları
+  tools/
+    render-spec.mjs    # Remotion render çalıştırıcısı
+    tts/kadraj_tts.py  # EMA ve Piper köprüsü
+    check-encoding.mjs # Mojibake denetimi
+  public/
+    niko/              # Niko demo görselleri ve sesleri
+    erlik/             # Erlik demo görselleri ve sesleri
+    studio/            # Çalışma zamanı proje medyası (git dışı)
+  studio-projects/     # Proje JSON'ları ve yedekleri (git dışı)
+  out/                 # Render çıktıları (git dışı)
+```
+
+### Mimari özet
+
+```text
+studio/src (React + Vite)
+        │  Tauri invoke
+        ▼
+src-tauri (Rust)
+        ├── spawn → tools/render-spec.mjs → Remotion → out/*.mp4
+        └── spawn → tools/tts/kadraj_tts.py → EMA / Piper → WAV
+```
+
+Arayüz ayrı bir render motoru kullanmaz; doğrudan bu depodaki Remotion sürümünü çalıştırır. Bu sayede önizleme ile çıktı aynı sahne kodunu paylaşır.
+
+---
+
+## Komutlar
+
+| Komut | Açıklama |
+| --- | --- |
+| `npm run app` | Tauri geliştirme modu (Vite + masaüstü pencere) |
+| `npm run app:build` | Tam masaüstü derlemesi ve paketleme |
+| `npm run app:web` | Yalnızca Vite arayüz sunucusu |
+| `npm run app:web:build` | Arayüzü `studio/dist` altına derle |
+| `npm run app:typecheck` | Arayüz TypeScript denetimi |
+| `npm run dev` | Remotion Studio |
+| `npm run compositions` | Kompozisyonları listele |
+| `npm run render:niko` | NikoShowcase filmini render et |
+| `npm run render:erlik` | ErlikFilm filmini render et |
+| `npm run render:erlik-intro` | ErlikIntro videosunu render et |
+| `npm run new:video` | Yeni Remotion video iskeleti oluştur |
+| `npm run test` | Studio tip ve zamanlama testleri |
+| `npm run lint` | ESLint + TypeScript denetimi |
+| `npm run check:encoding` | Mojibake ve bozuk kodlama taraması |
+| `npm run verify` | Kodlama + test + lint birlikte |
+
+Rust tarafını ayrıca doğrulamak için:
+
+```powershell
+cd src-tauri
+cargo check
+```
+
+---
+
+## Doğrulama
+
+Projede üç katmanlı bir kontrol hattı var:
+
+```powershell
+npm run verify
+```
+
+Bu komut sırasıyla kodlama taramasını, 8 birim testini ve lint/TypeScript denetimini çalıştırır. Beklenen sonuç: kodlama temiz, **8/8 test geçti**, **0 hata**.
+
+Ek olarak:
+
+```powershell
+npm run app:typecheck
+npm run app:web:build
+cd src-tauri; cargo check
+npx tauri build --no-bundle
+```
+
+Son doğrulamada release derlemesi alınmış ve GUI üzerinden üç seslendirme motoru da uçtan uca denenmiştir.
 
 ---
 
 ## Sorun giderme
 
-| Belirti | Çözüm |
-| --- | --- |
-| `staticFile` 404 | Yol `public/` köküne göre olmalı. `public/niko/shots/x.png` → `niko/shots/x.png` |
-| Fontlar render sırasında yüklenmiyor | Kadraj studio fontları yereldir (`@fontsource`). Yalnızca eski `niko`/`erlik` temaları `@remotion/google-fonts` ile ağdan indirir; bu projelerde internet ve önbellek erişimini kontrol et |
-| Render çok yavaş | `--concurrency=4` dene; 1080p'de varsayılan genelde yeterli |
-| Windows'ta yol hatası | Projeyi kısa bir yol altında tut; `node_modules` ve `out` hariç |
-| Studio'da proje görünmüyor | `src/videos/registry.ts` içinde import ve dizi girdisi var mı? |
-| Yanlış kompozisyon render ediliyor | `npm run compositions` ile id'yi doğrula |
-| Uygulama "proje kökü bulunamadı" diyor | Uygulamayı `my-video` klasöründen çalıştır; farklı bir yerden açacaksan `MY_VIDEO_ROOT` ortam değişkenine proje yolunu ver |
-| Kadraj'da seslendirme motoru "kurulu değil" | Antalia: `pip install antalia-mini`; EMA: `pip install ema-lightning`; Piper: `pip install piper-tts`. Python yolu özel ise `KADRAJ_PYTHON` değişkenini ayarla |
-| GUI render'ı başlamıyor | Terminalde `node --version` çalışıyor mu? `node_modules` eksikse `npm install` |
-| Seslendirme ilk seferde yavaş | EMA/Piper modeli ilk çağrıda indirilir ve belleğe yüklenir; sonraki klipler hızlıdır |
-| Önizlemede görsel kırık | Görsel `public/` altında mı? GUI'nin kopyaladığı dosyalar `public/studio/<id>/` altındadır |
+### "Motor hazır değil" uyarısı
+
+- İlgili paketin seçili Python'a kurulu olduğundan emin ol: `python -m pip show ema-lightning`, `python -m pip show piper-tts`.
+- Antalia için `antalia-mini --help` komutunun çalıştığını kontrol et.
+- Uygulama yanlış Python'u buluyorsa `KADRAJ_PYTHON` ile açıkça yol ver ve uygulamayı yeniden başlat.
+- Antalia farklı bir Scripts klasöründeyse `ANTALIA_MINI` değişkenini ayarla.
+
+### EMA veya Piper modeli indirilemiyor
+
+İlk üretimde internet ve Hugging Face erişimi gerekir. İndirme yarıda kaldıysa tekrar dene; Piper için `%LOCALAPPDATA%\Kadraj\tts\piper` klasörünün yazılabilir olduğunu kontrol et. İndirme tamamlandıktan sonra motor çevrimdışı çalışır.
+
+### Render başlamıyor
+
+- Node'un PATH'te olduğunu doğrula: `node -v`.
+- `out/` klasörünün yazılabilir olduğundan emin ol.
+- Render panelindeki **Teknik günlük** bölümünü aç; hatayı kopyalayarak inceleyebilirsin.
+- Aynı projede başka bir render sürüyorsa bitmesini bekle veya iptal et.
+
+### Pencere kapanmıyor
+
+Render sürerken kapanış bilinçli olarak engellenir. Render panelinden iptal et; yarım dosya otomatik silinir.
+
+### Proje bozuldu veya eski sürüme dönmek istiyorum
+
+**Proje ayarları → Yedek → Son yedeğe dön** ile en güncel anlık görüntüyü yükle. Daha eski bir sürüm gerekiyorsa `studio-projects/backups/<proje-id>/` altındaki `snapshot-*.json` dosyalarına bakabilirsin.
+
+### Geliştirme sunucusu açılmıyor
+
+Varsayılan Vite portu `1420` doluysa eski süreci kapat. Tauri geliştirme modunda ayrıca Rust derlemesinin tamamlanmasını bekle.
+
+### WebView2 bulunamadı
+
+Windows 10'da Microsoft Edge WebView2 Evergreen Runtime'ı kur. Windows 11'de genellikle hazırdır.
+
+### Türkçe karakterler bozuk görünüyor
+
+```powershell
+npm run check:encoding
+```
+
+Bu tarama, yanlış kodlama çözümünden kaynaklanan tipik bozulmaları ve değiştirme karakterini yakalar. Yeni dosyaları UTF-8 olarak kaydet.
 
 ---
 
-## Notlar
+## Yerel-first yaklaşım
 
-- `_archive/` yalnızca eski denemeleri saklar; repo temizliği için silinebilir.
-- `.agents/` ve `skills-lock.json` Remotion agent becerileri içindir; video kodunu etkilemez.
-- Remotion lisansı: bazı kurumlar için şirket lisansı gerekir. Ayrıntı: <https://www.remotion.dev/license>
+- Sunucu, hesap, abonelik ve telemetri yok.
+- Projeler, medya ve render çıktıları yalnızca bu bilgisayarda tutulur.
+- Ağ yalnızca üç durumda kullanılır: `npm install`, ilk EMA/Piper model indirmesi ve isteğe bağlı paket güncellemeleri.
+- Çalışma zamanı verileri (`studio-projects/`, `public/studio/`, `out/`, `_archive/`) git dışındadır.
+- Depo public olsa da kişisel projeler ve üretim çıktıları paylaşılmaz.
+
+---
+
+## Depodaki diğer kompozisyonlar
+
+Kadraj arayüzünün yanında, aynı Remotion kurulumuyla render edilen demo kompozisyonlar da bulunur:
+
+| Kompozisyon | Proje | Kaynak |
+| --- | --- | --- |
+| `NikoShowcase` | Niko AI tanıtımı | `src/videos/niko/` |
+| `ErlikFilm` | Erlik uzaktan yönetim filmi | `src/videos/erlik/` |
+| `ErlikIntro` | Erlik kısa açılış | `src/videos/erlik/intro.tsx` |
+| `TemplateFilm` | Yeni video şablonu | `src/videos/_template/` |
+| `StudioFilm` | Kadraj şablon filmi | `src/videos/studio/` |
+
+```powershell
+npm run compositions
+npm run render:niko
+npm run render:erlik
+npm run render:erlik-intro
+```
+
+Yeni bir Remotion projesi eklemek için:
+
+```powershell
+npm run new:video
+```
+
+Bu komut klasörü oluşturur ve `src/videos/registry.ts` dosyasına kaydı ekler.
+
+---
+
+## Lisans
+
+Bu depoda henüz bir açık kaynak lisans dosyası bulunmuyor. Kodun yeniden kullanımı, dağıtımı veya ticari kullanımı için depo sahibiyle iletişime geç.
