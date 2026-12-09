@@ -1,0 +1,3216 @@
+{
+  "mode": "full",
+  "startedAt": "2026-12-14T12:37:59.027Z",
+  "ffprobe": "C:\\Users\\USER\\Desktop\\my-video\\node_modules\\@remotion\\compositor-win32-x64-msvc\\ffprobe.exe",
+  "renders": [
+    {
+      "kind": "render",
+      "id": "silent-non-1280x720-f90-gpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-non-1280x720-f90-cpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 3.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-non-1280x720-f450-gpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-non-1280x720-f450-cpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 7.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-non-1920x1080-f90-gpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-non-1920x1080-f90-cpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-non-1920x1080-f450-gpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 11.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-non-1920x1080-f450-cpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-non-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1280x720-f90-gpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1280x720-f90-cpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 3.6,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1280x720-f450-gpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1280x720-f450-cpu",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 7.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1920x1080-f90-gpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1920x1080-f90-cpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1920x1080-f450-gpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 11.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "silent-noff-1920x1080-f450-cpu",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\silent-noff-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1280x720-f90-gpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1280x720-f90-cpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1280x720-f450-gpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1280x720-f450-cpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1920x1080-f90-gpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.6,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1920x1080-f90-cpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1920x1080-f450-gpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-non-1920x1080-f450-cpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-non-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 13.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1280x720-f90-gpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1280x720-f90-cpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1280x720-f450-gpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1280x720-f450-cpu",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1920x1080-f90-gpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1920x1080-f90-cpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1920x1080-f450-gpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 11.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-noff-1920x1080-f450-cpu",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-noff-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.6,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1280x720-f90-gpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1280x720-f90-cpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1280x720-f450-gpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 10.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1280x720-f450-cpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 9.6,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1920x1080-f90-gpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1920x1080-f90-cpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1920x1080-f450-gpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 13.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-non-1920x1080-f450-cpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-non-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 13.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1280x720-f90-gpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1280x720-f90-cpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 3.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1280x720-f450-gpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1280x720-f450-cpu",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1920x1080-f90-gpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1920x1080-f90-cpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1920x1080-f450-gpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "music-noff-1920x1080-f450-cpu",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\music-noff-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1280x720-f90-gpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1280x720-f90-cpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1280x720-f450-gpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 9.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1280x720-f450-cpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1920x1080-f90-gpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1920x1080-f90-cpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1920x1080-f450-gpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 13,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-non-1920x1080-f450-cpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-non-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 13.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1280x720-f90-gpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1280x720-f90-cpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 3.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1280x720-f450-gpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1280x720-f450-cpu",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 7.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1920x1080-f90-gpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1920x1080-f90-cpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1920x1080-f450-gpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "sfx-noff-1920x1080-f450-cpu",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\sfx-noff-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1280x720-f90-gpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1280x720-f90-cpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1280x720-f450-gpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 10.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1280x720-f450-cpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 10,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1920x1080-f90-gpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1920x1080-f90-cpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1920x1080-f450-gpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 14.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-non-1920x1080-f450-cpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "on",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-non-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 14.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1280x720-f90-gpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1280x720-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1280x720-f90-cpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1280x720-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1280x720-f450-gpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1280x720-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1280x720-f450-cpu",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1280x720-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1920x1080-f90-gpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1920x1080-f90-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1920x1080-f90-cpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1920x1080-f90-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1920x1080-f450-gpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1920x1080-f450-gpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "voice-music-noff-1920x1080-f450-cpu",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "cpu",
+      "normalization": "off",
+      "preset": "balanced",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\voice-music-noff-1920x1080-f450-cpu.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-silent-1280x720-f90",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-silent-1280x720-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-silent-1280x720-f450",
+      "audio": "silent",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-silent-1280x720-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-silent-1920x1080-f90",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-silent-1920x1080-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.9,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 3
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-silent-1920x1080-f450",
+      "audio": "silent",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-silent-1920x1080-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 11.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 0,
+        "duration": 15
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15,
+        "videoStreams": 1,
+        "audioStreams": 0
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-1280x720-f90",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-1280x720-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-1280x720-f450",
+      "audio": "voice",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-1280x720-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-1920x1080-f90",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-1920x1080-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-1920x1080-f450",
+      "audio": "voice",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-1920x1080-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-music-1280x720-f90",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-music-1280x720-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-music-1280x720-f450",
+      "audio": "music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-music-1280x720-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.7,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-music-1920x1080-f90",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-music-1920x1080-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-music-1920x1080-f450",
+      "audio": "music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-music-1920x1080-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-sfx-1280x720-f90",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-sfx-1280x720-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-sfx-1280x720-f450",
+      "audio": "sfx",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-sfx-1280x720-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.4,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-sfx-1920x1080-f90",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-sfx-1920x1080-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.1,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-sfx-1920x1080-f450",
+      "audio": "sfx",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-sfx-1920x1080-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-music-1280x720-f90",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-music-1280x720-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 4.5,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-music-1280x720-f450",
+      "audio": "voice-music",
+      "width": 1280,
+      "height": 720,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-music-1280x720-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 8.8,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-music-1920x1080-f90",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 90,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-music-1920x1080-f90.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 5.3,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 3.008
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 3.008,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    },
+    {
+      "kind": "render",
+      "id": "high-voice-music-1920x1080-f450",
+      "audio": "voice-music",
+      "width": 1920,
+      "height": 1080,
+      "frames": 450,
+      "encoder": "gpu",
+      "normalization": "off",
+      "preset": "high",
+      "outPath": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\videos\\high-voice-music-1920x1080-f450.mp4",
+      "exit": 0,
+      "doneEvents": 1,
+      "errorEvents": 0,
+      "errorMessage": null,
+      "seconds": 12.2,
+      "verified": {
+        "ok": true,
+        "videoStreams": 1,
+        "audioStreams": 1,
+        "duration": 15.019
+      },
+      "probe": {
+        "ok": true,
+        "reason": null,
+        "duration": 15.019,
+        "videoStreams": 1,
+        "audioStreams": 1
+      },
+      "pass": true
+    }
+  ],
+  "brokenFiles": [
+    {
+      "id": "silent-non-1280x720-f90-gpu-truncate-55",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [mov,mp4,m4a,3gp,3g2,mj2 @ 0000026b51c8b740] stream 0, offset 0x9ba36: partial file"
+    },
+    {
+      "id": "silent-non-1280x720-f90-gpu-truncate-10",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [vist#0:0/h264 @ 000002427114e800] [dec:h264 @ 00000242716dfa80] Decoding error: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1280x720-f90-gpu-empty",
+      "rejected": true,
+      "reason": "Çıktı dosyası boş yazıldı."
+    },
+    {
+      "id": "silent-non-1280x720-f90-gpu-random-bytes",
+      "rejected": true,
+      "reason": "Çıktı doğrulanamadı: ffprobe çalıştırılamadı: C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\broken\\silent-non-1280x720-f90-gpu-random-bytes.mp4: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1280x720-f90-cpu-truncate-55",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [h264 @ 000002d48ca19e40] Error splitting the input into NAL units."
+    },
+    {
+      "id": "silent-non-1280x720-f90-cpu-truncate-10",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [vist#0:0/h264 @ 000002930848e440] [dec:h264 @ 000002930a52f2c0] Decoding error: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1280x720-f90-cpu-empty",
+      "rejected": true,
+      "reason": "Çıktı dosyası boş yazıldı."
+    },
+    {
+      "id": "silent-non-1280x720-f90-cpu-random-bytes",
+      "rejected": true,
+      "reason": "Çıktı doğrulanamadı: ffprobe çalıştırılamadı: C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\broken\\silent-non-1280x720-f90-cpu-random-bytes.mp4: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1280x720-f450-gpu-truncate-55",
+      "rejected": true,
+      "reason": "Çıktı bozuk: son kareleri çözülemedi: [vist#0:0/h264 @ 0000018a9b522440] [dec:h264 @ 0000018a99337ec0] Decoding error: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1280x720-f450-gpu-truncate-10",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [mov,mp4,m4a,3gp,3g2,mj2 @ 000001976ecbb740] stream 0, offset 0x91e48: partial file"
+    },
+    {
+      "id": "silent-non-1280x720-f450-gpu-empty",
+      "rejected": true,
+      "reason": "Çıktı dosyası boş yazıldı."
+    },
+    {
+      "id": "silent-non-1280x720-f450-gpu-random-bytes",
+      "rejected": true,
+      "reason": "Çıktı doğrulanamadı: ffprobe çalıştırılamadı: C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\broken\\silent-non-1280x720-f450-gpu-random-bytes.mp4: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1280x720-f450-cpu-truncate-55",
+      "rejected": true,
+      "reason": "Çıktı bozuk: son kareleri çözülemedi: çözülebilir kare yok"
+    },
+    {
+      "id": "silent-non-1280x720-f450-cpu-truncate-10",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [h264 @ 000002b892830940] Error splitting the input into NAL units."
+    },
+    {
+      "id": "silent-non-1280x720-f450-cpu-empty",
+      "rejected": true,
+      "reason": "Çıktı dosyası boş yazıldı."
+    },
+    {
+      "id": "silent-non-1280x720-f450-cpu-random-bytes",
+      "rejected": true,
+      "reason": "Çıktı doğrulanamadı: ffprobe çalıştırılamadı: C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\broken\\silent-non-1280x720-f450-cpu-random-bytes.mp4: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1920x1080-f90-gpu-truncate-55",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [mov,mp4,m4a,3gp,3g2,mj2 @ 000002679e2ab740] stream 0, offset 0xae2a6: partial file"
+    },
+    {
+      "id": "silent-non-1920x1080-f90-gpu-truncate-10",
+      "rejected": true,
+      "reason": "Çıktı bozuk: baş kareleri çözülemedi: [vist#0:0/h264 @ 0000028748938400] [dec:h264 @ 000002874aaf0140] Decoding error: Invalid data found when processing input"
+    },
+    {
+      "id": "silent-non-1920x1080-f90-gpu-empty",
+      "rejected": true,
+      "reason": "Çıktı dosyası boş yazıldı."
+    },
+    {
+      "id": "silent-non-1920x1080-f90-gpu-random-bytes",
+      "rejected": true,
+      "reason": "Çıktı doğrulanamadı: ffprobe çalıştırılamadı: C:\\Users\\USER\\Desktop\\my-video\\.cache\\render-matrix\\2026-12-14T12-37-59-023Z\\broken\\silent-non-1920x1080-f90-gpu-random-bytes.mp4: Invalid data found when processing input"
+    }
+  ],
+  "summary": {
+    "renders": "100/100",
+    "brokenRejected": "20/20",
+    "scenarios": 120,
+    "allPass": true,
+    "finishedAt": "2026-12-14T12:51:16.757Z"
+  }
+}
