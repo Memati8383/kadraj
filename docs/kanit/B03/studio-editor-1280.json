@@ -1,0 +1,173 @@
+{
+  "name": "studio-editor",
+  "url": "http://127.0.0.1:1420/?preview=1",
+  "width": 1280,
+  "auditedAt": "2026-12-15T05:53:47.837Z",
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": 77,
+      "targets": [
+        [
+          ".brand-mark"
+        ],
+        [
+          ".brand-word"
+        ],
+        [
+          ".project-name"
+        ],
+        [
+          ".save-state"
+        ],
+        [
+          ".topbar-duration"
+        ],
+        [
+          ".button > span"
+        ],
+        [
+          ".rail-head:nth-child(1) > .eyebrow"
+        ],
+        [
+          ".playing > .scene-main[draggable=\"true\"] > .scene-no.mono"
+        ],
+        [
+          ".playing > .scene-main[draggable=\"true\"] > .scene-copy > .scene-kind.mono"
+        ],
+        [
+          ".playing > .scene-main[draggable=\"true\"] > .scene-copy > .scene-title"
+        ],
+        [
+          ".playing > .scene-main[draggable=\"true\"] > .scene-duration.mono"
+        ],
+        [
+          ".scene-card:nth-child(2) > .scene-main[draggable=\"true\"] > .scene-copy > .scene-kind.mono"
+        ]
+      ]
+    },
+    {
+      "id": "label-content-name-mismatch",
+      "impact": "serious",
+      "nodes": 1,
+      "targets": [
+        [
+          ".rail-icon"
+        ]
+      ]
+    }
+  ],
+  "contrast": {
+    "checked": 97,
+    "failures": []
+  },
+  "keyboard": {
+    "stops": [
+      {
+        "tag": "button",
+        "label": "Projelere dön",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Kısayollar ve kısa notlar",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Render al",
+        "outline": true,
+        "shadow": true,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Küçük resimler üretilemedi; yeniden dene",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "01AçılışGece Yarısı Notları4.0s",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Sahneyi aşağı taşı",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "02ÖzellikÖne çıkan özellik6.0s",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "03KapanışŞimdi yayında4.0s",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "+ Sahne ekle",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "MüzikEklenmedi",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "SeslendirmeHenüz yok",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Ses efektleriHenüz yok",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      }
+    ],
+    "missingRing": 0
+  },
+  "reducedMotion": {
+    "offenders": [],
+    "count": 0
+  }
+}

@@ -1,0 +1,163 @@
+{
+  "name": "studio-home",
+  "url": "http://127.0.0.1:1420/?preview=1",
+  "width": 1280,
+  "auditedAt": "2026-12-15T05:53:39.028Z",
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": 54,
+      "targets": [
+        [
+          ".brand-mark"
+        ],
+        [
+          ".brand-word"
+        ],
+        [
+          ".brand-sub"
+        ],
+        [
+          ".home-count"
+        ],
+        [
+          ".home-action:nth-child(1) > span"
+        ],
+        [
+          ".home-action:nth-child(2) > span"
+        ],
+        [
+          ".home-action:nth-child(3) > span"
+        ],
+        [
+          ".home-action:nth-child(4) > span"
+        ],
+        [
+          ".local-pill"
+        ],
+        [
+          ".first-run-copy > .eyebrow"
+        ],
+        [
+          "#first-run-heading"
+        ],
+        [
+          ".first-run-copy > p"
+        ]
+      ]
+    }
+  ],
+  "contrast": {
+    "checked": 86,
+    "failures": []
+  },
+  "keyboard": {
+    "stops": [
+      {
+        "tag": "button",
+        "label": "Sağlık",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Tanılama",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "İçe aktar",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Temizlik",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Örnek projeyle başla",
+        "outline": true,
+        "shadow": true,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Sağlık raporu",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Atla",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "input",
+        "label": "",
+        "outline": false,
+        "shadow": true,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Editoryal",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Tech",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Minimal",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Örnek projeyle başla",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Tümü7",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Yatay5",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      }
+    ],
+    "missingRing": 0
+  },
+  "reducedMotion": {
+    "offenders": [],
+    "count": 0
+  }
+}

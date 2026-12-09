@@ -1,0 +1,173 @@
+{
+  "name": "site",
+  "url": "http://127.0.0.1:4173/",
+  "width": 1280,
+  "auditedAt": "2026-12-15T05:53:13.643Z",
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": 104,
+      "targets": [
+        [
+          "#top > .brand[href$=\"#top\"] > .brand-mark[aria-hidden=\"true\"]"
+        ],
+        [
+          ".flow-card:nth-child(1) > .flow-no.mono"
+        ],
+        [
+          ".flow-card:nth-child(1) > h3"
+        ],
+        [
+          ".flow-card:nth-child(1) > p"
+        ],
+        [
+          ".flow-card:nth-child(2) > .flow-no.mono"
+        ],
+        [
+          ".flow-card:nth-child(2) > h3"
+        ],
+        [
+          ".flow-card:nth-child(2) > p"
+        ],
+        [
+          ".flow-card:nth-child(3) > .flow-no.mono"
+        ],
+        [
+          ".flow-card:nth-child(3) > h3"
+        ],
+        [
+          ".flow-card:nth-child(3) > p"
+        ],
+        [
+          ".pp-chip"
+        ],
+        [
+          ".pp-ver"
+        ]
+      ]
+    },
+    {
+      "id": "video-caption",
+      "impact": "critical",
+      "nodes": 1,
+      "targets": [
+        [
+          "video"
+        ]
+      ]
+    }
+  ],
+  "contrast": {
+    "checked": 302,
+    "failures": []
+  },
+  "keyboard": {
+    "stops": [
+      {
+        "tag": "a",
+        "label": "İçeriğe geç",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "K\n    KADRAJ\n    \n    yerel video atölye",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Şablonlar",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Sahneler",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Seslendirme",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Render",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Kurulum",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "SSS",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Depo",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Kaynaktan kur",
+        "outline": true,
+        "shadow": true,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Kaynaktan kur",
+        "outline": true,
+        "shadow": true,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Örnek çıktıyı izle",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Tümü 7",
+        "outline": true,
+        "shadow": true,
+        "visible": true
+      },
+      {
+        "tag": "button",
+        "label": "Yatay 5",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      }
+    ],
+    "missingRing": 0
+  },
+  "reducedMotion": {
+    "offenders": [],
+    "count": 0
+  }
+}

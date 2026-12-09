@@ -1,0 +1,133 @@
+{
+  "name": "site-lisans",
+  "url": "http://127.0.0.1:4173/lisans.html",
+  "width": 1280,
+  "auditedAt": "2026-12-15T05:53:23.887Z",
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "nodes": 2,
+      "targets": [
+        [
+          "header > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+        ],
+        [
+          ".footer-brand > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+        ]
+      ]
+    }
+  ],
+  "contrast": {
+    "checked": 64,
+    "failures": []
+  },
+  "keyboard": {
+    "stops": [
+      {
+        "tag": "a",
+        "label": "İçeriğe geç",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "K\n    KADRAJ",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Lisans",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Gizlilik",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "MIT",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Apache-2.0",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "CREDITS.md",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "REUSE.toml",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Remotion lisans SSS",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "depoda issue aç",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Ana sayfaya dön",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Gizlilik politikası",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "K\n        KADRAJ",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      },
+      {
+        "tag": "a",
+        "label": "Şablonlar",
+        "outline": true,
+        "shadow": false,
+        "visible": true
+      }
+    ],
+    "missingRing": 0
+  },
+  "reducedMotion": {
+    "offenders": [],
+    "count": 0
+  }
+}

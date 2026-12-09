@@ -1,0 +1,1532 @@
+[
+  {
+    "name": "site",
+    "width": 1280,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 104,
+        "targets": [
+          [
+            "#top > .brand[href$=\"#top\"] > .brand-mark[aria-hidden=\"true\"]"
+          ],
+          [
+            ".flow-card:nth-child(1) > .flow-no.mono"
+          ],
+          [
+            ".flow-card:nth-child(1) > h3"
+          ],
+          [
+            ".flow-card:nth-child(1) > p"
+          ],
+          [
+            ".flow-card:nth-child(2) > .flow-no.mono"
+          ],
+          [
+            ".flow-card:nth-child(2) > h3"
+          ],
+          [
+            ".flow-card:nth-child(2) > p"
+          ],
+          [
+            ".flow-card:nth-child(3) > .flow-no.mono"
+          ],
+          [
+            ".flow-card:nth-child(3) > h3"
+          ],
+          [
+            ".flow-card:nth-child(3) > p"
+          ],
+          [
+            ".pp-chip"
+          ],
+          [
+            ".pp-ver"
+          ]
+        ]
+      },
+      {
+        "id": "video-caption",
+        "impact": "critical",
+        "nodes": 1,
+        "targets": [
+          [
+            "video"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 302,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "a",
+          "label": "İçeriğe geç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n    KADRAJ\n    \n    yerel video atölye",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Şablonlar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Sahneler",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Seslendirme",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Render",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Kurulum",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "SSS",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Depo",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Kaynaktan kur",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Kaynaktan kur",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Örnek çıktıyı izle",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tümü 7",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Yatay 5",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "site",
+    "width": 390,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 105,
+        "targets": [
+          [
+            "#top > .brand[href$=\"#top\"] > .brand-mark[aria-hidden=\"true\"]"
+          ],
+          [
+            ".hero-lead"
+          ],
+          [
+            ".flow-card:nth-child(1) > .flow-no.mono"
+          ],
+          [
+            ".flow-card:nth-child(1) > h3"
+          ],
+          [
+            ".flow-card:nth-child(1) > p"
+          ],
+          [
+            ".flow-card:nth-child(2) > .flow-no.mono"
+          ],
+          [
+            ".flow-card:nth-child(2) > h3"
+          ],
+          [
+            ".flow-card:nth-child(2) > p"
+          ],
+          [
+            ".flow-card:nth-child(3) > .flow-no.mono"
+          ],
+          [
+            ".flow-card:nth-child(3) > h3"
+          ],
+          [
+            ".flow-card:nth-child(3) > p"
+          ],
+          [
+            ".pp-chip"
+          ]
+        ]
+      },
+      {
+        "id": "video-caption",
+        "impact": "critical",
+        "nodes": 1,
+        "targets": [
+          [
+            "video"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 294,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "a",
+          "label": "İçeriğe geç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n    KADRAJ\n    \n    yerel video atölye",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Kaynaktan kur",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Menüyü aç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Kaynaktan kur",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Örnek çıktıyı izle",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tümü 7",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Yatay 5",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Dikey 1",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Kare 1",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "label": "",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Bu seçimin bağlantısını kopyala",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Ürün tanıtımı şablonunu incele",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Dikey sosyal video şablonunu incele",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "site-lisans",
+    "width": 1280,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "targets": [
+          [
+            "header > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ],
+          [
+            ".footer-brand > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 64,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "a",
+          "label": "İçeriğe geç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n    KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Gizlilik",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "MIT",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Apache-2.0",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "CREDITS.md",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "REUSE.toml",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Remotion lisans SSS",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "depoda issue aç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Ana sayfaya dön",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Gizlilik politikası",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n        KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Şablonlar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "site-lisans",
+    "width": 390,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "targets": [
+          [
+            "header > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ],
+          [
+            ".footer-brand > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 64,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "a",
+          "label": "İçeriğe geç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n    KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Gizlilik",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "MIT",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Apache-2.0",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "CREDITS.md",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "REUSE.toml",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Remotion lisans SSS",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "depoda issue aç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Ana sayfaya dön",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Gizlilik politikası",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n        KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Şablonlar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "site-gizlilik",
+    "width": 1280,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "targets": [
+          [
+            "header > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ],
+          [
+            ".footer-brand > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 145,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "a",
+          "label": "İçeriğe geç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n    KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Gizlilik",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "CREDITS.md",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "depoda issue aç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Ana sayfaya dön",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n        KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Şablonlar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Örnek çıktı",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Render",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "site-gizlilik",
+    "width": 390,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 2,
+        "targets": [
+          [
+            "header > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ],
+          [
+            ".footer-brand > .brand[href=\"index.html\"] > .brand-mark[aria-hidden=\"true\"]"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 145,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "a",
+          "label": "İçeriğe geç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n    KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Gizlilik",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "CREDITS.md",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "depoda issue aç",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Ana sayfaya dön",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "K\n        KADRAJ",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Şablonlar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Örnek çıktı",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Render",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "a",
+          "label": "Lisans",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "studio-home",
+    "width": 1280,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 54,
+        "targets": [
+          [
+            ".brand-mark"
+          ],
+          [
+            ".brand-word"
+          ],
+          [
+            ".brand-sub"
+          ],
+          [
+            ".home-count"
+          ],
+          [
+            ".home-action:nth-child(1) > span"
+          ],
+          [
+            ".home-action:nth-child(2) > span"
+          ],
+          [
+            ".home-action:nth-child(3) > span"
+          ],
+          [
+            ".home-action:nth-child(4) > span"
+          ],
+          [
+            ".local-pill"
+          ],
+          [
+            ".first-run-copy > .eyebrow"
+          ],
+          [
+            "#first-run-heading"
+          ],
+          [
+            ".first-run-copy > p"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 86,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "button",
+          "label": "Sağlık",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tanılama",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "İçe aktar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Temizlik",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Örnek projeyle başla",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Sağlık raporu",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Atla",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "label": "",
+          "outline": false,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Editoryal",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tech",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Minimal",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Örnek projeyle başla",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tümü7",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Yatay5",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "studio-home",
+    "width": 390,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 29,
+        "targets": [
+          [
+            ".brand-mark"
+          ],
+          [
+            ".brand-word"
+          ],
+          [
+            ".first-run-copy > .eyebrow"
+          ],
+          [
+            "#first-run-heading"
+          ],
+          [
+            ".first-run-copy > p"
+          ],
+          [
+            "li:nth-child(1) > .health-label"
+          ],
+          [
+            "li:nth-child(1) > .health-status.ok"
+          ],
+          [
+            "li:nth-child(2) > .health-label"
+          ],
+          [
+            "li:nth-child(2) > .health-status.ok"
+          ],
+          [
+            "li:nth-child(3) > .health-label"
+          ],
+          [
+            "li:nth-child(3) > .health-status.ok"
+          ],
+          [
+            "li:nth-child(4) > .health-label"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 67,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "button",
+          "label": "Sağlık",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tanılama",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Örnek projeyle başla",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Sağlık raporu",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Atla",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "input",
+          "label": "",
+          "outline": false,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Editoryal",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tech",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Minimal",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Örnek projeyle başla",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Tümü7",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Yatay5",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Dikey1",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Kare1",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "studio-editor",
+    "width": 1280,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 77,
+        "targets": [
+          [
+            ".brand-mark"
+          ],
+          [
+            ".brand-word"
+          ],
+          [
+            ".project-name"
+          ],
+          [
+            ".save-state"
+          ],
+          [
+            ".topbar-duration"
+          ],
+          [
+            ".button > span"
+          ],
+          [
+            ".rail-head:nth-child(1) > .eyebrow"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-no.mono"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-copy > .scene-kind.mono"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-copy > .scene-title"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-duration.mono"
+          ],
+          [
+            ".scene-card:nth-child(2) > .scene-main[draggable=\"true\"] > .scene-copy > .scene-kind.mono"
+          ]
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          [
+            ".rail-icon"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 97,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "button",
+          "label": "Projelere dön",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Kısayollar ve kısa notlar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Render al",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Küçük resimler üretilemedi; yeniden dene",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "01AçılışGece Yarısı Notları4.0s",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Sahneyi aşağı taşı",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "02ÖzellikÖne çıkan özellik6.0s",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "03KapanışŞimdi yayında4.0s",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "+ Sahne ekle",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "MüzikEklenmedi",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "SeslendirmeHenüz yok",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Ses efektleriHenüz yok",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  },
+  {
+    "name": "studio-editor",
+    "width": 390,
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "impact": "serious",
+        "nodes": 53,
+        "targets": [
+          [
+            ".brand-mark"
+          ],
+          [
+            ".brand-word"
+          ],
+          [
+            ".project-name"
+          ],
+          [
+            ".save-state"
+          ],
+          [
+            ".button > span"
+          ],
+          [
+            ".rail-head:nth-child(1) > .eyebrow"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-no.mono"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-copy > .scene-kind.mono"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-copy > .scene-title"
+          ],
+          [
+            ".playing > .scene-main[draggable=\"true\"] > .scene-duration.mono"
+          ],
+          [
+            ".scene-card:nth-child(2) > .scene-main[draggable=\"true\"] > .scene-copy > .scene-kind.mono"
+          ],
+          [
+            ".scene-card:nth-child(2) > .scene-main[draggable=\"true\"] > .scene-copy > .scene-title"
+          ]
+        ]
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "impact": "serious",
+        "nodes": 1,
+        "targets": [
+          [
+            ".rail-icon"
+          ]
+        ]
+      }
+    ],
+    "contrast": {
+      "checked": 92,
+      "failures": []
+    },
+    "keyboard": {
+      "stops": [
+        {
+          "tag": "button",
+          "label": "Projelere dön",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Kısayollar ve kısa notlar",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Render al",
+          "outline": true,
+          "shadow": true,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Küçük resimler üretilemedi; yeniden dene",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "01AçılışGece Yarısı Notları4.0s",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Sahneyi aşağı taşı",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "02ÖzellikÖne çıkan özellik6.0s",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "03KapanışŞimdi yayında4.0s",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "+ Sahne ekle",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "MüzikEklenmedi",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "SeslendirmeHenüz yok",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        },
+        {
+          "tag": "button",
+          "label": "Ses efektleriHenüz yok",
+          "outline": true,
+          "shadow": false,
+          "visible": true
+        }
+      ],
+      "missingRing": 0
+    },
+    "reducedMotion": {
+      "offenders": [],
+      "count": 0
+    }
+  }
+]
