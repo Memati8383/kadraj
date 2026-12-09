@@ -70,7 +70,7 @@ const TemplatePreview: React.FC<{ template: StudioTemplate }> = ({ template }) =
   if (template === "minimal") {
     return (
       <div className="tp tp-minimal">
-        <div className="tp-kicker">YENİ</div>
+        <div className="tp-kicker dark">YENİ</div>
         <div className="tp-minimal-title">Sade ve net.</div>
         <div className="tp-minimal-bar" />
         <div className="tp-minimal-line" />
@@ -149,16 +149,43 @@ export const Home: React.FC<Props> = ({
 
   return (
     <div className="home">
-      <div className="home-grain" />
+      <div className="home-grain" aria-hidden="true" />
+      <div className="home-vignette" aria-hidden="true" />
 
       <header className="home-top">
         <div className="brand">
-          <span className="brand-mark">K</span>
+          <span className="brand-mark" aria-hidden="true">
+            K
+          </span>
           <span className="brand-word mono">KADRAJ</span>
           <span className="brand-rule" />
-          <span className="brand-sub">yerel video atölyesi</span>
+          <span className="brand-sub">gece stüdyosu · yerel</span>
         </div>
         <div className="home-top-right">
+          <div className="home-actions">
+            <button
+              type="button"
+              className="home-action"
+              onClick={onImport}
+              disabled={creating}
+              title="Başka bir bilgisayarda hazırlanan Kadraj projesini içe aktar"
+            >
+              <Upload size={13} /> <span>İçe aktar</span>
+            </button>
+            <button
+              type="button"
+              className="home-action"
+              onClick={() => {
+                setOrphans(null);
+                void scanOrphans();
+              }}
+              disabled={creating || orphanBusy}
+              title="Kullanılmayan proje görsellerini ve seslerini tara ve temizle"
+            >
+              <Eraser size={13} /> <span>Temizlik</span>
+            </button>
+          </div>
+          <span className="home-spec mono">24 FPS · 1920×1080</span>
           <span className="local-pill mono">
             <span className="dot on" /> yalnızca bu bilgisayar
           </span>
@@ -200,9 +227,13 @@ export const Home: React.FC<Props> = ({
 
         <section className="hero">
           <div className="hero-copy">
-            <span className="eyebrow">Kadraj · gece stüdyosu</span>
+            <div className="hero-kicker">
+              <span className="eyebrow">Kadraj · gece stüdyosu</span>
+              <span className="hero-kicker-rule" aria-hidden="true" />
+              <span className="hero-kicker-no mono">SAHNE 01 / 03</span>
+            </div>
             <h1>
-              Gecenin <em>kurgusu.</em>
+              Kurgu <em>masası.</em>
             </h1>
             <p>
               Şablonu seç, metni yaz, görseli bırak. Seslendirmeyi Antalia üretsin, kareleri
@@ -220,8 +251,12 @@ export const Home: React.FC<Props> = ({
             </div>
           </div>
 
-          <div className="hero-side">
-            <div className="hero-side-label mono">YENİ PROJE</div>
+          <aside className="hero-side">
+            <div className="slate-perf" aria-hidden="true" />
+            <div className="hero-side-label mono">
+              <span className="hero-side-take">ÇEKİM 01</span>
+              <span>YENİ PROJE</span>
+            </div>
             <input
               className="hero-name"
               value={name}
@@ -232,15 +267,18 @@ export const Home: React.FC<Props> = ({
             <p className="hero-side-hint">
               Bir şablon seçtiğinde proje bu adla oluşturulur. Sonra her şeyi değiştirebilirsin.
             </p>
-            <button type="button" className="demo-link" onClick={onDemo} disabled={creating}>
-              <Sparkles size={14} /> Örnek projeyle başla
-            </button>
-          </div>
+            <div className="hero-side-foot">
+              <button type="button" className="demo-link" onClick={onDemo} disabled={creating}>
+                <Sparkles size={14} /> Örnek projeyle başla
+              </button>
+              <span className="hero-side-mark mono">ŞABLON SEÇ ↓</span>
+            </div>
+          </aside>
         </section>
 
         <div className="home-section-head">
           <span className="eyebrow">Başlangıç noktası</span>
-          <span className="section-count mono">03 şablon</span>
+          <span className="section-count mono">03 ŞABLON</span>
         </div>
 
         <section className="templates">
@@ -256,7 +294,12 @@ export const Home: React.FC<Props> = ({
               >
                 <div className="template-visual">
                   <TemplatePreview template={template} />
-                  <span className="template-index mono">0{index + 1}</span>
+                  <span className="film-edge top" aria-hidden="true" />
+                  <span className="film-edge bottom" aria-hidden="true" />
+                  <span className="template-index mono">FRAME 0{index + 1}</span>
+                  <span className="template-cta mono">
+                    Şablonu aç <ArrowRight size={13} />
+                  </span>
                 </div>
                 <div className="template-meta">
                   <div className="template-meta-head">
@@ -298,36 +341,12 @@ export const Home: React.FC<Props> = ({
           </section>
         ) : null}
 
-        <section className="home-tools">
-          <div className="home-tools-copy">
-            <span className="eyebrow">Proje araçları</span>
-            <p>
-              Projeyi tüm görsel ve sesleriyle bir klasöre taşı ya da başka bir bilgisayarda
-              hazırlanmış Kadraj projesini içe aktar.
-            </p>
-          </div>
-          <div className="home-tools-actions">
-            <Button variant="quiet" icon={Upload} onClick={onImport} disabled={creating}>
-              Proje içe aktar
-            </Button>
-            <Button
-              variant="quiet"
-              icon={Eraser}
-              onClick={() => {
-                setOrphans(null);
-                void scanOrphans();
-              }}
-              disabled={creating || orphanBusy}
-            >
-              Depolama temizliği
-            </Button>
-          </div>
-        </section>
-
         <section className="recents">
           <div className="recents-head">
             <span className="eyebrow">Son projeler</span>
-            <span className="recents-count mono">{String(projects.length).padStart(2, "0")}</span>
+            <span className="recents-count mono">
+              {String(projects.length).padStart(2, "0")} KAYIT
+            </span>
           </div>
 
           {loading ? (
@@ -336,16 +355,18 @@ export const Home: React.FC<Props> = ({
             </div>
           ) : projects.length === 0 ? (
             <div className="recents-empty">
-              <Film size={20} />
+              <span className="recents-empty-no mono">00</span>
               <div>
                 <p>Henüz proje yok.</p>
                 <span>Yukarıdan bir şablon seçerek ilk videonu oluştur.</span>
               </div>
+              <Film size={20} className="recents-empty-icon" />
             </div>
           ) : (
             <div className="recent-list">
-              {projects.map((project) => (
+              {projects.map((project, index) => (
                 <div className="recent-row" key={project.id}>
+                  <span className="recent-no mono">{String(index + 1).padStart(2, "0")}</span>
                   <button type="button" className="recent-main" onClick={() => onOpen(project.id)}>
                     <span className="recent-icon">
                       <Clapperboard size={17} />
