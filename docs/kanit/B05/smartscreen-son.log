@@ -1,0 +1,22 @@
+[12:14:46] guest: Microsoft Windows 11 Enterprise build 10.0.26100.0 ui=tr-TR
+[12:14:58] OK   Paket surum URL'sinden indirildi - 61,4 MB, 12 sn (11866 ms)
+[12:14:58] OK   SHA-256 ozeti checksums.txt ile ayni - eslesti: e2bfbe2b32f06a0e00743a79f6d35ce9999d9167fede195202e2d0f82b599702 (623 ms)
+[12:14:59] motw (explicit): [ZoneTransfer]; ZoneId=3; HostUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe; ReferrerUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe
+[12:14:59] OK   Indirme isareti (Zone.Identifier) mevcut - [12:14:59] motw (explicit): [ZoneTransfer]; ZoneId=3; HostUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe; ReferrerUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe explicit / [ZoneTransfer]; ZoneId=3; HostUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe; ReferrerUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe (57 ms)
+[12:14:59] OK   Guvenlik uyarisi ayarlari okundu - AppHost= Explorer= Policy= SaveZoneInformation= (41 ms)
+[12:14:59] OK   Kurulum etkilesimli baslatildi - kabuk uzerinden: Kadraj_1.0.0_x64-setup.exe (60 ms)
+[12:15:02] ekran goruntusu: 01-uyari.png
+[12:15:02] uyari penceresi: explorer / ApplicationFrameWindow / 
+[12:15:02]   metin:  uygulamasını kapat
+[12:15:02]   metin: Windows kişisel bilgisayarınızı korudu
+[12:15:02]   metin: Microsoft Defender SmartScreen tanınmayan bir uygulamanın başlamasını engelledi. Bu uygulamayı çalıştırmak bilgisayarınızın güvenliğini tehlikeye sokabilir.
+[12:15:02]   metin: Ek bilgi
+[12:15:02]   metin: Çalıştırma
+[12:15:02]   metin: Close
+[12:15:02] OK   Indirme guvenlik uyarisi gozlemlendi - [12:15:02] uyari penceresi: explorer / ApplicationFrameWindow /  [12:15:02]   metin:  uygulamasını kapat [12:15:02]   metin: Windows kişisel bilgisayarınızı korudu [12:15:02]   metin: Microsoft Defender SmartScreen tanınmayan bir uygulamanın başlamasını engelledi. Bu uygulamayı çalıştırmak bilgisayarınızın güvenliğini tehlikeye sokabilir. [12:15:02]   metin: Ek bilgi [12:15:02]   metin: Çalıştırma [12:15:02]   metin: Close gorundu: explorer /  (3510 ms)
+[12:15:04] ekran goruntusu: 02-ek-bilgi.png
+[12:15:04] OK   Ek bilgi baglantisi arandi - tiklandi: invoke (1704 ms)
+[12:15:05] calistir: runanyway: invoke=invoke
+[12:15:07] kurulum penceresi: Kadraj_1.0.0_x64-setup / Kadraj Kurulumu
+[12:15:08] ekran goruntusu: 03-kurulum-basladi.png
+[12:15:08] OK   Calistir ile kurulum devam etti - [12:15:05] calistir: runanyway: invoke=invoke [12:15:07] kurulum penceresi: Kadraj_1.0.0_x64-setup / Kadraj Kurulumu tiklandi: runanyway: invoke=invoke, kurulum penceresi: Kadraj Kurulumu (4405 ms)

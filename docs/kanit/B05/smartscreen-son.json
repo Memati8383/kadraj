@@ -1,0 +1,117 @@
+{
+  "generatedAt": "2026-12-15T09:15:11.047Z",
+  "command": "npm run sandbox:smartscreen",
+  "tag": "v1.0.0",
+  "url": "https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe",
+  "ok": true,
+  "warningFound": true,
+  "durationMs": 23742,
+  "env": {
+    "computer": "2FBF2A78-D8C2-4",
+    "user": "WDAGUtilityAccount",
+    "osBuild": "10.0.26100.0",
+    "osCaption": "Microsoft Windows 11 Enterprise",
+    "uiCulture": "tr-TR"
+  },
+  "installer": {
+    "file": "Kadraj_1.0.0_x64-setup.exe",
+    "url": "https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe",
+    "sha256": "e2bfbe2b32f06a0e00743a79f6d35ce9999d9167fede195202e2d0f82b599702",
+    "bytes": 64361658,
+    "checksumsLine": "e2bfbe2b32f06a0e00743a79f6d35ce9999d9167fede195202e2d0f82b599702  Kadraj_1.0.0_x64-setup.exe"
+  },
+  "motw": {
+    "source": "explicit",
+    "text": "[ZoneTransfer]\nZoneId=3\nHostUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe\nReferrerUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe"
+  },
+  "settings": {
+    "appHost": null,
+    "explorer": null,
+    "policy": null,
+    "zoneMapPrompt": null
+  },
+  "warning": {
+    "found": true,
+    "process": "explorer",
+    "className": "ApplicationFrameWindow",
+    "title": "",
+    "texts": [],
+    "textsAfterMoreInfo": [
+      " uygulamasını kapat",
+      "Windows kişisel bilgisayarınızı korudu",
+      "Microsoft Defender SmartScreen tanınmayan bir uygulamanın başlamasını engelledi. Bu uygulamayı çalıştırmak bilgisayarınızın güvenliğini tehlikeye sokabilir.",
+      "Yine de çalıştır",
+      "Çalıştırma",
+      "Close"
+    ],
+    "windowTitles": {}
+  },
+  "detailsClick": "invoke",
+  "runClick": "runanyway: invoke=invoke",
+  "steps": [
+    {
+      "id": "download",
+      "label": "Paket surum URL'sinden indirildi",
+      "ok": true,
+      "detail": "61,4 MB, 12 sn",
+      "ms": 11866
+    },
+    {
+      "id": "hash",
+      "label": "SHA-256 ozeti checksums.txt ile ayni",
+      "ok": true,
+      "detail": "eslesti: e2bfbe2b32f06a0e00743a79f6d35ce9999d9167fede195202e2d0f82b599702",
+      "ms": 623
+    },
+    {
+      "id": "motw",
+      "label": "Indirme isareti (Zone.Identifier) mevcut",
+      "ok": true,
+      "detail": "[12:14:59] motw (explicit): [ZoneTransfer]; ZoneId=3; HostUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe; ReferrerUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe explicit / [ZoneTransfer]; ZoneId=3; HostUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe; ReferrerUrl=https://github.com/Memati8383/kadraj/releases/download/v1.0.0/Kadraj_1.0.0_x64-setup.exe",
+      "ms": 57
+    },
+    {
+      "id": "settings",
+      "label": "Guvenlik uyarisi ayarlari okundu",
+      "ok": true,
+      "detail": "AppHost= Explorer= Policy= SaveZoneInformation=",
+      "ms": 41
+    },
+    {
+      "id": "launch",
+      "label": "Kurulum etkilesimli baslatildi",
+      "ok": true,
+      "detail": "kabuk uzerinden: Kadraj_1.0.0_x64-setup.exe",
+      "ms": 60
+    },
+    {
+      "id": "warning",
+      "label": "Indirme guvenlik uyarisi gozlemlendi",
+      "ok": true,
+      "detail": "[12:15:02] uyari penceresi: explorer / ApplicationFrameWindow /  [12:15:02]   metin:  uygulamasını kapat [12:15:02]   metin: Windows kişisel bilgisayarınızı korudu [12:15:02]   metin: Microsoft Defender SmartScreen tanınmayan bir uygulamanın başlamasını engelledi. Bu uygulamayı çalıştırmak bilgisayarınızın güvenliğini tehlikeye sokabilir. [12:15:02]   metin: Ek bilgi [12:15:02]   metin: Çalıştırma [12:15:02]   metin: Close gorundu: explorer / ",
+      "ms": 3510
+    },
+    {
+      "id": "details",
+      "label": "Ek bilgi baglantisi arandi",
+      "ok": true,
+      "detail": "tiklandi: invoke",
+      "ms": 1704
+    },
+    {
+      "id": "bypass",
+      "label": "Calistir ile kurulum devam etti",
+      "ok": true,
+      "detail": "[12:15:05] calistir: runanyway: invoke=invoke [12:15:07] kurulum penceresi: Kadraj_1.0.0_x64-setup / Kadraj Kurulumu tiklandi: runanyway: invoke=invoke, kurulum penceresi: Kadraj Kurulumu",
+      "ms": 4405
+    }
+  ],
+  "screenshots": [
+    "smartscreen/01-uyari.png",
+    "smartscreen/02-ek-bilgi.png",
+    "smartscreen/03-kurulum-basladi.png"
+  ],
+  "runDir": "out/sandbox/smartscreen-2026-12-15T09-14-28-017Z",
+  "expectedVersion": "1.0.0",
+  "installerName": "Kadraj_1.0.0_x64-setup.exe"
+}
