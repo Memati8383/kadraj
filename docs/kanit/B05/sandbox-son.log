@@ -1,0 +1,14 @@
+﻿[10:55:54] sandbox test started
+[10:55:57] guest: Microsoft Windows 11 Enterprise build 10.0.26100.0 webview2=158.0.4370.61
+[10:55:57] OK   Installer SHA-256 expected value - SHA-256 matches (E2BFBE2B32F06A0E...) (224 ms)
+[10:55:57] OK   Authenticode status (policy: unsigned) - NotSigned as designed (265 ms)
+[10:56:12] OK   Silent install (NSIS /S or MSI /qn) - exit 0, installed to C:\Users\WDAGUtilityAccount\AppData\Local\Kadraj in 14453 ms (14526 ms)
+[10:56:12] OK   Installed files and version - exe 17.4 MB, version 1.0.0, registry 1.0.0 (21 ms)
+[10:56:17] OK   First launch reaches a window - pid 4188, title 'Kadraj', webview procs 12, tcp 0 (5192 ms)
+[10:56:27] OK   App stays alive for 10 s - still running (10012 ms)
+[10:56:27] OK   No application crash events - no crash events (171 ms)
+[10:56:34] OK   Silent uninstall removes the app - removed in 6693 ms (6813 ms)
+[10:56:50] OK   Reinstall on clean state - exit 0, reinstalled to C:\Users\WDAGUtilityAccount\AppData\Local\Kadraj in 14028 ms (16048 ms)
+[10:56:56] OK   Second launch reaches a window - pid 1076, title 'Kadraj' (5884 ms)
+[10:57:03] OK   Second uninstall leaves no exe - removed in 6663 ms (6775 ms)
+[10:57:03] finished: ok=True steps=11 failed=0

@@ -1,0 +1,109 @@
+{
+  "generatedAt": "2026-12-15T07:57:06.843Z",
+  "command": "npm run sandbox:test",
+  "ok": true,
+  "runs": 1,
+  "installer": {
+    "file": "Kadraj_1.0.0_x64-setup.exe",
+    "version": "1.0.0",
+    "expectedVersion": "1.0.0",
+    "sha256": "e2bfbe2b32f06a0e00743a79f6d35ce9999d9167fede195202e2d0f82b599702",
+    "bytes": 64361658
+  },
+  "durationMs": 69103,
+  "env": {
+    "computer": "2FBF2A78-D8C2-4",
+    "user": "WDAGUtilityAccount",
+    "osCaption": "Microsoft Windows 11 Enterprise",
+    "osBuild": "10.0.26100.0",
+    "ramGB": 4,
+    "freeDiskGB": 77.4,
+    "psVersion": "5.1.26100.10248",
+    "nodeFound": false,
+    "webView2": "158.0.4370.61"
+  },
+  "steps": [
+    {
+      "id": "installer-hash",
+      "label": "Installer SHA-256 expected value",
+      "ok": true,
+      "detail": "SHA-256 matches (E2BFBE2B32F06A0E...)",
+      "ms": 224
+    },
+    {
+      "id": "signature",
+      "label": "Authenticode status (policy: unsigned)",
+      "ok": true,
+      "detail": "NotSigned as designed",
+      "ms": 265
+    },
+    {
+      "id": "install-1",
+      "label": "Silent install (NSIS /S or MSI /qn)",
+      "ok": true,
+      "detail": "exit 0, installed to C:\\Users\\WDAGUtilityAccount\\AppData\\Local\\Kadraj in 14453 ms",
+      "ms": 14526
+    },
+    {
+      "id": "files-1",
+      "label": "Installed files and version",
+      "ok": true,
+      "detail": "exe 17.4 MB, version 1.0.0, registry 1.0.0",
+      "ms": 21
+    },
+    {
+      "id": "launch-1",
+      "label": "First launch reaches a window",
+      "ok": true,
+      "detail": "pid 4188, title 'Kadraj', webview procs 12, tcp 0",
+      "ms": 5192
+    },
+    {
+      "id": "stability-1",
+      "label": "App stays alive for 10 s",
+      "ok": true,
+      "detail": "still running",
+      "ms": 10012
+    },
+    {
+      "id": "crash-events-1",
+      "label": "No application crash events",
+      "ok": true,
+      "detail": "no crash events",
+      "ms": 171
+    },
+    {
+      "id": "uninstall-1",
+      "label": "Silent uninstall removes the app",
+      "ok": true,
+      "detail": "removed in 6693 ms",
+      "ms": 6813
+    },
+    {
+      "id": "install-2",
+      "label": "Reinstall on clean state",
+      "ok": true,
+      "detail": "exit 0, reinstalled to C:\\Users\\WDAGUtilityAccount\\AppData\\Local\\Kadraj in 14028 ms",
+      "ms": 16048
+    },
+    {
+      "id": "launch-2",
+      "label": "Second launch reaches a window",
+      "ok": true,
+      "detail": "pid 1076, title 'Kadraj'",
+      "ms": 5884
+    },
+    {
+      "id": "uninstall-2",
+      "label": "Second uninstall leaves no exe",
+      "ok": true,
+      "detail": "removed in 6663 ms",
+      "ms": 6775
+    }
+  ],
+  "screenshots": [
+    "sandbox/son-01-last-run.png",
+    "sandbox/son-02-reinstall-run.png"
+  ],
+  "runDir": "out/sandbox/2026-12-15T07-55-41-264Z"
+}
