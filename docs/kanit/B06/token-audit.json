@@ -1,0 +1,1097 @@
+{
+  "auditedAt": "2026-12-15T17:46:18.500Z",
+  "version": "1.0.0",
+  "summary": {
+    "checks": 8,
+    "passed": 8,
+    "failed": 0,
+    "findings": 0
+  },
+  "checks": [
+    {
+      "id": "token-source",
+      "status": "pass",
+      "detail": "84 token, 19 zorunlu çekirdek token hazır"
+    },
+    {
+      "id": "solid-colors",
+      "status": "pass",
+      "detail": "6 tema katmanında katı renk literali yok"
+    },
+    {
+      "id": "motion",
+      "status": "pass",
+      "detail": "194 geçiş 120–320 ms aralığında; yasaklı kalıp yok"
+    },
+    {
+      "id": "reduced-motion",
+      "status": "pass",
+      "detail": "4 azaltılmış hareket bloğu: studio/src/theme/02-home.css, studio/src/theme/07-modals-motion.css, studio/src/styles.css, site/styles.css"
+    },
+    {
+      "id": "icons",
+      "status": "pass",
+      "detail": "56 benzersiz lucide ikonu, 1 dekoratif satır içi SVG doğrulandı"
+    },
+    {
+      "id": "brand-assets",
+      "status": "pass",
+      "detail": "5 marka dosyası mevcut ve boş değil"
+    },
+    {
+      "id": "typography",
+      "status": "pass",
+      "detail": "Tema katmanlarında font ailesi yalnızca tokenlardan gelir"
+    },
+    {
+      "id": "palette-anchors",
+      "status": "pass",
+      "detail": "6 marka çapası uygulama ve site arasında aynı"
+    }
+  ],
+  "colors": [
+    {
+      "file": "studio/src/theme/02-home.css",
+      "variables": 227,
+      "opaqueLiterals": 0
+    },
+    {
+      "file": "studio/src/theme/03-editor.css",
+      "variables": 237,
+      "opaqueLiterals": 0
+    },
+    {
+      "file": "studio/src/theme/04-timeline.css",
+      "variables": 73,
+      "opaqueLiterals": 0
+    },
+    {
+      "file": "studio/src/theme/05-inspector.css",
+      "variables": 128,
+      "opaqueLiterals": 0
+    },
+    {
+      "file": "studio/src/theme/06-pickers.css",
+      "variables": 208,
+      "opaqueLiterals": 0
+    },
+    {
+      "file": "studio/src/theme/07-modals-motion.css",
+      "variables": 89,
+      "opaqueLiterals": 0
+    }
+  ],
+  "icons": [
+    {
+      "name": "Loader2",
+      "uses": 14
+    },
+    {
+      "name": "Trash2",
+      "uses": 12
+    },
+    {
+      "name": "Sparkles",
+      "uses": 10
+    },
+    {
+      "name": "Plus",
+      "uses": 9
+    },
+    {
+      "name": "TriangleAlert",
+      "uses": 9
+    },
+    {
+      "name": "Play",
+      "uses": 8
+    },
+    {
+      "name": "RefreshCw",
+      "uses": 6
+    },
+    {
+      "name": "Film",
+      "uses": 6
+    },
+    {
+      "name": "Music2",
+      "uses": 6
+    },
+    {
+      "name": "Check",
+      "uses": 5
+    },
+    {
+      "name": "Pause",
+      "uses": 5
+    },
+    {
+      "name": "Download",
+      "uses": 5
+    },
+    {
+      "name": "Mic",
+      "uses": 5
+    },
+    {
+      "name": "Clapperboard",
+      "uses": 5
+    },
+    {
+      "name": "X",
+      "uses": 4
+    },
+    {
+      "name": "Clock3",
+      "uses": 3
+    },
+    {
+      "name": "History",
+      "uses": 3
+    },
+    {
+      "name": "Volume2",
+      "uses": 3
+    },
+    {
+      "name": "Copy",
+      "uses": 3
+    },
+    {
+      "name": "Square",
+      "uses": 3
+    },
+    {
+      "name": "HardDriveUpload",
+      "uses": 2
+    },
+    {
+      "name": "Search",
+      "uses": 2
+    },
+    {
+      "name": "Image",
+      "uses": 2
+    },
+    {
+      "name": "Settings2",
+      "uses": 2
+    },
+    {
+      "name": "ChevronLeft",
+      "uses": 2
+    },
+    {
+      "name": "Maximize2",
+      "uses": 2
+    },
+    {
+      "name": "ChevronDown",
+      "uses": 2
+    },
+    {
+      "name": "Activity",
+      "uses": 2
+    },
+    {
+      "name": "ArrowRight",
+      "uses": 2
+    },
+    {
+      "name": "ArrowDownUp",
+      "uses": 1
+    },
+    {
+      "name": "Keyboard",
+      "uses": 1
+    },
+    {
+      "name": "Wrench",
+      "uses": 1
+    },
+    {
+      "name": "Scissors",
+      "uses": 1
+    },
+    {
+      "name": "ChevronRight",
+      "uses": 1
+    },
+    {
+      "name": "Repeat",
+      "uses": 1
+    },
+    {
+      "name": "ScanLine",
+      "uses": 1
+    },
+    {
+      "name": "VolumeX",
+      "uses": 1
+    },
+    {
+      "name": "Camera",
+      "uses": 1
+    },
+    {
+      "name": "FolderOpen",
+      "uses": 1
+    },
+    {
+      "name": "ListPlus",
+      "uses": 1
+    },
+    {
+      "name": "ShieldCheck",
+      "uses": 1
+    },
+    {
+      "name": "ListVideo",
+      "uses": 1
+    },
+    {
+      "name": "ArrowDown",
+      "uses": 1
+    },
+    {
+      "name": "ArrowUp",
+      "uses": 1
+    },
+    {
+      "name": "GripVertical",
+      "uses": 1
+    },
+    {
+      "name": "Layers",
+      "uses": 1
+    },
+    {
+      "name": "Minus",
+      "uses": 1
+    },
+    {
+      "name": "Redo2",
+      "uses": 1
+    },
+    {
+      "name": "Save",
+      "uses": 1
+    },
+    {
+      "name": "Undo2",
+      "uses": 1
+    },
+    {
+      "name": "CircleHelp",
+      "uses": 1
+    },
+    {
+      "name": "Eraser",
+      "uses": 1
+    },
+    {
+      "name": "FileText",
+      "uses": 1
+    },
+    {
+      "name": "Pencil",
+      "uses": 1
+    },
+    {
+      "name": "Upload",
+      "uses": 1
+    },
+    {
+      "name": "Wand2",
+      "uses": 1
+    }
+  ],
+  "motion": {
+    "transitionDurations": [
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 300
+      },
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 300
+      },
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 240
+      },
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 300
+      },
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 240
+      },
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 300
+      },
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 300
+      },
+      {
+        "file": "studio/src/theme/02-home.css",
+        "duration": 280
+      },
+      {
+        "file": "studio/src/theme/05-inspector.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/theme/06-pickers.css",
+        "duration": 280
+      },
+      {
+        "file": "studio/src/theme/06-pickers.css",
+        "duration": 220
+      },
+      {
+        "file": "studio/src/theme/07-modals-motion.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 150
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 130
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 120
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 140
+      },
+      {
+        "file": "studio/src/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 600
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 280
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 280
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 280
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 280
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 300
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 420
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 240
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 320
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 420
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 300
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 240
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 300
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 520
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 1200
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 260
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 300
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 300
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 300
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 260
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 260
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 260
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 200
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 180
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 220
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      },
+      {
+        "file": "site/styles.css",
+        "duration": 160
+      }
+    ],
+    "reducedMotion": [
+      "studio/src/theme/02-home.css",
+      "studio/src/theme/07-modals-motion.css",
+      "studio/src/styles.css",
+      "site/styles.css"
+    ]
+  },
+  "findings": []
+}
