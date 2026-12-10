@@ -1,0 +1,180 @@
+{
+  "auditedAt": "2026-12-14T19:50:10.875Z",
+  "browser": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "widths": [
+    320,
+    360,
+    390,
+    414,
+    768,
+    1024,
+    1280,
+    1440
+  ],
+  "targets": {
+    "site": [
+      {
+        "width": 320,
+        "viewport": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-320.png"
+      },
+      {
+        "width": 360,
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-360.png"
+      },
+      {
+        "width": 390,
+        "viewport": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-390.png"
+      },
+      {
+        "width": 414,
+        "viewport": 414,
+        "clientWidth": 414,
+        "scrollWidth": 414,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-414.png"
+      },
+      {
+        "width": 768,
+        "viewport": 768,
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-768.png"
+      },
+      {
+        "width": 1024,
+        "viewport": 1024,
+        "clientWidth": 1024,
+        "scrollWidth": 1024,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-1024.png"
+      },
+      {
+        "width": 1280,
+        "viewport": 1280,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-1280.png"
+      },
+      {
+        "width": 1440,
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/site-1440.png"
+      }
+    ],
+    "studio": [
+      {
+        "width": 320,
+        "viewport": 320,
+        "clientWidth": 320,
+        "scrollWidth": 320,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-320.png"
+      },
+      {
+        "width": 360,
+        "viewport": 360,
+        "clientWidth": 360,
+        "scrollWidth": 360,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-360.png"
+      },
+      {
+        "width": 390,
+        "viewport": 390,
+        "clientWidth": 390,
+        "scrollWidth": 390,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-390.png"
+      },
+      {
+        "width": 414,
+        "viewport": 414,
+        "clientWidth": 414,
+        "scrollWidth": 414,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-414.png"
+      },
+      {
+        "width": 768,
+        "viewport": 768,
+        "clientWidth": 768,
+        "scrollWidth": 768,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-768.png"
+      },
+      {
+        "width": 1024,
+        "viewport": 1024,
+        "clientWidth": 1024,
+        "scrollWidth": 1024,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-1024.png"
+      },
+      {
+        "width": 1280,
+        "viewport": 1280,
+        "clientWidth": 1280,
+        "scrollWidth": 1280,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-1280.png"
+      },
+      {
+        "width": 1440,
+        "viewport": 1440,
+        "clientWidth": 1440,
+        "scrollWidth": 1440,
+        "horizontalScroll": false,
+        "overflowing": [],
+        "smallTargets": [],
+        "screenshot": "docs/kanit/B04/studio-1440.png"
+      }
+    ]
+  }
+}
