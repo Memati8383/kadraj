@@ -1,0 +1,298 @@
+{
+  "generatedBy": "tools/coverage.mjs",
+  "node": "v24.19.0",
+  "tests": 27,
+  "overall": {
+    "lines": 88.21,
+    "branches": 82.54,
+    "functions": 89.82
+  },
+  "thresholds": {
+    "overall": {
+      "lines": 85,
+      "branches": 75,
+      "functions": 85
+    },
+    "tolerance": 0.5,
+    "files": {
+      "src/videos/studio/stories.ts": {
+        "lines": 95,
+        "branches": 80,
+        "functions": 85
+      },
+      "src/videos/studio/types.ts": {
+        "lines": 90,
+        "branches": 65,
+        "functions": 85
+      },
+      "studio/src/lib/brand.ts": {
+        "lines": 90,
+        "branches": 75,
+        "functions": 95
+      },
+      "studio/src/lib/closingPolicy.ts": {
+        "lines": 95,
+        "branches": 95,
+        "functions": 95
+      },
+      "studio/src/lib/errors.ts": {
+        "lines": 95,
+        "branches": 70,
+        "functions": 95
+      },
+      "studio/src/lib/modalBackground.ts": {
+        "lines": 95,
+        "branches": 95,
+        "functions": 95
+      },
+      "studio/src/lib/preflight.ts": {
+        "lines": 95,
+        "branches": 90,
+        "functions": 90
+      },
+      "studio/src/lib/renderQueueState.ts": {
+        "lines": 85,
+        "branches": 65,
+        "functions": 90
+      },
+      "studio/src/lib/shortcuts.ts": {
+        "lines": 95,
+        "branches": 95,
+        "functions": 60
+      },
+      "studio/src/lib/subtitles.ts": {
+        "lines": 95,
+        "branches": 80,
+        "functions": 95
+      },
+      "studio/src/lib/whisper.ts": {
+        "lines": 90,
+        "branches": 75,
+        "functions": 95
+      },
+      "tools/check-ipc.mjs": {
+        "lines": 85,
+        "branches": 90,
+        "functions": 85
+      },
+      "tools/check-code-health.mjs": {
+        "lines": 88,
+        "branches": 90,
+        "functions": 90
+      },
+      "tools/check-security.mjs": {
+        "lines": 90,
+        "branches": 85,
+        "functions": 95
+      },
+      "tools/check-diagnostics.mjs": {
+        "lines": 95,
+        "branches": 90,
+        "functions": 95
+      },
+      "tools/check-privacy.mjs": {
+        "lines": 95,
+        "branches": 85,
+        "functions": 95
+      },
+      "tools/check-version.mjs": {
+        "lines": 85,
+        "branches": 90,
+        "functions": 85
+      },
+      "tools/check-workflows.mjs": {
+        "lines": 85,
+        "branches": 88,
+        "functions": 88
+      },
+      "tools/coverage.mjs": {
+        "lines": 60,
+        "branches": 80,
+        "functions": 70
+      },
+      "tools/error-copy-audit.mjs": {
+        "lines": 75,
+        "branches": 80,
+        "functions": 75
+      },
+      "tools/loudness.mjs": {
+        "lines": 60,
+        "branches": 55,
+        "functions": 70
+      },
+      "tools/thumb-cache.mjs": {
+        "lines": 90,
+        "branches": 50,
+        "functions": 95
+      },
+      "tools/whisper-models.mjs": {
+        "lines": 78,
+        "branches": 70,
+        "functions": 55
+      },
+      "tools/wer.mjs": {
+        "lines": 95,
+        "branches": 85,
+        "functions": 95
+      },
+      "tools/whisper-runtime.mjs": {
+        "lines": 95,
+        "branches": 90,
+        "functions": 95
+      }
+    }
+  },
+  "violations": [],
+  "files": [
+    {
+      "path": "src/videos/studio/stories.ts",
+      "lines": 99.59,
+      "branches": 83.33,
+      "functions": 87.5
+    },
+    {
+      "path": "src/videos/studio/types.ts",
+      "lines": 93.82,
+      "branches": 70.42,
+      "functions": 90.24
+    },
+    {
+      "path": "studio/src/lib/brand.ts",
+      "lines": 96.81,
+      "branches": 84.95,
+      "functions": 100
+    },
+    {
+      "path": "studio/src/lib/closingPolicy.ts",
+      "lines": 100,
+      "branches": 100,
+      "functions": 100
+    },
+    {
+      "path": "studio/src/lib/errors.ts",
+      "lines": 97.58,
+      "branches": 75,
+      "functions": 100
+    },
+    {
+      "path": "studio/src/lib/modalBackground.ts",
+      "lines": 100,
+      "branches": 100,
+      "functions": 100
+    },
+    {
+      "path": "studio/src/lib/preflight.ts",
+      "lines": 99.72,
+      "branches": 95.18,
+      "functions": 95.65
+    },
+    {
+      "path": "studio/src/lib/renderQueueState.ts",
+      "lines": 85.42,
+      "branches": 69.33,
+      "functions": 95.45
+    },
+    {
+      "path": "studio/src/lib/shortcuts.ts",
+      "lines": 100,
+      "branches": 100,
+      "functions": 66.67
+    },
+    {
+      "path": "studio/src/lib/subtitles.ts",
+      "lines": 96.7,
+      "branches": 83.08,
+      "functions": 100
+    },
+    {
+      "path": "studio/src/lib/whisper.ts",
+      "lines": 94.94,
+      "branches": 80.43,
+      "functions": 100
+    },
+    {
+      "path": "tools/check-code-health.mjs",
+      "lines": 91.86,
+      "branches": 93.48,
+      "functions": 94.74
+    },
+    {
+      "path": "tools/check-diagnostics.mjs",
+      "lines": 98.8,
+      "branches": 96.51,
+      "functions": 100
+    },
+    {
+      "path": "tools/check-ipc.mjs",
+      "lines": 86.41,
+      "branches": 96,
+      "functions": 86.36
+    },
+    {
+      "path": "tools/check-privacy.mjs",
+      "lines": 97.44,
+      "branches": 87.23,
+      "functions": 100
+    },
+    {
+      "path": "tools/check-security.mjs",
+      "lines": 96.37,
+      "branches": 88.89,
+      "functions": 100
+    },
+    {
+      "path": "tools/check-version.mjs",
+      "lines": 86.43,
+      "branches": 94.74,
+      "functions": 85.71
+    },
+    {
+      "path": "tools/check-workflows.mjs",
+      "lines": 88.78,
+      "branches": 90.74,
+      "functions": 90
+    },
+    {
+      "path": "tools/coverage.mjs",
+      "lines": 71.91,
+      "branches": 83.91,
+      "functions": 86.36
+    },
+    {
+      "path": "tools/error-copy-audit.mjs",
+      "lines": 75.18,
+      "branches": 85,
+      "functions": 77.78
+    },
+    {
+      "path": "tools/loudness.mjs",
+      "lines": 60.68,
+      "branches": 59.81,
+      "functions": 81.08
+    },
+    {
+      "path": "tools/thumb-cache.mjs",
+      "lines": 92.73,
+      "branches": 52.17,
+      "functions": 100
+    },
+    {
+      "path": "tools/wer.mjs",
+      "lines": 100,
+      "branches": 92,
+      "functions": 100
+    },
+    {
+      "path": "tools/whisper-models.mjs",
+      "lines": 78.96,
+      "branches": 73.13,
+      "functions": 55.17
+    },
+    {
+      "path": "tools/whisper-runtime.mjs",
+      "lines": 100,
+      "branches": 96.77,
+      "functions": 100
+    }
+  ]
+}
