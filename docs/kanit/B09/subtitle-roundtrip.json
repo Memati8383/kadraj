@@ -1,0 +1,32 @@
+{
+  "source": "docs/kanit/B09/model-tiny-transcript.json",
+  "tokens": 17,
+  "lines": [
+    {
+      "text": "The quick brown fox jumps over the lazy",
+      "startMs": 120,
+      "endMs": 2290,
+      "confidence": 0.8260945622119815
+    },
+    {
+      "text": "dog.",
+      "startMs": 2290,
+      "endMs": 3080,
+      "confidence": 0.8869336835443038
+    },
+    {
+      "text": "Cadritch records video locally.",
+      "startMs": 3080,
+      "endMs": 5680,
+      "confidence": 0.6466255384615385
+    }
+  ],
+  "roundTrip": {
+    "srtCues": 3,
+    "vttCues": 3,
+    "srtIdentical": true,
+    "vttIdentical": true
+  },
+  "srt": "1\n00:00:00,120 --> 00:00:02,290\nThe quick brown fox jumps over the lazy\n\n2\n00:00:02,290 --> 00:00:03,080\ndog.\n\n3\n00:00:03,080 --> 00:00:05,680\nCadritch records video locally.\n",
+  "vtt": "WEBVTT\n\n00:00:00.120 --> 00:00:02.290\nThe quick brown fox jumps over the lazy\n\n00:00:02.290 --> 00:00:03.080\ndog.\n\n00:00:03.080 --> 00:00:05.680\nCadritch records video locally.\n"
+}
