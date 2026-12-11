@@ -1,0 +1,16 @@
+{
+  "ok": true,
+  "size": 77691713,
+  "expected": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "actual": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+  "model": "tiny",
+  "path": "C:\\Users\\USER\\Desktop\\my-video\\.cache\\whisper\\models\\ggml-tiny.bin",
+  "entry": {
+    "label": "Tiny",
+    "bytes": 77691713,
+    "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+    "languages": "çok dilli (99 dil, düşük doğruluk)",
+    "ramMb": 400,
+    "quality": "hızlı önizleme"
+  }
+}

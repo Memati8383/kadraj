@@ -1,0 +1,93 @@
+{
+  "capturedAt": "2026-12-15",
+  "fixture": {
+    "file": "docs/kanit/B09/matrix/en-kadraj-long.wav",
+    "audioSeconds": 42.17,
+    "source": "Windows SAPI (Microsoft Zira Desktop), sentetik konuşma",
+    "language": "en",
+    "referenceFile": "docs/kanit/B09/matrix/en-kadraj-long.txt",
+    "reference": "Kadraj turns a folder of clips into a finished video with captions and music. The editor arranges scenes, trims silences, and balances loudness without crushing quiet dialogue. Rendered files keep their original frame rate, and the render queue resumes after a failure instead of discarding finished work. Nothing is uploaded: transcription runs locally, and the exported audio targets minus sixteen loudness units with true peak headroom. A project can be reopened weeks later, because every setting lives in a readable text file next to the clips. If the folder holds no audio, normalization is skipped rather than adding artificial silence."
+  },
+  "runtime": {
+    "whisperCppVersion": "1.7.6",
+    "note": "whisper.cpp 1.5.5 large-v3-turbo modelini çözemiyordu (unknown DTW preset); sürüm 1.7.6'ya yükseltildi."
+  },
+  "note": "Sentetik İngilizce fixture; WER modellerin birbirine göre sırasını gösterir, gerçek kayıt/IoT başarımını değil. Türkçe WER ölçülmedi (kurulu Türkçe ses yok).",
+  "rows": [
+    {
+      "model": "tiny",
+      "label": "Tiny",
+      "bytes": 77691713,
+      "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+      "ok": true,
+      "installSeconds": 0.22,
+      "transcribeSeconds": 2.5,
+      "realtimeFactor": 0.05928385107896609,
+      "captions": 128,
+      "wer": 0.01,
+      "referenceWords": 100,
+      "hypothesisWords": 100,
+      "hypothesis": "\"Cadric\" turns a folder of clips into a finished video with captions and music. The editor arranges scenes, trims silences, and balances loudness without crushing quiet dialogue. Rendered files keep their original frame rate, and the render queue resumes after a failure instead of discarding finished work. Nothing is uploaded, transcription runs locally, and the exported audio targets minus 16 loudness units with true peak headroom. A project can be reopened weeks later, because every setting lives in a readable text file next to the clips. If the folder holds no audio, normalization is skipped rather than adding artificial silence."
+    },
+    {
+      "model": "base",
+      "label": "Base",
+      "bytes": 147951465,
+      "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+      "ok": true,
+      "installSeconds": 0.36,
+      "transcribeSeconds": 4.09,
+      "realtimeFactor": 0.09698838036518852,
+      "captions": 126,
+      "wer": 0.02,
+      "referenceWords": 100,
+      "hypothesisWords": 100,
+      "hypothesis": "\"Cadridge\" turns a folder of clips into a finished video with captions and music. The editor arranges scenes, trim silences, and balances loudness without crushing quiet dialogue. Rendered files keep their original frame rate, and the render queue resumes after a failure instead of discarding finished work. Nothing is uploaded, transcription runs locally, and the exported audio targets minus 16 loudness units with true peak headroom. A project can be reopened weeks later, because every setting lives in a readable text file next to the clips. If the folder holds no audio, normalization is skipped rather than adding artificial silence."
+    },
+    {
+      "model": "small",
+      "label": "Small",
+      "bytes": 487601967,
+      "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+      "ok": true,
+      "installSeconds": 1,
+      "transcribeSeconds": 9.91,
+      "realtimeFactor": 0.23500118567702158,
+      "captions": 128,
+      "wer": 0.01,
+      "referenceWords": 100,
+      "hypothesisWords": 100,
+      "hypothesis": "\"Cadridge\" turns a folder of clips into a finished video with captions and music. The editor arranges scenes, trims silences, and balances loudness without crushing quiet dialogue. Rendered files keep their original frame rate, and the render queue resumes after a failure instead of discarding finished work. Nothing is uploaded, transcription runs locally, and the exported audio targets -16 loudness units with true peak headroom. A project can be reopened weeks later, because every setting lives in a readable text file next to the clips. If the folder holds no audio, normalization is skipped rather than adding artificial silence."
+    },
+    {
+      "model": "medium",
+      "label": "Medium",
+      "bytes": 1533763059,
+      "sha256": "6c14d5adee5f86394037b4e4e8b59f1673b6cee10e3cf0b11bbdbee79c156208",
+      "ok": true,
+      "installSeconds": 2.98,
+      "transcribeSeconds": 30.4,
+      "realtimeFactor": 0.7208916291202276,
+      "captions": 125,
+      "wer": 0.01,
+      "referenceWords": 100,
+      "hypothesisWords": 100,
+      "hypothesis": "Cadridge turns a folder of clips into a finished video with captions and music. The editor arranges scenes, trims silences, and balances loudness without crushing quiet dialogue. Rendered files keep their original frame rate, and the render queue resumes after a failure instead of discarding finished work. Nothing is uploaded, transcription runs locally, and the exported audio targets -16 loudness units with true peak headroom. A project can be reopened weeks later, because every setting lives in a readable text file next to the clips. If the folder holds no audio, normalization is skipped rather than adding artificial silence."
+    },
+    {
+      "model": "large-v3-turbo",
+      "label": "Large v3 Turbo",
+      "bytes": 1624555275,
+      "sha256": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69",
+      "ok": true,
+      "installSeconds": 2.9,
+      "transcribeSeconds": 37.16,
+      "realtimeFactor": 0.8811951624377519,
+      "captions": 125,
+      "wer": 0.01,
+      "referenceWords": 100,
+      "hypothesisWords": 100,
+      "hypothesis": "Cadridge turns a folder of clips into a finished video with captions and music. The editor arranges scenes, trims silences, and balances loudness without crushing quiet dialogue. Rendered files keep their original frame rate, and the render queue resumes after a failure instead of discarding finished work. Nothing is uploaded, transcription runs locally, and the exported audio targets minus 16 loudness units with true peak headroom. A project can be reopened weeks later, because every setting lives in a readable text file next to the clips. If the folder holds no audio, normalization is skipped rather than adding artificial silence."
+    }
+  ]
+}

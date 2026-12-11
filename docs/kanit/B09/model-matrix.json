@@ -1,0 +1,93 @@
+{
+  "capturedAt": "2026-12-15",
+  "fixture": {
+    "file": "docs/kanit/B09/matrix/en-kadraj.wav",
+    "audioSeconds": 5.12,
+    "source": "Windows SAPI (Microsoft Zira Desktop), sentetik konuşma",
+    "language": "en",
+    "referenceFile": null,
+    "reference": "Kadraj turns a folder of clips into a finished video with captions and music."
+  },
+  "runtime": {
+    "whisperCppVersion": "1.7.6",
+    "note": "whisper.cpp 1.5.5 large-v3-turbo modelini çözemiyordu (unknown DTW preset); sürüm 1.7.6'ya yükseltildi."
+  },
+  "note": "Sentetik İngilizce fixture; WER modellerin birbirine göre sırasını gösterir, gerçek kayıt/IoT başarımını değil. Türkçe WER ölçülmedi (kurulu Türkçe ses yok).",
+  "rows": [
+    {
+      "model": "tiny",
+      "label": "Tiny",
+      "bytes": 77691713,
+      "sha256": "be07e048e1e599ad46341c8d2a135645097a538221678b7acdd1b1919c6e1b21",
+      "ok": true,
+      "installSeconds": 0.21,
+      "transcribeSeconds": 0.79,
+      "realtimeFactor": 0.154296875,
+      "captions": 17,
+      "wer": 0.0714,
+      "referenceWords": 14,
+      "hypothesisWords": 14,
+      "hypothesis": "Cadreach turns a folder of clips into a finished video with captions and music."
+    },
+    {
+      "model": "base",
+      "label": "Base",
+      "bytes": 147951465,
+      "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe",
+      "ok": true,
+      "installSeconds": 0.35,
+      "transcribeSeconds": 1.33,
+      "realtimeFactor": 0.259765625,
+      "captions": 16,
+      "wer": 0.0714,
+      "referenceWords": 14,
+      "hypothesisWords": 14,
+      "hypothesis": "Kadrich turns a folder of clips into a finished video with captions and music."
+    },
+    {
+      "model": "small",
+      "label": "Small",
+      "bytes": 487601967,
+      "sha256": "1be3a9b2063867b937e64e2ec7483364a79917e157fa98c5d94b5c1fffea987b",
+      "ok": true,
+      "installSeconds": 0.98,
+      "transcribeSeconds": 3.89,
+      "realtimeFactor": 0.759765625,
+      "captions": 16,
+      "wer": 0.0714,
+      "referenceWords": 14,
+      "hypothesisWords": 14,
+      "hypothesis": "Cadridge turns a folder of clips into a finished video with captions and music."
+    },
+    {
+      "model": "medium",
+      "label": "Medium",
+      "bytes": 1533763059,
+      "sha256": "6c14d5adee5f86394037b4e4e8b59f1673b6cee10e3cf0b11bbdbee79c156208",
+      "ok": true,
+      "installSeconds": 3.4,
+      "transcribeSeconds": 11.83,
+      "realtimeFactor": 2.310546875,
+      "captions": 16,
+      "wer": 0.0714,
+      "referenceWords": 14,
+      "hypothesisWords": 14,
+      "hypothesis": "Cadridge turns a folder of clips into a finished video with captions and music."
+    },
+    {
+      "model": "large-v3-turbo",
+      "label": "Large v3 Turbo",
+      "bytes": 1624555275,
+      "sha256": "1fc70f774d38eb169993ac391eea357ef47c88757ef72ee5943879b7e8e2bc69",
+      "ok": true,
+      "installSeconds": 3.44,
+      "transcribeSeconds": 15.78,
+      "realtimeFactor": 3.08203125,
+      "captions": 16,
+      "wer": 0.0714,
+      "referenceWords": 14,
+      "hypothesisWords": 14,
+      "hypothesis": "Cadridge turns a folder of clips into a finished video with captions and music."
+    }
+  ]
+}

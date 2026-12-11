@@ -1,0 +1,123 @@
+{
+  "captions": [
+    {
+      "text": "The",
+      "startMs": 120,
+      "endMs": 250,
+      "timestampMs": 100,
+      "confidence": 0.691464
+    },
+    {
+      "text": " quick",
+      "startMs": 250,
+      "endMs": 570,
+      "timestampMs": 480,
+      "confidence": 0.538329
+    },
+    {
+      "text": " brown",
+      "startMs": 570,
+      "endMs": 930,
+      "timestampMs": 840,
+      "confidence": 0.717789
+    },
+    {
+      "text": " fox",
+      "startMs": 930,
+      "endMs": 1140,
+      "timestampMs": 1180,
+      "confidence": 0.827501
+    },
+    {
+      "text": " jumps",
+      "startMs": 1140,
+      "endMs": 1510,
+      "timestampMs": 1460,
+      "confidence": 0.969867
+    },
+    {
+      "text": " over",
+      "startMs": 1510,
+      "endMs": 1790,
+      "timestampMs": 1780,
+      "confidence": 0.998403
+    },
+    {
+      "text": " the",
+      "startMs": 1790,
+      "endMs": 2000,
+      "timestampMs": 1940,
+      "confidence": 0.995714
+    },
+    {
+      "text": " lazy",
+      "startMs": 2000,
+      "endMs": 2290,
+      "timestampMs": 2180,
+      "confidence": 0.864782
+    },
+    {
+      "text": " dog",
+      "startMs": 2290,
+      "endMs": 2500,
+      "timestampMs": 2620,
+      "confidence": 0.984881
+    },
+    {
+      "text": ".",
+      "startMs": 2500,
+      "endMs": 3080,
+      "timestampMs": 3580,
+      "confidence": 0.85147
+    },
+    {
+      "text": " Cad",
+      "startMs": 3080,
+      "endMs": 3380,
+      "timestampMs": 3800,
+      "confidence": 0.319205
+    },
+    {
+      "text": "r",
+      "startMs": 3380,
+      "endMs": 3450,
+      "timestampMs": 3840,
+      "confidence": 0.280739
+    },
+    {
+      "text": "itch",
+      "startMs": 3450,
+      "endMs": 3700,
+      "timestampMs": 3920,
+      "confidence": 0.21183
+    },
+    {
+      "text": " records",
+      "startMs": 3700,
+      "endMs": 4230,
+      "timestampMs": 4300,
+      "confidence": 0.458822
+    },
+    {
+      "text": " video",
+      "startMs": 4230,
+      "endMs": 4620,
+      "timestampMs": 4740,
+      "confidence": 0.992407
+    },
+    {
+      "text": " locally",
+      "startMs": 4620,
+      "endMs": 5190,
+      "timestampMs": 5220,
+      "confidence": 0.994239
+    },
+    {
+      "text": ".",
+      "startMs": 5190,
+      "endMs": 5680,
+      "timestampMs": 5620,
+      "confidence": 0.644745
+    }
+  ]
+}
