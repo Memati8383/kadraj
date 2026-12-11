@@ -1,0 +1,39 @@
+{
+  "ok": true,
+  "files": 145,
+  "totalLines": 40199,
+  "largest": [
+    {
+      "id": "src-tauri/src/lib.rs",
+      "lines": 3553,
+      "budget": 3560
+    },
+    {
+      "id": "src/videos/argus/scenes.tsx",
+      "lines": 2529,
+      "budget": 2530
+    },
+    {
+      "id": "src/videos/nirengi/scenes.tsx",
+      "lines": 1660,
+      "budget": 2600
+    },
+    {
+      "id": "src/videos/erlik/scenes2.tsx",
+      "lines": 1295,
+      "budget": 2600
+    },
+    {
+      "id": "src/videos/niko/scenes.tsx",
+      "lines": 1135,
+      "budget": 2600
+    }
+  ],
+  "suppressions": {
+    "eslint-disable": 12,
+    "ts-expect-error": 0,
+    "ts-ignore": 0,
+    "rust-allow": 0
+  },
+  "problems": []
+}
