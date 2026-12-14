@@ -1,0 +1,5 @@
+﻿clone=C:\Users\USER\AppData\Local\Temp\kadraj-clean-clone
+branch=main
+npm ci: 0
+app:web:build: 0
+site:build: 0

@@ -1,0 +1,105 @@
+{
+  "generatedAt": "2026-12-15T17:46:19.080Z",
+  "manifestTag": "media-v1.1.0",
+  "counts": {
+    "publicFiles": 161,
+    "trackedPublicFiles": 61,
+    "privateReferences": 13,
+    "privateMissing": 0,
+    "manifestFiles": 43,
+    "extraFonts": 18,
+    "literalReferences": 13,
+    "dynamicReferences": 7
+  },
+  "totalMediaBytes": 8800533,
+  "missing": [],
+  "mismatched": [],
+  "unreferenced": [],
+  "brokenRefs": [],
+  "privateRefs": [
+    {
+      "source": "src\\videos\\argus\\index.tsx",
+      "path": "projects/argus/audio/music.wav"
+    },
+    {
+      "source": "src\\videos\\erlik\\index.tsx",
+      "path": "projects/erlik/audio/music.wav"
+    },
+    {
+      "source": "src\\videos\\erlik\\index.tsx",
+      "path": "projects/erlik/audio/riser.wav"
+    },
+    {
+      "source": "src\\videos\\erlik\\index.tsx",
+      "path": "projects/erlik/audio/whoosh.wav"
+    },
+    {
+      "source": "src\\videos\\erlik\\index.tsx",
+      "path": "projects/erlik/audio/click.wav"
+    },
+    {
+      "source": "src\\videos\\erlik\\index.tsx",
+      "path": "projects/erlik/audio/click.wav"
+    },
+    {
+      "source": "src\\videos\\erlik\\intro.tsx",
+      "path": "projects/erlik/shots/dashboard.jpg"
+    },
+    {
+      "source": "src\\videos\\erlik\\ui.tsx",
+      "path": "projects/erlik/brand/mark.png"
+    },
+    {
+      "source": "src\\videos\\niko\\index.tsx",
+      "path": "projects/niko/audio/music.wav"
+    },
+    {
+      "source": "src\\videos\\nirengi\\index.tsx",
+      "path": "projects/nirengi/audio/music.wav"
+    },
+    {
+      "source": "src\\videos\\nirengi\\scenes.tsx",
+      "path": "projects/nirengi/shots/kadikoy-light.png"
+    },
+    {
+      "source": "src\\videos\\nirengi\\ui.tsx",
+      "path": "projects/nirengi/textures/grain.png"
+    },
+    {
+      "source": "src\\videos\\nirengi\\ui.tsx",
+      "path": "projects/nirengi/brand/app-icon-256.png"
+    }
+  ],
+  "privateMissing": [],
+  "dynamicRefs": [
+    {
+      "source": "src\\videos\\argus\\index.tsx",
+      "pattern": "projects/argus/voice/vo-${line.id}.wav"
+    },
+    {
+      "source": "src\\videos\\argus\\theme.ts",
+      "pattern": "fonts/${face.file}"
+    },
+    {
+      "source": "src\\videos\\erlik\\index.tsx",
+      "pattern": "projects/erlik/voice/vo-${file}.wav"
+    },
+    {
+      "source": "src\\videos\\erlik\\ui.tsx",
+      "pattern": "projects/erlik/shots/${src}"
+    },
+    {
+      "source": "src\\videos\\nirengi\\index.tsx",
+      "pattern": "projects/nirengi/voice/vo-${line.id}.wav"
+    },
+    {
+      "source": "src\\videos\\nirengi\\theme.ts",
+      "pattern": "fonts/${face.file}"
+    },
+    {
+      "source": "src\\videos\\studio\\fonts.ts",
+      "pattern": "fonts/${face.file}"
+    }
+  ],
+  "ok": true
+}
