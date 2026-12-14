@@ -1,0 +1,10 @@
+{
+  "ok": true,
+  "files": 99,
+  "records": 3,
+  "scopes": [
+    "app",
+    "project"
+  ],
+  "problems": []
+}
