@@ -1,0 +1,199 @@
+{
+  "version": 2,
+  "id": "kadraj-tanitim",
+  "name": "Kadraj — Fikrin, kareye düşsün.",
+  "template": "tech",
+  "font": "modern",
+  "background": "dark",
+  "accent": "#F4A63F",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "scenes": [
+    {
+      "id": "s01-intro",
+      "layout": "intro",
+      "kicker": "KADRAJ · YEREL VİDEO ATÖLYESİ",
+      "title": "Fikrin,\nkareye düşsün.",
+      "subtitle": "Şablonla başla, sahneyi düzenle, sesini ekle. Render senin makinende.",
+      "bullets": [],
+      "images": [],
+      "durationInFrames": 150
+    },
+    {
+      "id": "s02-studyo",
+      "layout": "feature",
+      "kicker": "01 · STÜDYO",
+      "title": "Tüm atölye,\ntek ekranda.",
+      "subtitle": "Sahne listesi, canlı önizleme ve zaman çizelgesi yan yana. Her değişiklik anında ekrana yansır.",
+      "bullets": [
+        "Sahne sahne kurgu",
+        "Canlı önizleme",
+        "Zaman çizelgesinde ses ve efekt"
+      ],
+      "images": [
+        "projects/kadraj-tanitim/shots/editor.jpg"
+      ],
+      "durationInFrames": 240
+    },
+    {
+      "id": "s03-sablonlar",
+      "layout": "gallery",
+      "kicker": "02 · ŞABLONLAR",
+      "title": "Tek cümle,\nhazır kurgu.",
+      "subtitle": "Yedi hikâye şablonu: ürün, sosyal, eğitim, etkinlik, referans, kampanya ve kurumsal.",
+      "bullets": [],
+      "images": [
+        "templates/product.jpg",
+        "templates/howto.jpg",
+        "templates/testimonial.jpg",
+        "templates/company.jpg"
+      ],
+      "durationInFrames": 225
+    },
+    {
+      "id": "s04-ses",
+      "layout": "list",
+      "kicker": "03 · SESLENDİRME",
+      "title": "Türkçe ses,\nyerelde.",
+      "subtitle": "Üç yerel motor, klip bazında yeniden üretim ve gerçek transkriptten altyazı.",
+      "bullets": [
+        "Antalia-2 Mini, EMA Lightning, Piper DFKI: üç yerel seslendirme motoru",
+        "Metni yaz, sesi üret; beğenmezsen yeniden üret",
+        "Hedef ses seviyesi: -16 LUFS, -1.5 dBTP",
+        "Altyazıyı SRT veya VTT olarak içe ve dışa aktar",
+        "İsteğe bağlı Whisper ile otomatik altyazı"
+      ],
+      "images": [],
+      "durationInFrames": 255
+    },
+    {
+      "id": "s05-tek-akis",
+      "layout": "compare",
+      "kicker": "04 · TEK AKIŞ",
+      "title": "Ayrı araçlara son.",
+      "subtitle": "Proje, medya ve ayarlar senin makinende kalır.",
+      "bullets": [
+        "Ayrı ayrı araçlar|Sahneler bir uygulamada, seslendirme başka yerde, render başka yerde. Dosyalar dağılır, ses seviyesi tutmaz.",
+        "Kadraj ile|Sahneler, metin, müzik ve seslendirme aynı projede. Önizle, düzelt ve tek yerden render al."
+      ],
+      "images": [],
+      "durationInFrames": 210
+    },
+    {
+      "id": "s06-render",
+      "layout": "stats",
+      "kicker": "05 · RENDER HATTI",
+      "title": "Stüdyonun\narka planı.",
+      "subtitle": "Ses seviyesi iki geçişli normalizasyonla hedefe oturur; altyazı ve kapak karesi tek adımda çıkar.",
+      "bullets": [
+        "7|Hazır şablon",
+        "3|Yerel ses motoru",
+        "-16|LUFS hedef"
+      ],
+      "images": [],
+      "durationInFrames": 180
+    },
+    {
+      "id": "s07-outro",
+      "layout": "outro",
+      "kicker": "YEREL VİDEO ATÖLYESİ",
+      "title": "Şimdi sıra sende.",
+      "subtitle": "Kadraj · memati8383.github.io/kadraj",
+      "bullets": [],
+      "images": [],
+      "durationInFrames": 165
+    }
+  ],
+  "music": {
+    "src": "projects/kadraj-tanitim/audio/muzik.mp3",
+    "volume": 0.17,
+    "fadeInSeconds": 0.5,
+    "fadeOutSeconds": 1.4,
+    "ducking": true,
+    "duckAmount": 0.35
+  },
+  "voiceovers": [
+    {
+      "id": "vo-01",
+      "label": "Açılış",
+      "src": "projects/kadraj-tanitim/voice/vo-01.wav",
+      "startFrame": 24,
+      "volume": 1,
+      "durationFrames": 76,
+      "playFrames": 76,
+      "text": "Kadraj. Fikrin, kareye düşsün."
+    },
+    {
+      "id": "vo-02",
+      "label": "Stüdyo",
+      "src": "projects/kadraj-tanitim/voice/vo-02.wav",
+      "startFrame": 166,
+      "volume": 1,
+      "durationFrames": 168,
+      "playFrames": 168,
+      "text": "Tek ekranda sahneler, metin, müzik ve seslendirme. Her değişiklik anında önizlemede."
+    },
+    {
+      "id": "vo-03",
+      "label": "Şablonlar",
+      "src": "projects/kadraj-tanitim/voice/vo-03.wav",
+      "startFrame": 396,
+      "volume": 1,
+      "durationFrames": 165,
+      "playFrames": 165,
+      "text": "Yedi hazır hikâye şablonu seni bekliyor. Ürün, eğitim, duyuru; hepsi güçlü bir kurguyla gelir."
+    },
+    {
+      "id": "vo-04",
+      "label": "Seslendirme",
+      "src": "projects/kadraj-tanitim/voice/vo-04.wav",
+      "startFrame": 611,
+      "volume": 1,
+      "durationFrames": 184,
+      "playFrames": 184,
+      "text": "Türkçe seslendirme tamamen yerelde. Üç motor arasından seç, dinle, beğenmezsen yeniden üret."
+    },
+    {
+      "id": "vo-05",
+      "label": "Tek akış",
+      "src": "projects/kadraj-tanitim/voice/vo-05.wav",
+      "startFrame": 854,
+      "volume": 1,
+      "durationFrames": 137,
+      "playFrames": 137,
+      "text": "Ayrı araçlara son. Sahneler, ses ve müzik aynı projede buluşuyor."
+    },
+    {
+      "id": "vo-06",
+      "label": "Render",
+      "src": "projects/kadraj-tanitim/voice/vo-06.wav",
+      "startFrame": 1054,
+      "volume": 1,
+      "durationFrames": 117,
+      "playFrames": 117,
+      "text": "Ses seviyesi hedefe oturur; altyazı ve kapak karesi tek adımda çıkar."
+    },
+    {
+      "id": "vo-07",
+      "label": "Kapanış",
+      "src": "projects/kadraj-tanitim/voice/vo-07.wav",
+      "startFrame": 1226,
+      "volume": 1,
+      "durationFrames": 64,
+      "playFrames": 64,
+      "text": "Kadraj. Şimdi sıra sende."
+    }
+  ],
+  "sfx": [],
+  "transition": "fade",
+  "transitionFrames": 10,
+  "renderPreset": "high",
+  "ttsEngine": "antalia",
+  "captions": [],
+  "captionsEnabled": false,
+  "motionBlur": false,
+  "watermark": "kadraj · yerel video atölyesi",
+  "logo": "projects/kadraj-tanitim/brand/kadraj-isareti.png",
+  "updatedAt": "2026-12-15T13:30:00.000Z"
+}
